@@ -23,7 +23,7 @@ class TableBuilder(SectionBuilder):
         flowables: list[Flowable] = []
 
         # Table title
-        flowables.append(Paragraph(f"📊 {data.title}", styles["TableTitle"]))
+        flowables.append(Paragraph(data.title, styles["TableTitle"]))
 
         if not data.headers and not data.rows:
             flowables.append(Paragraph("<i>(No data available)</i>", styles["BodyText"]))
@@ -59,11 +59,13 @@ class TableBuilder(SectionBuilder):
         style_cmds: list = [
             # Grid
             ("GRID", (0, 0), (-1, -1), 0.5, TABLE_COLORS["grid"]),
+            # Outer border
+            ("BOX", (0, 0), (-1, -1), 1, TABLE_COLORS["border"]),
             # Padding
             ("LEFTPADDING", (0, 0), (-1, -1), 4 * mm),
             ("RIGHTPADDING", (0, 0), (-1, -1), 4 * mm),
-            ("TOPPADDING", (0, 0), (-1, -1), 2 * mm),
-            ("BOTTOMPADDING", (0, 0), (-1, -1), 2 * mm),
+            ("TOPPADDING", (0, 0), (-1, -1), 3 * mm),
+            ("BOTTOMPADDING", (0, 0), (-1, -1), 3 * mm),
             ("VALIGN", (0, 0), (-1, -1), "TOP"),
         ]
 
@@ -82,5 +84,9 @@ class TableBuilder(SectionBuilder):
         table.setStyle(TableStyle(style_cmds))
 
         flowables.append(table)
-        flowables.append(Spacer(1, 4 * mm))
+        
+        # Caption below table
+        flowables.append(Paragraph(f"Table: {data.title}", styles["TableCaption"]))
+        flowables.append(Spacer(1, 2 * mm))
+        
         return flowables
