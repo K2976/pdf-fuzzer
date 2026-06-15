@@ -79,7 +79,7 @@ class PDFBuilder:
     Usage::
 
         builder = PDFBuilder()
-        pdf_bytes = builder.build(outline, author="Dr. Smith")
+        pdf_bytes = builder.build(outline, author="Knowledge Archive")
     """
 
     def __init__(
