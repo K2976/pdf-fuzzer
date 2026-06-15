@@ -11,7 +11,8 @@ class GenerateRequest(BaseModel):
     """Request body for PDF generation."""
     subject: str = Field(default="mathematics", description="Subject area")
     num_pages: int = Field(default=5, ge=1, le=50, description="Target pages")
-    author: str = Field(default="PDF Generator", description="Author name")
+    author_mode: str = Field(default="anonymous", description="Author generation mode")
+    custom_author: str | None = Field(default=None, description="Custom author name (if mode is custom)")
     style_preset: str = Field(default="default", description="Style preset")
     keywords: str = Field(default="", description="Comma-separated keywords")
 

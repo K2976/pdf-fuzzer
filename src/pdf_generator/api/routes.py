@@ -47,7 +47,8 @@ async def generate_pdf(body: GenerateRequest):
         request = GenerationRequest(
             subject=body.subject,
             num_pages=body.num_pages,
-            author=body.author,
+            author_mode=body.author_mode,
+            custom_author=body.custom_author,
             style_preset=body.style_preset,
             keywords=body.keywords,
         )

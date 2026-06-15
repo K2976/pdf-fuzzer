@@ -48,7 +48,7 @@ pip install -e ".[dev,api]"
 pdf-generator generate --subject mathematics --pages 5
 
 # Generate with custom author
-pdf-generator generate --subject science --author "Dr. Smith"
+pdf-generator generate --subject science --author-mode custom --custom-author "Dr. Smith"
 
 # Show statistics
 pdf-generator stats

@@ -43,14 +43,16 @@ def cli(verbose: bool) -> None:
 @cli.command()
 @click.option("--subject", "-s", default=None, help="Subject area (e.g. mathematics, science).")
 @click.option("--pages", "-p", default=None, type=int, help="Target number of pages.")
-@click.option("--author", "-a", default=None, help="Author name for metadata.")
+@click.option("--author-mode", "-a", type=click.Choice(["anonymous", "random", "custom"]), default="anonymous", help="Mode for generating author name.")
+@click.option("--custom-author", default=None, help="Author name for metadata (used only if mode is 'custom').")
 @click.option("--output", "-o", default=None, type=click.Path(), help="Output directory.")
 @click.option("--style", default="default", help="Style preset name.")
 @click.option("--keywords", "-k", default="", help="Comma-separated keywords.")
 def generate(
     subject: str | None,
     pages: int | None,
-    author: str | None,
+    author_mode: str,
+    custom_author: str | None,
     output: str | None,
     style: str,
     keywords: str,
@@ -58,10 +60,15 @@ def generate(
     """Generate a new educational PDF document."""
     config = get_config()
 
+    if author_mode == "custom" and not custom_author:
+        console.print("[bold red]Error:[/bold red] --custom-author is required when --author-mode is 'custom'")
+        sys.exit(1)
+
     request = GenerationRequest(
         subject=subject or config.default_subject,
         num_pages=pages or config.default_pages,
-        author=author or config.default_author,
+        author_mode=author_mode,
+        custom_author=custom_author,
         style_preset=style,
         output_dir=Path(output) if output else config.output_dir,
         keywords=keywords,
@@ -71,7 +78,8 @@ def generate(
         Panel(
             f"[bold]Subject:[/bold] {request.subject}\n"
             f"[bold]Pages:[/bold] {request.num_pages}\n"
-            f"[bold]Author:[/bold] {request.author}\n"
+            f"[bold]Author Mode:[/bold] {request.author_mode}\n"
+            f"[bold]Custom Author:[/bold] {request.custom_author}\n"
             f"[bold]Style:[/bold] {request.style_preset}",
             title="📄 Generating PDF",
             border_style="blue",

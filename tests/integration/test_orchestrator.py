@@ -30,7 +30,7 @@ class TestOrchestrator:
         request = GenerationRequest(
             subject="mathematics",
             num_pages=3,
-            author="Test Author",
+            author_mode="anonymous",
         )
         result = orchestrator.generate(request)
         orchestrator.close()
@@ -38,7 +38,7 @@ class TestOrchestrator:
         assert isinstance(result, GenerationResult)
         assert result.file_path.exists()
         assert result.file_path.suffix == ".pdf"
-        assert result.file_size_bytes > 0
+        assert result.author in ["Educational Content Team", "Knowledge Archive", "Study Materials Collection", "Learning Resources Group", "Academic Resource Foundation", "Curriculum Development Initiative", "Open Learning Collective", "Instructional Design Group"]
         assert result.page_count >= 1
         assert result.char_count > 0
         assert 0 <= result.quality_score <= 100

@@ -128,6 +128,9 @@ class PDFValidator:
         # 4. Metadata
         result.checks.append(self._check_metadata(reader))
 
+        # 5. Privacy Check
+        result.checks.append(self._check_privacy(reader, text))
+
         logger.info("Validation: %s", "PASSED" if result.passed else "FAILED")
         return result
 
@@ -224,3 +227,45 @@ class PDFValidator:
                 else f"Missing metadata: {', '.join(fields_missing)}"
             ),
         )
+
+    def _check_privacy(self, reader: PdfReader, text: str) -> CheckResult:
+        """Check for leaked personal information."""
+        import getpass
+        import socket
+        
+        violations = []
+        
+        lower_text = text.lower()
+        
+        # 1. Check OS username
+        username = getpass.getuser().lower()
+        if username and username in lower_text:
+            violations.append(f"OS username '{username}' found in text")
+            
+        # 2. Check local paths
+        if "/users/" in lower_text or "c:\\" in lower_text or "/home/" in lower_text:
+            violations.append("Local file path found in text")
+            
+        # 3. Check hostname
+        hostname = socket.gethostname().lower()
+        if hostname and hostname != "localhost" and hostname in lower_text:
+            violations.append("Machine hostname found in text")
+            
+        # 4. Check metadata
+        meta = reader.metadata
+        if meta:
+            meta_str = str(meta).lower()
+            if username and username in meta_str:
+                violations.append("OS username found in metadata")
+            if "/users/" in meta_str or "c:\\" in meta_str or "/home/" in meta_str:
+                violations.append("Local file path found in metadata")
+
+        passed = len(violations) == 0
+        return CheckResult(
+            name="privacy",
+            passed=passed,
+            expected="No personal info",
+            actual=", ".join(violations) if not passed else "Clean",
+            message=f"Privacy violations: {', '.join(violations)}" if not passed else "No personal info detected",
+        )
+

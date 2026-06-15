@@ -24,6 +24,7 @@ from pdf_generator.rendering.metadata import MetadataInjector
 from pdf_generator.utils.ids import generate_filename, generate_id, utc_now
 from pdf_generator.validation.scorer import QualityScorer, ScoreBreakdown
 from pdf_generator.validation.validator import PDFValidator, ValidationResult
+from pdf_generator.core.author import AuthorProvider
 
 logger = logging.getLogger(__name__)
 
@@ -33,7 +34,8 @@ class GenerationRequest:
     """Parameters for a single PDF generation request."""
     subject: str = "mathematics"
     num_pages: int = 5
-    author: str = "PDF Generator"
+    author_mode: str = "anonymous"
+    custom_author: str | None = None
     style_preset: str = "default"
     output_dir: Path | None = None
     keywords: str = ""
@@ -114,7 +116,7 @@ class GenerationOrchestrator:
             request = GenerationRequest(
                 subject=self._config.default_subject,
                 num_pages=self._config.default_pages,
-                author=self._config.default_author,
+                author_mode="anonymous",
                 style_preset=self._config.default_style_preset,
             )
 
@@ -122,11 +124,18 @@ class GenerationOrchestrator:
         created_at = utc_now()
         doc_id = generate_id()
 
+        # Generate author name based on mode
+        author_name = AuthorProvider.get_author(
+            mode=request.author_mode,  # type: ignore
+            custom_name=request.custom_author,
+        )
+
         logger.info(
-            "Starting generation: subject=%s, pages=%d, author=%s",
+            "Starting generation: subject=%s, pages=%d, author=%s (mode=%s)",
             request.subject,
             request.num_pages,
-            request.author,
+            author_name,
+            request.author_mode,
         )
 
         # Step 1: Load dataset
@@ -143,7 +152,7 @@ class GenerationOrchestrator:
             keywords = request.keywords or request.subject
             pdf_bytes = self._builder.build(
                 outline,
-                author=request.author,
+                author=author_name,
                 keywords=keywords,
                 created_at=created_at,
             )
@@ -173,7 +182,7 @@ class GenerationOrchestrator:
         content_hash = outline.content_hash_value()
         metadata_dict = MetadataInjector.build_metadata_dict(
             title=outline.title,
-            author=request.author,
+            author=author_name,
             subject=request.subject,
             keywords=keywords,
             created_at=created_at,
@@ -189,7 +198,7 @@ class GenerationOrchestrator:
             quality_score=score_breakdown.total,
             file_path=str(file_path.resolve()),
             file_size_bytes=file_size,
-            author=request.author,
+            author=author_name,
             keywords=keywords,
             created_at=created_at,
             metadata_json=json.dumps(metadata_dict),
@@ -201,7 +210,7 @@ class GenerationOrchestrator:
             file_path=file_path,
             title=outline.title,
             subject=request.subject,
-            author=request.author,
+            author=author_name,
             page_count=validation.page_count,
             char_count=validation.char_count,
             quality_score=score_breakdown.total,
