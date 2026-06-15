@@ -1,0 +1,19 @@
+{
+  "presets": [
+    {
+      "id": "default",
+      "name": "Academic Blue",
+      "description": "Clean academic style with blue accent colours"
+    },
+    {
+      "id": "modern",
+      "name": "Modern Dark",
+      "description": "Contemporary style with dark backgrounds and vibrant accents"
+    },
+    {
+      "id": "colourful",
+      "name": "Colourful",
+      "description": "Bright, engaging colours ideal for younger learners"
+    }
+  ]
+}

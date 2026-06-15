@@ -1,0 +1,57 @@
+{
+  "layouts": [
+    {
+      "id": "default",
+      "name": "Standard Educational",
+      "pattern": [
+        "title_page",
+        "section",
+        "fact_box",
+        "example",
+        "table",
+        "callout",
+        "section",
+        "svg_diagram",
+        "section",
+        "fact_box",
+        "example",
+        "callout",
+        "review_questions"
+      ]
+    },
+    {
+      "id": "intensive",
+      "name": "Practice-Intensive",
+      "pattern": [
+        "title_page",
+        "section",
+        "example",
+        "example",
+        "callout",
+        "section",
+        "table",
+        "example",
+        "fact_box",
+        "review_questions",
+        "svg_diagram"
+      ]
+    },
+    {
+      "id": "reference",
+      "name": "Reference Guide",
+      "pattern": [
+        "title_page",
+        "section",
+        "table",
+        "section",
+        "table",
+        "fact_box",
+        "callout",
+        "section",
+        "table",
+        "svg_diagram",
+        "review_questions"
+      ]
+    }
+  ]
+}

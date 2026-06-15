@@ -1,0 +1,359 @@
+{
+  "subject": "Mathematics",
+  "version": "1.0.0",
+  "sections": [
+    {
+      "id": "math-sec-001",
+      "title": "The Number System",
+      "body": "Numbers are the foundation of mathematics. The number system we use today is called the Hindu-Arabic numeral system, which uses ten symbols (0-9) to represent all possible values.\n\nNumbers can be classified into several categories: natural numbers (1, 2, 3, ...), whole numbers (0, 1, 2, 3, ...), integers (..., -2, -1, 0, 1, 2, ...), rational numbers (fractions and decimals that terminate or repeat), and irrational numbers (decimals that neither terminate nor repeat, such as π and √2).",
+      "difficulty": "beginner"
+    },
+    {
+      "id": "math-sec-002",
+      "title": "Introduction to Algebra",
+      "body": "Algebra is the branch of mathematics that uses letters and symbols to represent numbers and quantities in formulas and equations. It provides a powerful way to generalise arithmetic and solve problems.\n\nThe basic concept in algebra is the variable — a symbol (usually a letter like x or y) that represents an unknown value. An algebraic expression combines variables, numbers, and operations. For example, 3x + 5 is an algebraic expression where x is the variable.",
+      "difficulty": "beginner"
+    },
+    {
+      "id": "math-sec-003",
+      "title": "Geometry Fundamentals",
+      "body": "Geometry is the study of shapes, sizes, positions, and properties of space. It originated from practical needs such as measuring land and constructing buildings.\n\nThe basic elements of geometry are points (which have no size, only position), lines (which extend infinitely in both directions), and planes (flat surfaces that extend infinitely). From these building blocks, we construct more complex shapes like triangles, rectangles, circles, and three-dimensional solids.",
+      "difficulty": "beginner"
+    },
+    {
+      "id": "math-sec-004",
+      "title": "Understanding Fractions",
+      "body": "A fraction represents a part of a whole. It consists of two numbers: the numerator (top number) tells how many parts we have, and the denominator (bottom number) tells how many equal parts the whole is divided into.\n\nFractions can be proper (numerator < denominator, like 3/4), improper (numerator ≥ denominator, like 7/3), or mixed numbers (a whole number and a fraction, like 2⅓). Converting between these forms is an essential skill in mathematics.",
+      "difficulty": "beginner"
+    },
+    {
+      "id": "math-sec-005",
+      "title": "Probability and Statistics",
+      "body": "Probability is the measure of how likely an event is to occur. It is expressed as a number between 0 (impossible) and 1 (certain). Statistics is the science of collecting, analysing, and interpreting data.\n\nBasic probability can be calculated as the number of favourable outcomes divided by the total number of possible outcomes. For example, when rolling a fair six-sided die, the probability of rolling a 3 is 1/6 because there is one favourable outcome out of six possible outcomes.",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "math-sec-006",
+      "title": "Linear Equations",
+      "body": "A linear equation is an equation where the highest power of the variable is 1. The general form of a linear equation in one variable is ax + b = 0, where a and b are constants and a ≠ 0.\n\nTo solve a linear equation, we use inverse operations to isolate the variable. The goal is to get the variable alone on one side of the equation. Whatever operation we perform on one side, we must also perform on the other side to maintain equality.",
+      "difficulty": "beginner"
+    },
+    {
+      "id": "math-sec-007",
+      "title": "Quadratic Equations",
+      "body": "A quadratic equation is a polynomial equation of degree 2, taking the general form ax² + bx + c = 0, where a ≠ 0. The solutions to a quadratic equation are called its roots.\n\nThere are several methods to solve quadratic equations: factoring, completing the square, and using the quadratic formula x = (-b ± √(b² - 4ac)) / 2a. The discriminant (b² - 4ac) determines the nature of the roots: positive means two real roots, zero means one repeated root, and negative means no real roots.",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "math-sec-008",
+      "title": "Trigonometry Basics",
+      "body": "Trigonometry studies the relationships between the sides and angles of triangles. The three primary trigonometric functions are sine, cosine, and tangent.\n\nIn a right triangle, for a given acute angle θ: sin(θ) = opposite/hypotenuse, cos(θ) = adjacent/hypotenuse, and tan(θ) = opposite/adjacent. These ratios remain constant regardless of the size of the triangle, making them powerful tools for measurement and calculation.",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "math-sec-009",
+      "title": "Calculus: An Introduction",
+      "body": "Calculus is the mathematical study of continuous change. It has two major branches: differential calculus (concerning rates of change and slopes of curves) and integral calculus (concerning accumulation of quantities and areas under curves).\n\nThe fundamental concept in differential calculus is the derivative, which represents the instantaneous rate of change of a function. In integral calculus, the integral represents the accumulated sum of infinitesimally small quantities.",
+      "difficulty": "advanced"
+    },
+    {
+      "id": "math-sec-010",
+      "title": "Set Theory",
+      "body": "Set theory is the branch of mathematics that studies sets, which are collections of distinct objects. Sets are fundamental to nearly every other branch of mathematics.\n\nA set is typically denoted by listing its elements inside curly braces: {1, 2, 3}. Key operations on sets include union (combining elements from two sets), intersection (elements common to both sets), and difference (elements in one set but not the other).",
+      "difficulty": "beginner"
+    }
+  ],
+  "facts": [
+    {
+      "id": "math-fact-001",
+      "text": "Zero was independently invented by the Mayans, Babylonians, and Indians. The concept of zero as a number (rather than just a placeholder) was first developed in India around the 5th century CE.",
+      "source": "History of Mathematics"
+    },
+    {
+      "id": "math-fact-002",
+      "text": "The number pi (π) is irrational, meaning it cannot be expressed as a simple fraction. Its decimal representation never ends and never repeats. As of 2024, over 100 trillion digits of pi have been calculated.",
+      "source": "Number Theory"
+    },
+    {
+      "id": "math-fact-003",
+      "text": "A googol is the number 1 followed by 100 zeros (10¹⁰⁰). A googolplex is 10 raised to the power of a googol — a number so large it cannot be written out in full even if every particle in the universe were used as ink.",
+      "source": "Large Numbers"
+    },
+    {
+      "id": "math-fact-004",
+      "text": "The Fibonacci sequence (1, 1, 2, 3, 5, 8, 13, 21, ...) appears frequently in nature. Sunflower seed patterns, pine cone spirals, and the branching of trees often follow Fibonacci numbers.",
+      "source": "Nature and Mathematics"
+    },
+    {
+      "id": "math-fact-005",
+      "text": "Every even number greater than 2 can be expressed as the sum of two prime numbers. This statement, known as Goldbach's Conjecture, has been verified for numbers up to 4 × 10¹⁸ but has never been formally proven.",
+      "source": "Number Theory"
+    },
+    {
+      "id": "math-fact-006",
+      "text": "The shortest distance between two points on a sphere is not a straight line but an arc of a great circle. This is why airplane flight paths appear curved on flat maps.",
+      "source": "Spherical Geometry"
+    },
+    {
+      "id": "math-fact-007",
+      "text": "There are infinitely many prime numbers. This was first proved by Euclid around 300 BCE using a proof by contradiction — one of the most elegant proofs in all of mathematics.",
+      "source": "Euclid's Elements"
+    },
+    {
+      "id": "math-fact-008",
+      "text": "The sum of all natural numbers (1 + 2 + 3 + 4 + ...) is sometimes said to equal -1/12 in certain mathematical frameworks. This surprising result is used in string theory and quantum physics.",
+      "source": "Analytic Number Theory"
+    },
+    {
+      "id": "math-fact-009",
+      "text": "A Möbius strip is a surface with only one side and one edge. You can make one by taking a strip of paper, giving it a half twist, and taping the ends together.",
+      "source": "Topology"
+    },
+    {
+      "id": "math-fact-010",
+      "text": "The word 'algebra' comes from the Arabic word 'al-jabr', meaning 'the reunion of broken parts.' It was introduced by the Persian mathematician al-Khwarizmi in his 9th-century book.",
+      "source": "Etymology of Mathematics"
+    }
+  ],
+  "examples": [
+    {
+      "id": "math-ex-001",
+      "title": "Solving a Linear Equation",
+      "content": "Solve for x: 3x + 7 = 22\n\nStep 1: Subtract 7 from both sides\n  3x + 7 - 7 = 22 - 7\n  3x = 15\n\nStep 2: Divide both sides by 3\n  3x / 3 = 15 / 3\n  x = 5",
+      "explanation": "We isolate x by performing inverse operations. First subtract 7 (inverse of adding 7), then divide by 3 (inverse of multiplying by 3). The solution x = 5 can be verified by substituting back: 3(5) + 7 = 22 ✓"
+    },
+    {
+      "id": "math-ex-002",
+      "title": "Calculating Area of a Triangle",
+      "content": "Find the area of a triangle with base = 10 cm and height = 6 cm.\n\nFormula: Area = (1/2) × base × height\nArea = (1/2) × 10 × 6\nArea = 30 cm²",
+      "explanation": "The area formula for a triangle is half the product of its base and height. This works because a triangle is exactly half of a rectangle with the same base and height."
+    },
+    {
+      "id": "math-ex-003",
+      "title": "Adding Fractions with Different Denominators",
+      "content": "Calculate: 2/3 + 3/4\n\nStep 1: Find the LCM of 3 and 4 = 12\nStep 2: Convert fractions\n  2/3 = 8/12\n  3/4 = 9/12\nStep 3: Add numerators\n  8/12 + 9/12 = 17/12 = 1 5/12",
+      "explanation": "To add fractions with different denominators, we first find a common denominator (the LCM), convert each fraction, then add the numerators."
+    },
+    {
+      "id": "math-ex-004",
+      "title": "Using the Pythagorean Theorem",
+      "content": "Find the hypotenuse of a right triangle with legs a = 3 and b = 4.\n\nPythagorean Theorem: a² + b² = c²\n3² + 4² = c²\n9 + 16 = c²\n25 = c²\nc = √25 = 5",
+      "explanation": "The Pythagorean theorem states that in a right triangle, the square of the hypotenuse equals the sum of the squares of the other two sides. The 3-4-5 triangle is the most famous Pythagorean triple."
+    },
+    {
+      "id": "math-ex-005",
+      "title": "Calculating Probability",
+      "content": "What is the probability of drawing a red card from a standard deck?\n\nTotal cards: 52\nRed cards (hearts + diamonds): 26\n\nP(red) = 26/52 = 1/2 = 0.5 or 50%",
+      "explanation": "A standard deck has 52 cards: 26 red (13 hearts + 13 diamonds) and 26 black (13 clubs + 13 spades). The probability is the ratio of favourable outcomes to total outcomes."
+    },
+    {
+      "id": "math-ex-006",
+      "title": "Solving a Quadratic Equation by Factoring",
+      "content": "Solve: x² - 5x + 6 = 0\n\nStep 1: Factor the quadratic\n  (x - 2)(x - 3) = 0\n\nStep 2: Set each factor to zero\n  x - 2 = 0  →  x = 2\n  x - 3 = 0  →  x = 3",
+      "explanation": "We find two numbers that multiply to give +6 (the constant term) and add to give -5 (the coefficient of x). Those numbers are -2 and -3. The solutions are x = 2 and x = 3."
+    },
+    {
+      "id": "math-ex-007",
+      "title": "Converting Between Percentage and Decimal",
+      "content": "Convert 75% to a decimal:\n  75% = 75/100 = 0.75\n\nConvert 0.35 to a percentage:\n  0.35 × 100 = 35%",
+      "explanation": "To convert a percentage to a decimal, divide by 100 (or move the decimal point two places left). To convert a decimal to a percentage, multiply by 100 (or move the decimal point two places right)."
+    },
+    {
+      "id": "math-ex-008",
+      "title": "Finding the Mean (Average)",
+      "content": "Find the mean of: 12, 15, 18, 21, 24\n\nStep 1: Sum all values\n  12 + 15 + 18 + 21 + 24 = 90\n\nStep 2: Divide by the count\n  90 / 5 = 18\n\nThe mean is 18.",
+      "explanation": "The arithmetic mean is calculated by adding all values and dividing by the number of values. It represents the 'central' value of the dataset."
+    }
+  ],
+  "tables": [
+    {
+      "id": "math-tbl-001",
+      "title": "Multiplication Table (1-5)",
+      "headers": ["×", "1", "2", "3", "4", "5"],
+      "rows": [
+        ["1", "1", "2", "3", "4", "5"],
+        ["2", "2", "4", "6", "8", "10"],
+        ["3", "3", "6", "9", "12", "15"],
+        ["4", "4", "8", "12", "16", "20"],
+        ["5", "5", "10", "15", "20", "25"]
+      ]
+    },
+    {
+      "id": "math-tbl-002",
+      "title": "Common Geometric Formulas",
+      "headers": ["Shape", "Area Formula", "Perimeter Formula"],
+      "rows": [
+        ["Square", "s²", "4s"],
+        ["Rectangle", "l × w", "2(l + w)"],
+        ["Triangle", "½ × b × h", "a + b + c"],
+        ["Circle", "πr²", "2πr"],
+        ["Trapezoid", "½(a + b) × h", "a + b + c + d"]
+      ]
+    },
+    {
+      "id": "math-tbl-003",
+      "title": "Powers of 2",
+      "headers": ["Exponent", "Value", "Name"],
+      "rows": [
+        ["2⁰", "1", "One"],
+        ["2¹", "2", "Two"],
+        ["2²", "4", "Four"],
+        ["2³", "8", "Eight"],
+        ["2⁴", "16", "Sixteen"],
+        ["2⁵", "32", "Thirty-two"],
+        ["2⁶", "64", "Sixty-four"],
+        ["2⁷", "128", "One hundred twenty-eight"],
+        ["2⁸", "256", "Two hundred fifty-six"],
+        ["2¹⁰", "1024", "One thousand twenty-four"]
+      ]
+    },
+    {
+      "id": "math-tbl-004",
+      "title": "Trigonometric Values for Common Angles",
+      "headers": ["Angle", "sin", "cos", "tan"],
+      "rows": [
+        ["0°", "0", "1", "0"],
+        ["30°", "0.5", "0.866", "0.577"],
+        ["45°", "0.707", "0.707", "1"],
+        ["60°", "0.866", "0.5", "1.732"],
+        ["90°", "1", "0", "undefined"]
+      ]
+    },
+    {
+      "id": "math-tbl-005",
+      "title": "Prime Numbers Under 100",
+      "headers": ["Range", "Primes", "Count"],
+      "rows": [
+        ["1-20", "2, 3, 5, 7, 11, 13, 17, 19", "8"],
+        ["21-40", "23, 29, 31, 37", "4"],
+        ["41-60", "41, 43, 47, 53, 59", "5"],
+        ["61-80", "61, 67, 71, 73, 79", "5"],
+        ["81-100", "83, 89, 97", "3"]
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "math-q-001",
+      "question": "What is the value of 7² + 3²?",
+      "choices": ["40", "49", "58", "100"],
+      "answer": "58"
+    },
+    {
+      "id": "math-q-002",
+      "question": "If a rectangle has a length of 12 cm and a width of 5 cm, what is its area?",
+      "choices": ["17 cm²", "34 cm²", "60 cm²", "120 cm²"],
+      "answer": "60 cm²"
+    },
+    {
+      "id": "math-q-003",
+      "question": "What is the next number in the Fibonacci sequence: 1, 1, 2, 3, 5, 8, 13, ?",
+      "choices": ["15", "18", "20", "21"],
+      "answer": "21"
+    },
+    {
+      "id": "math-q-004",
+      "question": "Simplify the expression: 4(2x + 3) - 2(x - 1)",
+      "choices": ["6x + 14", "6x + 10", "10x + 14", "8x + 10"],
+      "answer": "6x + 14"
+    },
+    {
+      "id": "math-q-005",
+      "question": "What is the probability of rolling a number greater than 4 on a standard six-sided die?",
+      "choices": ["1/6", "1/3", "2/3", "1/2"],
+      "answer": "1/3"
+    },
+    {
+      "id": "math-q-006",
+      "question": "What is the Greatest Common Divisor (GCD) of 24 and 36?",
+      "choices": ["4", "6", "8", "12"],
+      "answer": "12"
+    },
+    {
+      "id": "math-q-007",
+      "question": "Convert the fraction 3/8 to a decimal.",
+      "choices": ["0.35", "0.375", "0.38", "0.3"],
+      "answer": "0.375"
+    },
+    {
+      "id": "math-q-008",
+      "question": "If the angles of a triangle are in the ratio 2:3:4, what is the largest angle?",
+      "choices": ["60°", "70°", "80°", "90°"],
+      "answer": "80°"
+    },
+    {
+      "id": "math-q-009",
+      "question": "What is the median of the data set: 3, 7, 9, 12, 15?",
+      "choices": ["7", "9", "9.2", "12"],
+      "answer": "9"
+    },
+    {
+      "id": "math-q-010",
+      "question": "How many edges does a cube have?",
+      "choices": ["6", "8", "10", "12"],
+      "answer": "12"
+    }
+  ],
+  "callouts": [
+    {
+      "id": "math-call-001",
+      "type": "tip",
+      "text": "When solving equations, always check your answer by substituting it back into the original equation. This simple step catches most algebraic errors."
+    },
+    {
+      "id": "math-call-002",
+      "type": "warning",
+      "text": "Never divide both sides of an equation by a variable unless you know that variable is not equal to zero. Dividing by zero is undefined and can lead to incorrect results."
+    },
+    {
+      "id": "math-call-003",
+      "type": "note",
+      "text": "The order of operations (PEMDAS/BODMAS) is crucial: Parentheses/Brackets first, then Exponents/Orders, then Multiplication and Division (left to right), then Addition and Subtraction (left to right)."
+    },
+    {
+      "id": "math-call-004",
+      "type": "important",
+      "text": "In geometry, angles in a triangle always sum to 180°. This fundamental property is used in countless proofs and calculations throughout mathematics."
+    },
+    {
+      "id": "math-call-005",
+      "type": "tip",
+      "text": "To quickly check if a number is divisible by 3, add up all its digits. If the sum is divisible by 3, so is the original number. For example: 123 → 1+2+3 = 6, and 6 ÷ 3 = 2, so 123 is divisible by 3."
+    },
+    {
+      "id": "math-call-006",
+      "type": "note",
+      "text": "The number zero is neither positive nor negative. It is the additive identity, meaning any number plus zero equals that number. Zero is also an even number."
+    },
+    {
+      "id": "math-call-007",
+      "type": "warning",
+      "text": "When working with square roots, remember that √(a² + b²) ≠ a + b. This is a very common mistake. The correct way to simplify requires the Pythagorean relationship."
+    },
+    {
+      "id": "math-call-008",
+      "type": "important",
+      "text": "Correlation does not imply causation. Just because two variables are statistically related does not mean one causes the other. Always look for confounding variables and alternative explanations."
+    }
+  ],
+  "diagrams": [
+    {
+      "id": "math-diag-001",
+      "title": "Right Triangle",
+      "svg_template": "<svg xmlns='http://www.w3.org/2000/svg' width='200' height='160' viewBox='0 0 200 160'><polygon points='20,140 180,140 20,20' fill='none' stroke='#2c3e50' stroke-width='2'/><line x1='20' y1='140' x2='20' y2='120' stroke='#2c3e50' stroke-width='1'/><line x1='20' y1='120' x2='40' y2='120' stroke='#2c3e50' stroke-width='1'/><text x='90' y='155' text-anchor='middle' font-size='12' fill='#2c3e50'>base (b)</text><text x='8' y='80' text-anchor='middle' font-size='12' fill='#2c3e50' transform='rotate(-90,8,80)'>height (a)</text><text x='110' y='75' text-anchor='middle' font-size='12' fill='#e74c3c'>hypotenuse (c)</text></svg>",
+      "parameters": {}
+    },
+    {
+      "id": "math-diag-002",
+      "title": "Number Line",
+      "svg_template": "<svg xmlns='http://www.w3.org/2000/svg' width='300' height='60' viewBox='0 0 300 60'><line x1='10' y1='30' x2='290' y2='30' stroke='#2c3e50' stroke-width='2'/><line x1='10' y1='25' x2='10' y2='35' stroke='#2c3e50' stroke-width='2'/><line x1='66' y1='25' x2='66' y2='35' stroke='#2c3e50' stroke-width='2'/><line x1='122' y1='25' x2='122' y2='35' stroke='#2c3e50' stroke-width='2'/><line x1='178' y1='25' x2='178' y2='35' stroke='#2c3e50' stroke-width='2'/><line x1='234' y1='25' x2='234' y2='35' stroke='#2c3e50' stroke-width='2'/><line x1='290' y1='25' x2='290' y2='35' stroke='#2c3e50' stroke-width='2'/><text x='10' y='50' text-anchor='middle' font-size='10' fill='#2c3e50'>-2</text><text x='66' y='50' text-anchor='middle' font-size='10' fill='#2c3e50'>-1</text><text x='122' y='50' text-anchor='middle' font-size='10' fill='#2c3e50'>0</text><text x='178' y='50' text-anchor='middle' font-size='10' fill='#2c3e50'>1</text><text x='234' y='50' text-anchor='middle' font-size='10' fill='#2c3e50'>2</text><text x='290' y='50' text-anchor='middle' font-size='10' fill='#2c3e50'>3</text></svg>",
+      "parameters": {}
+    },
+    {
+      "id": "math-diag-003",
+      "title": "Circle with Radius",
+      "svg_template": "<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200' viewBox='0 0 200 200'><circle cx='100' cy='100' r='80' fill='none' stroke='#2980b9' stroke-width='2'/><circle cx='100' cy='100' r='3' fill='#e74c3c'/><line x1='100' y1='100' x2='180' y2='100' stroke='#e74c3c' stroke-width='2' stroke-dasharray='5,3'/><text x='140' y='95' font-size='12' fill='#e74c3c'>r</text><text x='100' y='195' text-anchor='middle' font-size='11' fill='#2c3e50'>Area = πr²</text></svg>",
+      "parameters": {}
+    }
+  ]
+}

@@ -1,0 +1,241 @@
+{
+  "subject": "Science",
+  "version": "1.0.0",
+  "sections": [
+    {
+      "id": "sci-sec-001",
+      "title": "The Scientific Method",
+      "body": "The scientific method is a systematic approach to understanding the natural world. It involves making observations, forming hypotheses, designing experiments, collecting data, and drawing conclusions.\n\nThe key steps are: 1) Ask a question, 2) Research existing knowledge, 3) Form a hypothesis, 4) Test with an experiment, 5) Analyse results, 6) Draw conclusions, 7) Communicate findings. This iterative process is self-correcting, as hypotheses are refined based on evidence.",
+      "difficulty": "beginner"
+    },
+    {
+      "id": "sci-sec-002",
+      "title": "States of Matter",
+      "body": "Matter exists in several states, with the three most familiar being solid, liquid, and gas. In solids, particles are tightly packed and vibrate in fixed positions. In liquids, particles are close but can move around each other. In gases, particles are far apart and move freely.\n\nTransitions between states occur when energy is added or removed. Melting (solid to liquid), evaporation (liquid to gas), condensation (gas to liquid), and freezing (liquid to solid) are the most common phase transitions.",
+      "difficulty": "beginner"
+    },
+    {
+      "id": "sci-sec-003",
+      "title": "The Solar System",
+      "body": "Our solar system consists of the Sun and everything gravitationally bound to it. This includes eight planets, dwarf planets, moons, asteroids, comets, and interplanetary dust.\n\nThe eight planets, in order from the Sun, are: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, and Neptune. The inner four are rocky terrestrial planets, while the outer four are gas and ice giants.",
+      "difficulty": "beginner"
+    },
+    {
+      "id": "sci-sec-004",
+      "title": "Photosynthesis",
+      "body": "Photosynthesis is the process by which plants, algae, and some bacteria convert light energy into chemical energy stored in glucose. The overall equation is: 6CO₂ + 6H₂O + light energy → C₆H₁₂O₆ + 6O₂.\n\nThis process occurs primarily in the chloroplasts of plant cells, using the green pigment chlorophyll to capture light energy. Photosynthesis is essential for life on Earth as it produces oxygen and forms the base of most food chains.",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "sci-sec-005",
+      "title": "Newton's Laws of Motion",
+      "body": "Sir Isaac Newton formulated three fundamental laws that describe the behaviour of objects in motion.\n\nFirst Law (Inertia): An object at rest stays at rest, and an object in motion stays in motion at constant velocity, unless acted upon by an unbalanced force. Second Law: Force equals mass times acceleration (F = ma). Third Law: For every action, there is an equal and opposite reaction.",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "sci-sec-006",
+      "title": "The Water Cycle",
+      "body": "The water cycle describes the continuous movement of water on, above, and below the surface of the Earth. Water evaporates from oceans and lakes, rises to form clouds through condensation, falls as precipitation, and returns to water bodies through runoff and groundwater flow.\n\nThe sun provides the energy that drives the water cycle. Approximately 97% of Earth's water is saltwater in the oceans, 2% is frozen in ice caps and glaciers, and only 1% is available as fresh water.",
+      "difficulty": "beginner"
+    },
+    {
+      "id": "sci-sec-007",
+      "title": "DNA and Genetics",
+      "body": "DNA (deoxyribonucleic acid) is the molecule that carries genetic instructions for the development, functioning, and reproduction of all known living organisms. Its structure, discovered by Watson and Crick in 1953, is a double helix.\n\nGenes are segments of DNA that encode proteins. Humans have approximately 20,000-25,000 genes distributed across 23 pairs of chromosomes. The complete set of genetic information in an organism is called its genome.",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "sci-sec-008",
+      "title": "The Periodic Table",
+      "body": "The periodic table organises all known chemical elements by their atomic number, electron configuration, and chemical properties. Elements are arranged in rows (periods) and columns (groups).\n\nElements in the same group share similar chemical properties because they have the same number of electrons in their outermost shell. The table was first proposed by Dmitri Mendeleev in 1869, who even predicted the properties of elements not yet discovered.",
+      "difficulty": "intermediate"
+    }
+  ],
+  "facts": [
+    {
+      "id": "sci-fact-001",
+      "text": "Light from the Sun takes approximately 8 minutes and 20 seconds to reach Earth, travelling at about 299,792 kilometres per second.",
+      "source": "Astronomy"
+    },
+    {
+      "id": "sci-fact-002",
+      "text": "The human body contains approximately 37.2 trillion cells. Each cell contains about 6 feet of DNA, meaning the total DNA in your body would stretch to the Sun and back over 600 times.",
+      "source": "Biology"
+    },
+    {
+      "id": "sci-fact-003",
+      "text": "Water is the only natural substance found in all three physical states — solid (ice), liquid (water), and gas (steam) — at temperatures normally found on Earth.",
+      "source": "Chemistry"
+    },
+    {
+      "id": "sci-fact-004",
+      "text": "The deepest point in the ocean is the Challenger Deep in the Mariana Trench, reaching a depth of approximately 10,994 metres (36,070 feet). The pressure there is over 1,000 times atmospheric pressure at sea level.",
+      "source": "Oceanography"
+    },
+    {
+      "id": "sci-fact-005",
+      "text": "A teaspoon of a neutron star would weigh approximately 6 billion tonnes — about the same as the weight of Mount Everest.",
+      "source": "Astrophysics"
+    },
+    {
+      "id": "sci-fact-006",
+      "text": "The human nose can detect over 1 trillion different scents, far more than the previously estimated 10,000.",
+      "source": "Neuroscience"
+    },
+    {
+      "id": "sci-fact-007",
+      "text": "Honey never spoils. Archaeologists have found 3,000-year-old honey in Egyptian tombs that was still perfectly edible.",
+      "source": "Food Science"
+    },
+    {
+      "id": "sci-fact-008",
+      "text": "Venus is the hottest planet in our solar system (around 465°C), even though Mercury is closer to the Sun. This is because Venus has a thick atmosphere that traps heat through the greenhouse effect.",
+      "source": "Planetary Science"
+    }
+  ],
+  "examples": [
+    {
+      "id": "sci-ex-001",
+      "title": "Calculating Speed",
+      "content": "A car travels 150 km in 2 hours. What is its average speed?\n\nSpeed = Distance / Time\nSpeed = 150 km / 2 hours\nSpeed = 75 km/h",
+      "explanation": "Speed is calculated by dividing the total distance by the total time. This gives the average speed over the journey."
+    },
+    {
+      "id": "sci-ex-002",
+      "title": "Balancing a Chemical Equation",
+      "content": "Balance: H₂ + O₂ → H₂O\n\nStep 1: Count atoms on each side\n  Left: 2H, 2O | Right: 2H, 1O\n\nStep 2: Balance oxygen by adding coefficient\n  H₂ + O₂ → 2H₂O\n\nStep 3: Recount and balance hydrogen\n  2H₂ + O₂ → 2H₂O\n  Left: 4H, 2O | Right: 4H, 2O ✓",
+      "explanation": "Chemical equations must have equal numbers of each type of atom on both sides, reflecting the law of conservation of mass."
+    },
+    {
+      "id": "sci-ex-003",
+      "title": "Calculating Force (Newton's Second Law)",
+      "content": "A 5 kg object accelerates at 3 m/s². What force is applied?\n\nF = m × a\nF = 5 kg × 3 m/s²\nF = 15 N (Newtons)",
+      "explanation": "Newton's second law states that force equals mass times acceleration. The unit of force, the Newton (N), is equal to kg·m/s²."
+    },
+    {
+      "id": "sci-ex-004",
+      "title": "Calculating Density",
+      "content": "A block of metal has a mass of 250 g and a volume of 50 cm³. What is its density?\n\nDensity = Mass / Volume\nDensity = 250 g / 50 cm³\nDensity = 5 g/cm³",
+      "explanation": "Density measures how much mass is packed into a given volume. A density of 5 g/cm³ suggests this could be titanium."
+    }
+  ],
+  "tables": [
+    {
+      "id": "sci-tbl-001",
+      "title": "Planets of the Solar System",
+      "headers": ["Planet", "Distance from Sun (AU)", "Diameter (km)", "Type"],
+      "rows": [
+        ["Mercury", "0.39", "4,879", "Terrestrial"],
+        ["Venus", "0.72", "12,104", "Terrestrial"],
+        ["Earth", "1.00", "12,756", "Terrestrial"],
+        ["Mars", "1.52", "6,792", "Terrestrial"],
+        ["Jupiter", "5.20", "142,984", "Gas Giant"],
+        ["Saturn", "9.58", "120,536", "Gas Giant"],
+        ["Uranus", "19.18", "51,118", "Ice Giant"],
+        ["Neptune", "30.07", "49,528", "Ice Giant"]
+      ]
+    },
+    {
+      "id": "sci-tbl-002",
+      "title": "Common Elements and Their Symbols",
+      "headers": ["Element", "Symbol", "Atomic Number", "Category"],
+      "rows": [
+        ["Hydrogen", "H", "1", "Nonmetal"],
+        ["Carbon", "C", "6", "Nonmetal"],
+        ["Nitrogen", "N", "7", "Nonmetal"],
+        ["Oxygen", "O", "8", "Nonmetal"],
+        ["Iron", "Fe", "26", "Transition Metal"],
+        ["Gold", "Au", "79", "Transition Metal"],
+        ["Silver", "Ag", "47", "Transition Metal"]
+      ]
+    },
+    {
+      "id": "sci-tbl-003",
+      "title": "SI Units of Measurement",
+      "headers": ["Quantity", "Unit", "Symbol"],
+      "rows": [
+        ["Length", "Metre", "m"],
+        ["Mass", "Kilogram", "kg"],
+        ["Time", "Second", "s"],
+        ["Temperature", "Kelvin", "K"],
+        ["Electric Current", "Ampere", "A"],
+        ["Amount of Substance", "Mole", "mol"],
+        ["Luminous Intensity", "Candela", "cd"]
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "sci-q-001",
+      "question": "What is the chemical formula for water?",
+      "choices": ["H₂O", "CO₂", "NaCl", "O₂"],
+      "answer": "H₂O"
+    },
+    {
+      "id": "sci-q-002",
+      "question": "Which planet is known as the 'Red Planet'?",
+      "choices": ["Venus", "Mars", "Jupiter", "Mercury"],
+      "answer": "Mars"
+    },
+    {
+      "id": "sci-q-003",
+      "question": "What is the powerhouse of the cell?",
+      "choices": ["Nucleus", "Ribosome", "Mitochondria", "Cell Membrane"],
+      "answer": "Mitochondria"
+    },
+    {
+      "id": "sci-q-004",
+      "question": "What force keeps planets in orbit around the Sun?",
+      "choices": ["Magnetic force", "Gravity", "Friction", "Nuclear force"],
+      "answer": "Gravity"
+    },
+    {
+      "id": "sci-q-005",
+      "question": "What is the speed of light in a vacuum (approximately)?",
+      "choices": ["300,000 m/s", "300,000 km/s", "3,000 km/s", "30,000 km/s"],
+      "answer": "300,000 km/s"
+    },
+    {
+      "id": "sci-q-006",
+      "question": "Which gas makes up the majority of Earth's atmosphere?",
+      "choices": ["Oxygen", "Carbon Dioxide", "Nitrogen", "Hydrogen"],
+      "answer": "Nitrogen"
+    }
+  ],
+  "callouts": [
+    {
+      "id": "sci-call-001",
+      "type": "tip",
+      "text": "When memorising the order of planets, use the mnemonic: My Very Educated Mother Just Served Us Nachos (Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune)."
+    },
+    {
+      "id": "sci-call-002",
+      "type": "warning",
+      "text": "Never look directly at the Sun, even during an eclipse. The Sun's ultraviolet radiation can cause permanent damage to your retinas in just seconds."
+    },
+    {
+      "id": "sci-call-003",
+      "type": "note",
+      "text": "The scientific method is not a rigid set of steps. Scientists often revisit earlier stages, skip steps, or conduct multiple experiments simultaneously. The key principle is that claims must be supported by evidence."
+    },
+    {
+      "id": "sci-call-004",
+      "type": "important",
+      "text": "The law of conservation of energy states that energy cannot be created or destroyed — only transformed from one form to another. This is one of the most fundamental principles in all of physics."
+    }
+  ],
+  "diagrams": [
+    {
+      "id": "sci-diag-001",
+      "title": "Water Molecule",
+      "svg_template": "<svg xmlns='http://www.w3.org/2000/svg' width='200' height='150' viewBox='0 0 200 150'><circle cx='100' cy='60' r='25' fill='#e74c3c' opacity='0.7'/><text x='100' y='65' text-anchor='middle' font-size='14' fill='white' font-weight='bold'>O</text><circle cx='55' cy='110' r='18' fill='#3498db' opacity='0.7'/><text x='55' y='115' text-anchor='middle' font-size='12' fill='white' font-weight='bold'>H</text><circle cx='145' cy='110' r='18' fill='#3498db' opacity='0.7'/><text x='145' y='115' text-anchor='middle' font-size='12' fill='white' font-weight='bold'>H</text><line x1='80' y1='78' x2='65' y2='96' stroke='#2c3e50' stroke-width='2'/><line x1='120' y1='78' x2='135' y2='96' stroke='#2c3e50' stroke-width='2'/></svg>",
+      "parameters": {}
+    },
+    {
+      "id": "sci-diag-002",
+      "title": "Simple Circuit",
+      "svg_template": "<svg xmlns='http://www.w3.org/2000/svg' width='250' height='150' viewBox='0 0 250 150'><rect x='20' y='20' width='210' height='110' rx='10' fill='none' stroke='#2c3e50' stroke-width='2'/><rect x='100' y='10' width='50' height='20' fill='#f39c12' stroke='#d68910' stroke-width='1'/><text x='125' y='24' text-anchor='middle' font-size='8' fill='white'>Battery</text><circle cx='125' cy='130' r='12' fill='none' stroke='#e74c3c' stroke-width='2'/><text x='125' y='134' text-anchor='middle' font-size='8' fill='#e74c3c'>Bulb</text></svg>",
+      "parameters": {}
+    }
+  ]
+}
