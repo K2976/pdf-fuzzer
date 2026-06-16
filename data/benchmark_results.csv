@@ -1,0 +1,1101 @@
+id,title,author,subject,pages,chars,quality_score,hash,validation_passed
+2d4ead2b-a35d-451c-8812-ed09dba5741e,Essentials of Algorithms,Adam Brady,algorithms,6,4288,92.88,85f36dbff60ce88d681ee57374c6622520ae23c4781193baa33335814b750636,True
+44748726-c954-4948-aa52-4aade5fc7398,Essentials of Biology,Abigail Underwood,biology,6,4493,93.0,65e59749e13ef00f200c02b7b3f470fb93bb69de729a7e9c5dd991028edb185e,True
+876adbe8-e2a4-4c8b-a492-c8045290df29,Mastering Chemistry Fundamentals,Adam Li,chemistry,7,4497,92.57,585f8a788bc343b339d42afdd01d932e5fd0c000716e9180845f59346cd5a514,True
+71b74e16-13a9-4c39-a575-5ac905be964a,Understanding Communication Systems,Adam James,communication_systems,6,4570,93.04,61e0ae0c5ce764e5c7f5cf1b58a52bd3ee85997152806a75b085a67c581008af,True
+67a96372-cd92-462b-ba0f-373d7d2a2836,Discovering Cybersecurity,Abigail Cross,cybersecurity,6,4320,92.9,d1f7b3265d8150163f076ecea10149c20db44f155b23b4d1cd9661d84afe4818,True
+ff2c9f56-cbfa-45fa-93d8-bcc37bc1c3dd,Mastering Data Structures Fundamentals,Abigail Schmidt,data_structures,6,4452,92.97,484ce30b2fd252fd77607b2ca52e9f620e6bff4ef1aacf53ab480f159502e8fa,True
+6e428fde-0f2f-440f-9c96-4f6b15d4d8ff,Essentials of Electronics,Aaron Lopez,electronics,6,4641,93.08,ffd8a7e00f249ca113e8c6fc906e4398213b3ff83e4f1b3def16096c6deebb6a,True
+d2ec236a-52c6-4b91-a8e1-86958ed60c5b,Linux: A Comprehensive Overview,Abigail Rice,linux,7,4488,92.57,b833d0b673261be4e0fa1daf1bd3aa1d63afb056ae7a9a3a2f49d4152be5ddde,True
+5f022cd4-2c56-4781-bb9d-823a2b76dbd5,Mastering Mathematics Fundamentals,Aaron Wilson,mathematics,7,4778,92.7,1b9b441161f6e1885a65ca22f976a78f5fdacda0748d5f61c4f76122e10c24f6,True
+2edb1b43-c41c-4489-99e1-0835c44955df,A Guide to Mobile Development,Abigail Kent,mobile_development,6,4666,93.09,d47baaf20c823a5ec4a34aebd9aaefd6edec622d84916a57d5b0617ee34cd9eb,True
+c21ce514-9e08-4c89-9728-bc4614792fa6,Foundations of Networking,Adam Long,networking,6,4274,92.87,e1702148d1dbf13e869ff26108c111dab9c619e68fc407df58a3449fdb1b9f97,True
+27938feb-ee4b-476e-b25f-d542afc7282c,A Guide to Physics,Adam Peterson,physics,7,4797,92.71,bf1c8b2b37327dc1bad0ca73d05762ee69156d63b370b06ec99a8f01e9f15018,True
+e1c4e6c3-6d84-483d-9a3d-84c922908b15,Programming: A Comprehensive Overview,Abigail Underwood,programming,6,4832,93.19,66d56bc16e32fa0f5be335d9cbe221d76fbb1789f56090f779cae4a73faa95cc,True
+00070117-ead3-4dc7-8d6c-2187f0ad5f7c,Foundations of Science,Aaron Crawford,science,7,4927,96.35,b37a920e5f2a811fc03c53efb9adfbc0a8db485ab3a744022f9e21faec2cc7f4,True
+0101e90c-3f2c-4bd7-84f8-da1b17f38705,Introduction to Swiftui,Aaron Lambert,swiftui,6,4161,92.81,696365374351d5d6c99ec9c07b472667aca4282f11b8b1824c16e99554726c3a,True
+d758243b-5371-49d7-afe3-04dbbb2d2577,Discovering Algorithms,Abigail Torres,algorithms,6,4048,92.74,53de605ea8f6f7b16e7509ae50983e7abec0acdceda4fb7e792333260f201620,True
+9aaf7493-97eb-4da0-9b6d-7a111223f157,Discovering Biology,Adam Santos,biology,6,4524,93.01,2ef0f92d4392bcc9fc409a98427d247e360cc1014de8036028801dfadfe3ca0a,True
+433b8f27-8980-4810-9bbf-3786d22927a2,Chemistry: A Comprehensive Overview,Abigail Patterson,chemistry,7,4969,92.79,317398ad60b01cfdb6676551963041c1dbd07c0c8ff1dbcf7a6fc388febb63ea,True
+1f27b166-9077-4659-a488-454944ba9bed,Communication Systems: A Comprehensive Overview,Adam Lawrence,communication_systems,7,4867,92.75,4488ded29286069acae066ffe39bd1ef9fe79db4192c54fbb02c70942dec86c8,True
+1493d693-8349-4919-9d12-a9f9289b76fe,Discovering Cybersecurity,Aaron Rowe,cybersecurity,6,4856,93.2,977d857269f70f635e74a874c509a1249cc7427f232a29b15b8b87a321a0af0a,True
+a39d542a-ab53-4930-9762-6a2f6a85f301,The World of Data Structures,Adam Clark,data_structures,6,4586,93.05,30afc8cd631f3c1751be5640c7b1d52ac24a798dd04d7396d7c6b83c31e4a816,True
+4d44db72-5136-46ff-a46d-086507d164b7,Electronics: A Comprehensive Overview,Adam Matthews,electronics,6,4347,92.91,23d5be56ee0f58b13da2ad752092cfa1d4899b301365a19f9805df2eb58a45af,True
+af50a174-33e5-4e69-aedc-e17a234ebfa5,Foundations of Linux,Aaron Palmer,linux,6,4298,92.88,a8cff453d80d9c8542785316b9ccc95a35de593e9b581389d036276ca4f8ec5a,True
+ad511c43-ada8-4a5f-9530-ef4656864f5a,The World of Mathematics,Abigail Gordon,mathematics,6,4085,92.76,21065e066d2707c0d347d84ebaa1a1f99e8d31297ef90465ca92fcf0f0d19c1b,True
+15f8b04d-61a7-4f61-8999-c0816dc9b1fe,Foundations of Mobile Development,Adam Hansen,mobile_development,6,4662,93.09,37490476f70935bb0d3f2425e243ede0fa190f3488acf8b01613ce9214c45f73,True
+dd732f91-382d-4fc0-adc7-d59f77dc97b1,Mastering Networking Fundamentals,Abigail Adams,networking,6,4069,92.75,77b268dafb789f5d00e27c6f20ee4033c73ac918c6af45c5efeaf355f68f96c0,True
+f391d3ab-bb63-4600-98f3-53d64428c70a,Essentials of Physics,Aaron Stewart,physics,6,4634,93.08,5f9f75aec76914d6accf79be976f5e6ce7d2f106d7c155b8d7ab064330713711,True
+58cf9cc5-f73e-4b7c-ba7e-7382555be25a,Programming: A Comprehensive Overview,Aaron Stevens,programming,7,4809,92.72,3eef637207d7eb05e0c16518263d4c9dfa13f73779a3bc17483503f3220a5e69,True
+518a91f1-cf43-441b-af00-c387ca5baacc,Exploring Science,Abigail Davidson,science,8,5163,96.11,5b60a81abb1d54ae1a73a747dc083727661bb97de9185bb416b65c0ed6a1e33a,True
+41f6e386-aa02-48f5-a782-265cf72c5d5f,Discovering Swiftui,Adam Hicks,swiftui,6,4716,93.12,52f7978732a7a77bed81b5142d070972dc86112d77d5c7feb41546febd67ba82,True
+c9cb8eb0-5079-4477-8834-5aa4a0103e6d,Algorithms: Core Principles,Abigail Reynolds,algorithms,6,4501,93.0,5f0050a632f2dfc37d97cea12f2735cb869b71e479b0479049d3afdeb899eee7,True
+5370d5b3-3688-4a1a-90a3-ce3aa83de4f4,The World of Biology,Adam Greene,biology,6,4179,92.82,ed07a7d60a536cd80127f6639c9d1c6f26b193e1c53668416f6a762ceb8300f0,True
+de6713bf-ef33-4fc5-896a-e9a508ab54d6,Essentials of Chemistry,Abigail Rice,chemistry,6,4504,93.0,3498691519d4d21912acf3b8b5f9a170bb733c5e68feea6a1887b185d22ce0bf,True
+bfa5ee4d-adaf-44ad-9f64-ac50058b9612,The World of Communication Systems,Adam Rowe,communication_systems,7,5007,92.81,0eec16cee25ac1e8a43d1685883d3442bfe6432b74a8566c75fee0be240146f4,True
+3df4a44c-d5fd-4db6-bd1a-7a7229757870,The World of Cybersecurity,Abigail Hansen,cybersecurity,7,4970,92.8,444a57dd661fdfdf61ef44ec82fa2d3246daf719c21d9d79335c3134f03852a7,True
+4a5d13be-5481-4016-aa5a-8d88ca82e57e,Foundations of Data Structures,Aaron Ortiz,data_structures,6,4287,92.88,30e35ee41af2632ceaacfbfcee4370b48ebf63b89bace54453a5543886bbf5f1,True
+0d66c74a-e9db-473e-abb7-887a712b107f,The World of Electronics,Abigail Harper,electronics,6,4227,92.84,f8dfe9bf541c0f867066f113de8db5391636324bf8926377909fea3290591f83,True
+cd271578-1284-4a99-9ac4-fd30ec1316af,Mastering Linux Fundamentals,Adam Perry,linux,6,4364,92.92,a3fbe91c527b6a1ccff51df9db0a77a8c2da53f33825a9ff9e31dae5bb8ad5b3,True
+b485a615-7673-4d35-90cd-7324adac851c,Discovering Mathematics,Abigail Wheeler,mathematics,6,4409,92.95,5c71ece1928bf18fdf7d9885b0a59ecd1ac1440f9a7aca365ad1f228edf1fc9f,True
+a05b5aa8-ea3a-4c6c-9044-409d2e34bfcf,Exploring Mobile Development,Abigail Wells,mobile_development,6,4884,93.22,3a6a29eb53c2ad9afae0075138682dd470b3d0eb2f618f2cbdc0ed89c800ceb3,True
+1a1f9b7e-5d96-47e8-959b-1be6591a9aae,Discovering Networking,Adam Rice,networking,6,4300,92.89,a526e87f185cd7763de06ddfd6daebf1df6c5674584eda265b36b0a64dc68009,True
+ced25bf9-733c-46de-9e9a-5e3611fbe0f7,Introduction to Physics,Adam Ramos,physics,6,4724,93.13,cb0f579374e43ad372f1c4532749ee31d0a6eafbb80d1996c83d75b78cb4359e,True
+f046a0b9-173b-49d5-a0c8-5a74de1ba71c,Understanding Programming,Aaron Clark,programming,6,4725,93.13,4eb02ec4330647a563ee7e47f774b8774ef9cb38f381876bbeb13c71066eddb1,True
+369c29ac-a396-4159-86ed-409aa3cd75a0,Essentials of Science,Abigail Kaur,science,8,5193,96.12,6ff8697cd7e52a204efdb4575c0711ee7a01a26e2e01e5cd4062ff5b3da0d5dc,True
+9d8815ac-182f-4b15-8820-70af8bc0bd55,The World of Swiftui,Aaron Blake,swiftui,6,4093,92.77,f4753abf4afae0a36805e65079bda99ffddac7b5ea5195424da6fc35f95137ab,True
+15b99ae4-0e08-4d2c-8168-8be6540294fd,Mastering Algorithms Fundamentals,Abigail Monroe,algorithms,6,4274,92.87,378dc26e4253ae62d6a6f42f9506cf0971b36e11de264875df80080a166cb96b,True
+27281f12-d0dc-4190-8333-b8dbf65ce4df,Foundations of Biology,Adam Hale,biology,6,4316,92.89,dbfe8e8df83930a20268c516ccd22b3195dc12ba29257a66116a1189c65c6989,True
+8a72bddc-9ed9-43bd-bedd-6984b2eda158,The World of Chemistry,Aaron Carter,chemistry,6,4644,93.08,d9a50352bdd5a1b5619af64220cba54dde69d3e7175b014ed4f832cb830adde4,True
+0a0c8d8d-f565-417a-90e1-8d4c91d0c62e,The World of Communication Systems,Adam Chen,communication_systems,6,4700,93.11,26107fb24f9f3acbd38c045ba2479354084a22439836dacb7e143e5b5b86d380,True
+f13e9f42-7448-4fa5-b7a7-9f627d4fc532,Mastering Cybersecurity Fundamentals,Abigail Schmidt,cybersecurity,6,4671,93.1,5cd35221b8426a6a95ee4fa234dba19da8e750b022b882a628342e0f6b0191e9,True
+6dc68a0b-e798-4091-bd00-0088848c6808,Data Structures: A Comprehensive Overview,Adam Ortega,data_structures,7,4973,92.8,d6badcf09c7eae298171d4580392817068ed7d59394f291ac43e4ec61d61d3e5,True
+f07333a7-091f-4294-8fbd-470ace41d04c,Introduction to Electronics,Adam Cross,electronics,7,4604,92.62,bfd3b8c99380920403170dc1d80a1d43c60a636ec270600a4505657db4b5f815,True
+982170ab-ddec-4608-aef0-c0836d3e533e,Essentials of Linux,Aaron Washington,linux,6,4557,93.03,c9f4b7a2313625558a6d8bd323c96ec185b2b00ebabe6340699ec88cfdb0a11e,True
+4dfa5e46-79d4-443b-8431-2488b1006fd5,Introduction to Mathematics,Aaron Hale,mathematics,6,4504,93.0,82bf7d45e505ecd60239bde6cc28de369fed3f24a0a8d230659a1760e97daa5b,True
+6825aab0-4668-471e-8ee0-84f51d0886b6,The World of Mobile Development,Abigail Chambers,mobile_development,6,4653,93.09,3ce54107fe70e1ef8a0dffb45358d03c5132cdc8143118b360631818cc61de7a,True
+1fadfba8-4188-44c2-8d6d-ec2ec221cc5b,Networking: Core Principles,Abigail Gray,networking,6,4050,92.74,a9e5dd6d44582ec590b6d0a26b58b17bbecc2b6059cbe4cb804a1164aab8cf19,True
+d16d9926-60a9-4309-a95e-c757d66c2465,Essentials of Physics,Aaron Grimes,physics,6,4774,93.16,70210af3291c3acf066579b7e7cf1ff3d2ef4800ea528d89b06bbabf11c4eda6,True
+dbd273f3-1dda-4120-b3b3-cbfd7d27063e,Foundations of Programming,Abigail Simmons,programming,7,4635,92.64,fc2c1e2aa261e4ab269d56aac5d7d85e99bfa4bf8b58c05ec2e3045c61726fab,True
+f857e851-699b-4f66-aefc-9c273691549d,Key Concepts in Science,Adam Brooks,science,8,5172,96.11,327c4eff2b6914608842cf7ae055f276bdd14269a465d2f5bc8cb077118e832e,True
+38615b4f-e5e7-426d-838f-0342f59dc250,Essentials of Swiftui,Adam Franklin,swiftui,7,4720,92.68,49340eab9042253fd74ab0394f3a977f7350fe6b0c237656c584c4b30053e5c7,True
+83cfaa08-1d0e-48e8-811e-36b38fefcb3e,Understanding Algorithms,Abigail Nichols,algorithms,6,4747,93.14,9cef0f2685091432a034900a2df449db5a60b046bf664b8aeb40feceecad1807,True
+27289440-272a-44ce-96c2-40f1db465155,Mastering Biology Fundamentals,Aaron James,biology,6,4219,92.84,68dad39e9d1a02651acbcb668a8102533dc712603a6174185df640a891c226de,True
+7685dc20-ec52-418b-ae13-b80a19e1270b,Discovering Chemistry,Adam Harris,chemistry,7,4664,92.65,aa59016c42aa7893868fbdb91ed959e3487200d7ed9711f434326e33e8debb6e,True
+e6676e27-cae2-4961-b965-21d380a8f4a0,Understanding Communication Systems,Aaron Clayton,communication_systems,6,4652,93.09,efd3243a570b2d3bfa635445d5dd5b76163f712c3fdb806e8c0b874733999556,True
+4afcb87e-bf7f-49f2-8e5c-087d54ee4672,Key Concepts in Cybersecurity,Abigail Wright,cybersecurity,7,5017,92.82,f5906e88fbef728a6b7624a5d7012dd822e92f580cd433e02277a58fc77a8b9b,True
+be366566-d92f-4e6c-8fd9-ed94228ed9df,Essentials of Data Structures,Abigail Little,data_structures,6,4044,92.74,7906a3edddeea7ec6a57459de1a7673d0ad72973610431fe84f8d81ef976cbfd,True
+4d5f50da-eced-4ede-96c3-61a826ec7645,Electronics: A Comprehensive Overview,Aaron Stephens,electronics,7,4751,92.69,d87d65cd2f001c3551e8ec56687406a14e2ea452e22320d73aade34af03281a7,True
+0d375d6a-7de9-4d11-8dee-19ff3e66248c,Essentials of Linux,Adam Patel,linux,6,4478,92.99,b9914eb9e1dfbfc797f3957007e5212400e52cfeaf7077c0ef21190d17673d66,True
+f53e60b6-8a6c-4376-906f-5bad7ff82375,Essentials of Mathematics,Aaron Santos,mathematics,6,4014,92.72,fb97bd318606fcccf0033bbbdc04a3cfec5a58b8d7cedb6b31e8ce59faf7fd43,True
+66f1bcaf-b3ff-4838-9a17-b2c7fd00cfad,A Guide to Mobile Development,Aaron Dixon,mobile_development,6,4749,93.14,c9ae4de15f112558cdc27c64e021f28444636b3a43365762d1d2121d65a613f7,True
+47aad8bf-9686-4f8e-bafe-efba7fbad40c,Mastering Networking Fundamentals,Abigail Griffin,networking,6,3893,92.65,7a018ff6bc47cd650cf8a49a65f581bb9778b995c1b158dce1a4190184f3c5a3,True
+e6fc1f5e-1e4b-4838-b2fd-f5c1d756c27b,Foundations of Physics,Abigail Holmes,physics,6,4641,93.08,e1faea2d8c5ada47a737482cc3a4c8dfc6c195e79b393793da3b74d6d55990a5,True
+0559cb7a-ef38-4dd7-a870-1d58fa270346,Discovering Programming,Aaron Connolly,programming,7,5197,92.9,6e27f9620a4a0157f3517dd3d904b7b1844b9449bf13072b46ff074fb6b7113b,True
+33787bbf-689b-415b-a612-695accc3f5ce,Essentials of Science,Abigail Butler,science,8,5077,96.07,8ac8bab100139a175e650510dc419c11d6e6b58ec7d886aaa37d0d6291bc753c,True
+ce44940a-083a-49c6-a371-a2e8e2f91fc9,Mastering Swiftui Fundamentals,Adam Hopkins,swiftui,6,4272,92.87,c06b4e25414d3f1e9f5c94c6244c2a3c00b8cdc41f8e62662374336fc2d891ce,True
+00134a1f-4840-4e68-a9a0-a1e194ee1ede,Mastering Algorithms Fundamentals,Abigail Kerr,algorithms,6,4688,93.11,35836cd69cce9b001721eeeabcb986342240ca1e149fc1580bf9f43a6a3588e1,True
+8541baa4-6520-4a72-8d03-a096305509b8,Introduction to Biology,Adam Johnson,biology,6,4758,93.15,79bd51c2464bfbb7dfa39dbb7c582365397228c3bf6a85f99faaaceb1bec04a1,True
+8d929ec7-7f76-4ffb-8e6e-8aa84b3b9319,Understanding Chemistry,Aaron Stafford,chemistry,6,4452,92.97,bd30795a1bec690808ea6f791ca8a761f4daef4bf4b06c3ff242173490ae34e7,True
+d4277686-25ca-4e40-babb-ce2f2121eaf6,The World of Communication Systems,Adam Martin,communication_systems,6,4663,93.09,53194096b1304c1c951a450e32074954ef4cadffe25037c44edc7abc9fe1d439,True
+cf352648-99ba-4191-aeb3-c67bd91acbfe,Understanding Cybersecurity,Abigail Diaz,cybersecurity,6,4558,93.03,a610606b48707f6c3359838a33ba4b93ac9f5682a7e29c76eeac70cc7d45fe90,True
+d2173d48-5da9-4413-8a81-6b6e46706595,Data Structures: A Comprehensive Overview,Abigail Dennis,data_structures,6,4465,92.98,dfa77a87357bf7d93545ee17d67a2980540ca8d2c51171b1611192860f1ce794,True
+b48f0f5b-94a1-42a8-aee3-5f6ba5ff03f5,Foundations of Electronics,Aaron Hutchinson,electronics,6,4287,92.88,caf2d7b36e8fbf9a7e8b54e84337bbc1e7719cc552e1738ecce08e12c178aabd,True
+e10f24f6-e727-4f27-846c-58b67527c829,The World of Linux,Adam Patel,linux,6,4645,93.08,02a768c5fe6a5412de48e51f1003d50dd67973d77f8517b47ed96f2f35ec0706,True
+911e8e54-6a4b-4946-8cf5-f0baf6167ff7,Key Concepts in Mathematics,Adam Park,mathematics,7,4589,92.61,ba6f884684df50872eb7f56267dff655f9094fd080a6c6662691092a639dbe01,True
+39a7c8be-5d93-43a7-abb8-38e41fb982fa,Understanding Mobile Development,Adam Curtis,mobile_development,7,5531,93.06,b1c8b7eb5a680d5f321f2318ddf222121d3282e6d3ef01481794b5f8f2759a0b,True
+5e40667d-7334-46d0-8429-1e5c22333bb0,Essentials of Networking,Aaron Barrett,networking,6,4890,93.22,dd0abd98549b7ce8c3829a969be5f8e8a0113e417a6cbebe9b292f6a537fbe3a,True
+bfcf86c2-d8ae-4b76-8531-433d6463c0e6,The World of Physics,Abigail Wong,physics,6,4506,93.0,7b7ec5acee2fbd6499a38d2644fd1984d3f2027e81c098fa82fa04b5c2faec13,True
+9e7659f3-9a01-4a23-a9b8-0549f9238ce9,Programming: A Comprehensive Overview,Aaron Marshall,programming,6,4661,93.09,449c3995d14791f32bca3d4d0e33cc5a9d5530812374c34e6f89e112ed277f7c,True
+154ee2d6-f081-4e35-be47-3348d7011b07,Understanding Science,Aaron Murray,science,8,5214,96.13,bafb9bb70207eeb8176bd8914e0e84e9818e4dc3e2ac895752e954a0d2cd3c9b,True
+4c9be425-766f-41ae-96f3-b76eb56edde4,The World of Swiftui,Aaron Sanders,swiftui,6,4361,92.92,ca71416984ff13de001be89bd11dd2a0262fcc82aa651f47fd44258cffda97aa,True
+c0446282-20a7-4af4-afdb-42ee023142e3,A Guide to Algorithms,Adam Jackson,algorithms,6,4201,92.83,1ab1b3f1381aa187526c3a0c4c36f2c436dcd6f034efd60fa899016a5916c275,True
+875a3826-b2b2-44b1-acde-3bd38fa0a917,Mastering Biology Fundamentals,Aaron James,biology,6,4218,92.84,8b951c9e035f3a49974f4ba1dc49e7abc52abfc5c8768c969df3e641a7eb4eee,True
+b8c367db-63a9-489d-b8c3-e1769e1ece34,Introduction to Chemistry,Aaron Craig,chemistry,6,4436,92.96,b88d6c60cab48686dde47889245734bf07b95573254e892395f4903df7e0b580,True
+26113ade-a740-4eda-b41b-6a98fd9c2b64,Key Concepts in Communication Systems,Adam Singh,communication_systems,6,4954,93.26,91af873f052a0f17c7392eb795733a8654daeb377b472e8d63b38e9ebb9b8c5f,True
+b36e252b-858e-4b25-9f1b-f77a869fe8de,Cybersecurity: A Comprehensive Overview,Aaron Mendoza,cybersecurity,6,4677,93.1,98b22746f7a89c5e0aeb653e2551550158590de822121004b2452cb132d37997,True
+adee761c-3382-49f9-9e45-ad85ede35902,Introduction to Data Structures,Adam Long,data_structures,6,4278,92.87,85db6e881320865b27f0db2b397f32e1c7bf85a3c2c82a54c0d8eceeb5b0e80b,True
+4287cbcc-8516-406a-bfec-ebaac56926d4,Foundations of Electronics,Aaron Dunn,electronics,7,4740,92.69,fd0d652348c8aa4a4c8b5d7bcc3f87f0ba3aa3631fb24eaea081b80e2537c68f,True
+9e10043d-50e4-4e48-a0fa-2784b2f9e5e9,Essentials of Linux,Aaron Newton,linux,6,4339,92.91,e15ee8111f4e81751b61f6b7f6a0746b502ada8570247c7799bf407060dd1a93,True
+716545f6-0ae0-4d01-b98c-a007b8978ec3,Understanding Mathematics,Aaron Tate,mathematics,7,4548,92.59,a7727b87f93060759c45808830f23e5135e5cdb124b062fcaf022ca80c384da4,True
+e45e7ace-7225-4d4c-bd40-603f6895e96e,Key Concepts in Mobile Development,Aaron Kerr,mobile_development,6,4974,93.27,87a9d8c4c6f204e2199232e93424c9d44e025a50437aee9984aa7189aac05ac4,True
+5dcb85bd-b12e-4d68-904c-c91cc4cdf165,Algorithms: A Comprehensive Overview,Adam Park,algorithms,6,4145,92.8,e94cfb1c4c482d5022a853d1fc36a59af23026c16aead6af567bf58e354d536b,True
+8d26d345-11bc-441a-959f-3807ec575eb5,Biology: Core Principles,Aaron Reeves,biology,6,4440,92.97,205f86957259c875a2588530304fa54ff699940faeb019531d452ebe14db6803,True
+bf30f903-57a0-4893-9df7-20bbc9bc0042,Chemistry: Core Principles,Aaron Webster,chemistry,7,4872,92.75,f75cf20d9fe29a1bf9c18290230b433993abb3555a0f2b149a521afd4609053f,True
+47b2f0a3-ef0d-4fcb-be68-127dc0760126,Mastering Communication Systems Fundamentals,Aaron Turner,communication_systems,6,4482,92.99,96a47f5641dfa9e623b5341be25287a4369d03cee9ddbb5e880136962412892e,True
+ba8196a6-b9a7-4c74-89de-d2e199dffbfa,Introduction to Cybersecurity,Abigail Rice,cybersecurity,6,4954,93.26,602138a7bb096314ab0c1ab7d9bd1cbead52af84b672fb9355e873d2f5cc53b1,True
+720c1e6e-64b8-438d-b415-af9a1cc92c67,Understanding Data Structures,Abigail Rhodes,data_structures,6,4172,92.81,c1b29f173424b77404c7ee47fcc4ce6ba10173a82bcd0d98dc84a77aef11e76a,True
+37ae2bfd-d603-4327-b7c8-04987c238c1f,Key Concepts in Electronics,Adam Park,electronics,6,4374,92.93,e920a0e81ac50236984277c94aba26878881ce757a720d73a8f4dc1c55bcc0eb,True
+453b0d6f-4268-459b-beb6-12e5f8ac7524,Discovering Linux,Adam Monroe,linux,7,4725,92.68,2cb75ba942ff31072517c311aaabc0d5deecc960264c67410aebace390fcd657,True
+10fe2161-0edb-4759-94f0-f60c4a9a7270,Key Concepts in Mathematics,Adam Bryant,mathematics,6,4677,93.1,dc48ddacb2af84a8a5de17bca54f04253bda7e72e4cc87422e8be6319eb3ccba,True
+1ddc9447-cb2d-452f-8d4a-9639542d30df,Key Concepts in Mobile Development,Aaron Shah,mobile_development,6,4403,92.94,6f11dfb552d5a82bc6e0c8b1e4fd3b338bb391cf24a666c01964b381e9ba8f4d,True
+4aa4184b-a11e-40fc-bc76-3b3de8d2406d,The World of Networking,Abigail Russell,networking,6,4503,93.0,4e5419a21c26a7a82b996eba25fb2194e472b4fc32e62b9a492c5ecfa7adfc21,True
+5b673ea9-452c-45aa-8f52-d2f4f4c69e60,Introduction to Physics,Abigail Lambert,physics,6,4432,92.96,10e3af84ac4eba42318676709b90254ec41d7e9648ff5c4b0bd8c5d650a4b9ae,True
+65845dee-4414-40b8-8c8e-7e8cef3a6bfc,Essentials of Programming,Aaron Ross,programming,6,4365,92.92,7ff4275caa9f323dee09f8d6157add30b4b62c725a06a3241d025de38e21a428,True
+84d440b9-85bf-4898-ad74-dd24b17a2fd6,Mastering Science Fundamentals,Adam Garrett,science,7,4961,96.36,f73a9468e1f00e64a44df6475400bb1158cbb1ab0eee7a4757314cc9a4d15d65,True
+676cb92c-a5b7-475e-a739-134a07a6bf6e,Key Concepts in Swiftui,Aaron Harper,swiftui,6,4262,92.86,b1064cffe5322794c9afe7187f990ef7804b063b510c4b6b7273c4125dd30c34,True
+5bba5640-5e43-4846-83d3-cbd5ffb36ac1,Mastering Algorithms Fundamentals,Adam Howard,algorithms,6,4271,92.87,1e468cdc4f8fa08f2fbc33e885ea41efdf3674f96411725bda3ff1e775c521ef,True
+67dbed30-0e5f-497d-bef3-6ba1b89c9590,Essentials of Biology,Abigail Watkins,biology,6,4097,92.77,bf79df13c3c5660855b438ed822b953b58aa97f5c3448895d87639c6692e4f0f,True
+c6c733ab-2095-4a95-82d9-3faa269c94b7,A Guide to Chemistry,Adam Hart,chemistry,6,4453,92.97,104f2c0439036af85524e51580b42bee9011ba12db0c80231833f79d03c6f7d8,True
+0f6549bf-3189-4aee-88b5-78dffa855729,Mastering Communication Systems Fundamentals,Abigail Stafford,communication_systems,7,5008,92.81,574dd4a73725df174bf4278cab9091129ddc85a633d88e1f1c173b870bdfd2db,True
+79864641-316c-40d1-bc80-563320c40af9,Discovering Cybersecurity,Aaron Blake,cybersecurity,7,5172,92.89,b64138ba1077da7d275d16ab27238402e9748e9bfa2e77a1ede50e805bd5a11f,True
+6b8c0b1d-7d3f-4d4b-91f8-450d68dabe3b,Foundations of Data Structures,Aaron Gordon,data_structures,6,4380,92.93,df1b8206d016a415d63d56f0b5a99a4fcca84438adbcd91dcee67e61bcc85016,True
+442537e4-8480-40d8-9014-32c7b6c0c9f4,Essentials of Electronics,Adam Holmes,electronics,6,4418,92.95,77ef1966b8e0b35b3b17c9780ea59308cb4957e7e3a115e83737fddee102137f,True
+a6283bdf-5158-45b7-b50f-583a41dc25e5,Discovering Linux,Abigail Quinn,linux,6,4384,92.93,8cc2b25d5b32ba79bd086be5683aa12717b8303acffd04e3612d1edb9463b1c2,True
+333183ae-6ca8-4c83-b729-05fe5f10d7e0,Mastering Mathematics Fundamentals,Abigail Wood,mathematics,6,4904,93.23,54edb0fb738d6b0936493c502ec2caeb0d49db2419e3064a6658d1b3197f6241,True
+671eb33e-8778-4c1e-9eb0-e70bbf36371b,Mobile Development: Core Principles,Adam Maxwell,mobile_development,7,5517,93.06,8abfd5609ccb0a92eef79885beb98eb4eeae4e0020c0fb328eee35493b1d557b,True
+e8bcb591-f314-42cb-b962-704a618865e3,Foundations of Networking,Aaron Dean,networking,6,3913,92.66,f9bad3315ca5f3563c329ebaf2bfc373ad3c375f1b921258b3e9ea9fb285c07e,True
+a4d3ab6c-bdcb-47e6-81fb-becc85441853,Understanding Physics,Abigail Campbell,physics,6,4749,93.14,07fe8bc41632eacfbfbe07502c7547263e97b4a9c8bc04b265d0af2f4d41ea8b,True
+6aa567ae-d61d-49c6-bcf6-8b009c157e7a,Introduction to Programming,Adam Lowe,programming,6,4338,92.91,d93b33beedff9abe56b61073027cf3c972e607e7fb640c682aa0253006668e5a,True
+bd91a55e-c4de-40ee-a170-8c89a27575f8,Science: A Comprehensive Overview,Aaron Wagner,science,7,4774,96.27,3b52863209a58d421aac19dbdd604a6e2765e82b8df088bcba1b20cb80cdd4c2,True
+142734a4-50ea-4f56-bed7-80de6fd2919f,Swiftui: Core Principles,Adam Chen,swiftui,7,4862,92.74,5c0811a1f9e8c0a6b561dd8f3f731c786861632af9d5021549aeb561ffc7117e,True
+99a46a39-84df-43c7-be9d-2048f730a320,Discovering Algorithms,Abigail Thompson,algorithms,6,4374,92.93,51e472dddffff2f859d59c363a29578d33d48e3c07894babcfdf0533bf8fd103,True
+5dc5e4d9-7d00-4f03-a1ff-8accba6ea3c7,Biology: A Comprehensive Overview,Aaron Campbell,biology,7,4838,92.73,26f5a382e4b20d38de84f66505ec3affc6072baf21a6581dbf6dde8b4bc2a7d9,True
+6534394e-78fc-43a9-8673-2c697f9e29d0,Discovering Chemistry,Abigail Webb,chemistry,6,4752,93.14,ed5854e189166de0084b9c522a4ecc0fe95f662d03388685a991119daf09c445,True
+3fc15d57-fb72-4155-ac7f-6470a959fd68,Exploring Communication Systems,Adam Maldonado,communication_systems,6,4553,93.03,db2c8b08e2287d7d132f612ee408e2401d4a93709666009312baa59fe82f4d6d,True
+0fefb600-04ee-41f0-8bd6-d5bf60f6e5a9,Mastering Cybersecurity Fundamentals,Aaron Page,cybersecurity,7,4809,92.72,1ffeefc15fcd8f7b44467810d530d178da885de998f26c9d4ca46733e2d58486,True
+9bec16c8-1111-4d85-9cea-f6c518b88092,Mastering Data Structures Fundamentals,Aaron Chapman,data_structures,6,4255,92.86,60dd9bf10254becd3f64dd6f6402a665c0a4bd477c1e8d3c4578e4bbd6582b1e,True
+d25e7426-0003-41f8-96b3-fa854cceb1e7,Foundations of Electronics,Adam Johnston,electronics,6,4432,92.96,c2956ca4b86f0f4487dc2d933091b7c103bbb4b712547d3489e8caa77706ebcb,True
+c18da94e-adf7-4c79-9d9e-c4279490d89d,Introduction to Linux,Adam Lawrence,linux,6,4181,92.82,62c0753b464e4b499741de9aa9138b16fe2a3ebee50199a0f82e7cdc27e7a00d,True
+857fd3b1-a8f6-4309-895c-5cfb7c28071c,A Guide to Mathematics,Aaron Griffith,mathematics,7,4811,92.72,5ca4adacc317061490ff83bfb5795384264b25a14bbd7dec76852bdbc32e88e6,True
+acca6ee7-f7aa-4b4b-bd4f-1c36adbb4c37,Essentials of Mobile Development,Adam Murphy,mobile_development,6,4762,93.15,f6e48409dc57407364e30662ee7f0286c0621a476bbd0b0693bf53abe378e246,True
+712d45a9-b2cd-49c5-8477-236294fe8da0,Foundations of Networking,Abigail Martinez,networking,6,4256,92.86,08698ff63b3349b2994ef9c6dee394300b41ab17920dbc3f835fa9b308277024,True
+f2f0e470-e8a8-49da-ae83-1fb4c295bae0,A Guide to Physics,Aaron Schneider,physics,6,4677,93.1,658cd14b01d312311159391b0688cff035d7a2e78633743a82cbf23b84a29ac0,True
+ce9c933c-091b-4412-bfe6-e19eb994ec37,The World of Programming,Adam Rowe,programming,6,4506,93.0,ccb832c52c19aae684c038320d0cde527572d28cfcbeb16035aaecc81a9e2c61,True
+51993a7c-69ea-498e-a857-2ec3d11209da,Exploring Science,Adam Campbell,science,8,5064,96.07,21b587e30a161eddc543dd5625184f50e20dad8514487e28494980a08e8365b8,True
+e881de60-d47f-45a5-a387-67418079c8e7,Key Concepts in Swiftui,Aaron Pena,swiftui,6,4579,93.05,9e22cb8b84cf46d1aea9b86e6540f5f1268fed6f387b62e9f2c216b9b9e23cf9,True
+c4680fd4-d119-4f62-9090-c823e958e647,Algorithms: Core Principles,Adam Ortega,algorithms,6,4192,92.82,4cd8961ab92140a9a9f0ab98ecb33966e12a31003e17b5d172d2663cc633e82d,True
+6a8d7397-d908-45b1-97e8-81de5f25e8df,Understanding Biology,Aaron Edwards,biology,7,4512,92.58,1d6cd96800b9b44ea37fb0511023362e32084be005dc92263ea4b2960f561bfa,True
+63535e12-0e06-4ee0-b902-8e2f38fece37,A Guide to Chemistry,Aaron Moss,chemistry,6,4546,93.03,1b2633cd6bb8b8e6c25170745745b2bd7986ce0540c47c321c2752ef70d51e75,True
+e857c36e-71c2-4b23-9486-07c77e2ea75a,Communication Systems: Core Principles,Adam Brown,communication_systems,6,4921,93.24,32eb53bc3871ad971faa5a3bc96bc6350acaa980659a90203796bdab21a95661,True
+e99cb1c7-ae42-48f8-9efc-61f3d8e8ee42,Discovering Cybersecurity,Adam Lucas,cybersecurity,6,4893,93.22,7151d33a25e1f426ad06976d6e22349c4baf5d6d5b45e7dbc7887e922e0b752c,True
+43f9ae90-96ce-48b2-bbab-9df61b91b363,Data Structures: A Comprehensive Overview,Aaron Hayes,data_structures,6,3687,92.54,1a2fde852b01629db0d06d7ea261a8c424053d56ac4057653d164a693a876c3a,True
+238ee37e-4488-4fef-b37c-2dc02fc3925d,Key Concepts in Electronics,Adam Sherman,electronics,6,4510,93.01,4e3b3e9998e90c1039cded7a906235a540845751e5cf4e186d2662f0d2a6b28e,True
+e83b4918-9db0-4f63-9ee5-31deb580b95c,Foundations of Linux,Adam Lowe,linux,6,4283,92.88,265fd58a4a9f1d242c1a59f71a5dcbbfc28f50441057737670d55ce6b36157e0,True
+90df34b9-4c2c-40d3-9b14-15a220d6cc01,Discovering Mathematics,Aaron Sullivan,mathematics,6,4326,92.9,cfaa024cd1b2818289cfbdf4588a36684f6d99524e7a4fc59ac76c908cb6b4e8,True
+34774eaa-7630-4cae-845d-9849795e6e7a,Key Concepts in Mobile Development,Adam Peters,mobile_development,6,4946,93.25,9fbe8565f531055241ae0763c68b7d67acf61366397fda28f3a4e0a25d31a1a2,True
+dce9272b-8246-48bd-9150-5da14b9bc57a,The World of Networking,Aaron Burton,networking,6,4164,92.81,79ff42d9f5fa6b8eda146f0947b0479abfe84cf12df7dd5dd815f0d538ee16c3,True
+b1478b75-ca52-45c6-a13d-6e979e52f266,Discovering Physics,Abigail Morgan,physics,7,4720,92.68,cbcd130a452e348e953cff3c2ea98425b8439268a440c3cfda003d0401ea336f,True
+116cf688-d876-4085-a74a-ec57a2c5b2d8,Exploring Programming,Abigail Silva,programming,6,4066,92.75,59688291f273f0135eb3dbb40197b568220583a6e4899fe2903abfb0974f9b48,True
+472e09dc-cfba-4675-92a1-294cd0a868ab,Foundations of Science,Aaron Allen,science,8,5082,96.07,95b586190673692514856140124ac877b8cfdfe7b35b08e9f261db8371f10855,True
+5d165d50-08a6-4d2c-b9ac-3d35b436f760,The World of Swiftui,Adam Bond,swiftui,6,4161,92.81,a91c4abdcfc1785194d764ba52557c2a12791343632597adc42c6e9d5b799148,True
+8ed5c6f5-d54c-4131-824e-ad7970bde667,Discovering Algorithms,Adam Bradley,algorithms,6,3987,92.71,de8e30d2148876b99ca3b040715d75c8a6f92e307d8ffc39ebea82869ecfee75,True
+e826b0f7-bae3-4d44-b5bb-bbbab2974423,Biology: A Comprehensive Overview,Aaron Hawkins,biology,7,4918,92.77,075cd4a34dc623c6f2c04c19670cde3668c20e0170fd8e08c6801a823b66fcaa,True
+94f1adbd-be2b-453d-ab39-9215ea39b6f1,Introduction to Chemistry,Abigail Webster,chemistry,7,4491,92.57,5568e17af04f8572d628d9398e9ea793db465cb3dbe8a6aa44fe36e6e3ffa59a,True
+eee6c51e-9005-46b6-b485-60a774b390a1,Communication Systems: A Comprehensive Overview,Abigail Ramirez,communication_systems,6,4571,93.04,b034f4f6618d80b67d073c14a207dd18f1e154831c5b1b693d3b599dfdef754b,True
+d148c7f4-45a8-4793-adca-60cdcdf917e2,Essentials of Cybersecurity,Adam Sullivan,cybersecurity,6,4725,93.13,c8cdcaa80327f7cde463be6945b386230d07856e38c42578df6a5b3530e01565,True
+c75b4d20-6a5d-43bc-bf61-c7dd8594ab18,Discovering Data Structures,Adam Hansen,data_structures,6,4295,92.88,8fac80a242fbd7005cf921ec7cef9c05854541da670b2817e7f83a73b483b3fa,True
+4fcb1119-af1a-41ae-9980-e8830506bcc6,Foundations of Electronics,Aaron Fisher,electronics,6,4420,92.95,fe4c645c50464e0d95c734e997e30a68867ec358f95b9a416692efd64568b314,True
+e0d65797-7fb5-471b-9929-f2cd472210ab,Discovering Linux,Abigail Baker,linux,6,4005,92.72,3ad1bc8b2044ec877f6fa7dee1e0ddad8e785bb7ed5aaeffd5d5abebf995e4c3,True
+ba975a6c-ede0-40b9-8d1d-15dc427101bb,Mastering Mathematics Fundamentals,Adam Floyd,mathematics,6,4478,92.99,b39273c2f6610e02badbb7e0e09f5cd4cffc0cefc3d4ac3d0b399594ccbb44a6,True
+825fb160-7509-4ff9-8c9a-8636398f9267,Key Concepts in Mobile Development,Adam Scott,mobile_development,6,4791,93.17,459aa9679b187824a112903e2797d8ff14f6b10cd5409939cd5e9aa250951efd,True
+3eff36dd-1097-461b-8cf4-2bc746ec9370,Understanding Networking,Abigail Hoffman,networking,7,4785,92.71,1860a6aff0762f27eed2a16637b4c7ea03f569ae0f6fe7bd056b39ec49e37e7f,True
+4eb4cb59-4a0f-4617-97ff-d69ba10b361e,Foundations of Physics,Aaron Jordan,physics,7,4620,92.63,80ea447fd09ecf16c5df26453a035833c31833d955d1a43d222e28d3096a20c9,True
+905bd332-7f4f-461e-911e-eefe753ce03f,Exploring Programming,Aaron Morgan,programming,6,4935,93.25,2e04bfc02fa71356d6239a26733d3e29c47dd8f2f92cd465f4adab6a5b3912df,True
+5792b7cd-c91f-41aa-b3e8-e8b9000c3313,Exploring Science,Adam Gibson,science,7,4759,96.27,6201af82b9af5ac59aafffecbbc5ffa164ad96aefa9fc7f68d7a728cb20607aa,True
+21091b21-a1a7-4358-85ca-bedb0e366e0d,Foundations of Swiftui,Aaron Bishop,swiftui,7,5109,92.86,5f8ed87a5c9c56835c755f492fe914feb51b1a19fac52413a00bc2bb23d1918b,True
+0621b532-11ff-40fd-8e0b-598c76d84aec,Discovering Algorithms,Adam Carpenter,algorithms,6,4695,93.11,42705901479ed7e66bc0f217fc4a68a7db90f0129d7a1a1e7628a91a54918509,True
+cfa81c11-1f71-4277-8c36-1bdd28bcac75,Introduction to Biology,Adam Maxwell,biology,6,4648,93.08,a221a44622f0f1a6b8ddbc3f327c7af7195cdb272b39a62501565cecb0b6eda0,True
+9811d01a-a139-4301-a4c8-e5840e0412bf,The World of Chemistry,Adam Montgomery,chemistry,6,4600,93.06,49100e4b4f68819722b6549adf53cb1adcb15c1b458b24e0dc5865e94d5d4675,True
+e9c5e763-9df8-4458-ba2c-5c3f8bdb54d4,Mastering Communication Systems Fundamentals,Abigail Hunter,communication_systems,6,4525,93.01,c6f305818422b8b307ddfad8b79c688116bda5356656fac72d6619f246152d51,True
+83dfa2c6-c584-4ea1-9ed4-5dbdcb115217,Exploring Cybersecurity,Adam Garrett,cybersecurity,6,4735,93.13,d9df7fc804cdf0cc98c4a490d48857bb618e483c4f3c4545ef346801dae1b260,True
+9d4ac389-45fa-4117-9070-920c6b0e9149,Foundations of Data Structures,Adam Marshall,data_structures,6,4336,92.91,00928ac98b720571d86767e6698f7c0d20bc128e01efda4a24e9dd561a97d395,True
+b5706ee9-aec0-4b3f-9a87-843381d18d65,Understanding Electronics,Aaron Hill,electronics,6,4615,93.07,966b79eddb6a88c0287a9cdc5784e2063bfeb9f38b75cb2baf7481d33ffbba6a,True
+dcb4d827-cca9-439d-8b50-3e406db35f6f,Key Concepts in Linux,Abigail Cook,linux,6,4292,92.88,18db3c090bf2657c4876962de2de541c617715f32154ef3e2c8eb2747fd11ade,True
+f757004d-d440-4322-8b1f-045d16ac54f7,Mathematics: Core Principles,Adam Jimenez,mathematics,6,4748,93.14,372139099e2dfe6d08a7c756dfd9ab4732b0740a2909f366bba8d187ae07c9f1,True
+45f551f4-db79-4b17-8e42-5fc90e39dc43,Foundations of Mobile Development,Abigail Burton,mobile_development,7,5216,92.91,93b807068f33a90d9858b22cb080b997594a5f9ab8f9d8ab014e491897b896fb,True
+6b529e90-d7b4-476b-b334-115ceafe5150,Foundations of Networking,Abigail Mendoza,networking,6,4091,92.77,52a99c6881b367b6ae894bb048d1a7570134308b319112f9fca9bb0b9c0fec30,True
+f2946193-bc1b-41fa-9c5d-a59f4bfc3868,Introduction to Physics,Abigail White,physics,6,4569,93.04,8d177b249845ebffac82a4ad08485fd6aec60ad72f3501fa1ccbbae8323fb55b,True
+c79896be-4c61-4aff-b0ab-b1a34231598f,Foundations of Programming,Aaron Cunningham,programming,6,4572,93.04,2d6a52212378ab237e008990729077a012a522b0f0ea10999b9ab51613cfe1b4,True
+56893024-f8fc-476a-81d5-eabe5531e899,A Guide to Science,Abigail Murphy,science,7,4819,96.29,e1b4a6476207d0151981e26698db3850a51e0319392db8cce315e6771b48deae,True
+60aa7b14-3b59-45a2-a6b6-1e4a73238fdf,Understanding Swiftui,Abigail Gardner,swiftui,6,4214,92.84,0aac88d9a9dc460164851e2e8c1f5d853e00bd40ac0396a65611450bbc891f78,True
+50fa1d0f-06ee-4fbf-b167-7297e86ba202,Key Concepts in Algorithms,Adam Olsen,algorithms,6,4372,92.93,b80e2758ce455040e82adfa79e798f63927f76291cf9204a5126b1969f299c44,True
+695b5fc1-1e2f-43ea-bdf2-2f33d32369b8,Introduction to Biology,Aaron Butler,biology,6,4535,93.02,d7011a822ba1b0f569f3ad16c76bf0806c9a1f579b2aff9deb19353f73b0fe42,True
+6b89a74f-5c10-49e5-aea3-9f1eb806f27e,Essentials of Chemistry,Adam Pope,chemistry,6,4847,93.2,9414ccb5b6d8eda05567772754c6d8a7e08fc2ab592b7c21f141c7bd734d8e5d,True
+f4caf056-4be1-4fb9-9425-2ef7bd25fcad,Communication Systems: Core Principles,Aaron Franklin,communication_systems,6,4837,93.19,1f9b746cdb1356f40bf10fe7dac457c39bab168f4331398569d287cfe8d8a883,True
+786f6f77-afe8-4310-9d71-ca68e872fa4b,Key Concepts in Cybersecurity,Abigail Lewis,cybersecurity,6,4954,93.26,964f3a2b4d6a7627134e0ab41dee553a228e4df3478aa7e6dffc3c2f669aa3e2,True
+4c18d019-9ee5-4a06-b7fa-1ef165874d25,A Guide to Data Structures,Abigail Lowe,data_structures,6,4459,92.98,522b13ea492007cba99bacf2580075751be80524c843e1d479d65f83bdf7bc5b,True
+b6f82dbf-a10b-4765-98d5-e5fffa8f4d45,Introduction to Electronics,Abigail Powell,electronics,6,4550,93.03,34e19fe95171462f2f13d1a2c241670373813519b0177b3bb534ac3f65aeac37,True
+ff019347-a99b-4e7e-9536-b09cdd9b2c29,Exploring Linux,Abigail Ray,linux,6,4074,92.76,10f58d4e0be101ebefccae9023f97e3b31722d82bbd52f5c83b37311b488cd3d,True
+f74c2dfe-db0b-41aa-bac1-c075c8488c27,Foundations of Mathematics,Adam Shaw,mathematics,6,4316,92.89,9b32cc5cc17d4b80a4f578690584b8ec751ae1b52d22996eb88f3cdd7c2c5ecf,True
+a193b445-e9e9-4138-80d6-1bd857ee586f,Essentials of Mobile Development,Abigail Watkins,mobile_development,6,4591,93.05,d9d380e1b32f0ac6562d7d393141a8586f4fab1f38c6bc1db51edcc6439b2082,True
+cf67e0bc-8e8d-4223-8d2d-e3e30e45ff4b,Networking: Core Principles,Abigail Stafford,networking,6,4892,93.22,28895da0b74d236b48888cc678dd2f351b14a8909c87d7808f319b0fe7f8f9fe,True
+deafbbf0-7c7b-4e32-bf2d-70a7cd9abdf4,Mastering Physics Fundamentals,Aaron Peters,physics,7,5010,92.81,cf1ecbcd142bb956bdf1c8f4f3b5a3b9fc579e9851dc9020c70715cd8bcfee24,True
+a54530ae-b765-41f8-92e7-b380fc43bb1a,Programming: A Comprehensive Overview,Aaron Barker,programming,6,4545,93.03,824ab1a8c1117e12ca64719b676d81a41f19fcb95e2d8028af5481da35c2cb15,True
+3b89a9ca-0781-4356-aa93-9aa7d106ce40,Discovering Science,Aaron Summers,science,8,5050,96.06,d274de817869a4976540a29414213f3041a9d5868badaa5552f2f9af3906c8fd,True
+dc72bf1f-57da-4b62-94f3-25d3f9883b59,A Guide to Swiftui,Abigail Rivera,swiftui,6,4459,92.98,29ad35ebc124307c0cf5813b865a35be3dba4ae94b27d88f248671b01dee4487,True
+b5fe1cee-c9c0-48cd-a830-9cad9d296e9e,Understanding Algorithms,Aaron Porter,algorithms,6,4311,92.89,abed3236005a83027c74d7fe717dac7f203ccf9c05b609d05ffb310437704451,True
+fe57b69a-64cf-4dbf-a66e-bfe9477cf2f5,Exploring Biology,Adam Kennedy,biology,6,4315,92.89,d7b5d5f2272d4e30d4121a5d946a86cc3ec187f95a33047358e832c306dab76b,True
+618d6ed5-54be-4c2e-beb1-cc2829628d11,Discovering Chemistry,Adam Hansen,chemistry,6,4392,92.94,36b44433fe7f6b6679476a8471c50009d0837351f9696f443aa685f01b2d3619,True
+bb7057ee-d407-4728-a5b6-fcf5a1b3e584,Mastering Communication Systems Fundamentals,Aaron Elliott,communication_systems,6,4689,93.11,b2097c28a79c924061a02bc62eb478148a082a5d3cfadaf8e306e62ba18684bb,True
+6a5742c2-08fb-424f-af17-50a6f8b4c361,Mastering Cybersecurity Fundamentals,Aaron Duncan,cybersecurity,7,5034,92.83,03cb73afba3a5b0cbece25aa3566c4dd3ef2b332d4a1e813d161d8739a47a1b3,True
+e6db1650-3e53-4a8c-98a5-3e50e94fe77f,Key Concepts in Data Structures,Adam Connolly,data_structures,6,4109,92.78,051663545b2f2026d0f64596e68217a764fe4cd5e0aafaee7c420509efdad916,True
+f836ebfd-af48-42d3-8595-aba93bc9b019,A Guide to Electronics,Aaron Farmer,electronics,6,4627,93.07,140a2f1f818b489c4be51bb4ca0a42c77770f3e6a9da746aa0aa131685fafde8,True
+01a6b8ba-45a5-401a-9c05-97640bbe85de,Exploring Linux,Adam Rodriguez,linux,6,4105,92.77,b93b49d3bda1786e40a32f4734b6e624ad3811f0093d25862bdb82a37bb43f7a,True
+bb475a2f-3e17-4748-8618-4cd0055cb0eb,Mathematics: A Comprehensive Overview,Abigail Roberts,mathematics,6,4624,93.07,29f1d5550a1c325b6543ff679d73cc0b7d94cc7ab5234bee10541255bd357279,True
+240a7cfb-1eac-4507-9624-d4d10ca69bec,Key Concepts in Mobile Development,Adam Davies,mobile_development,7,5156,92.88,10ce37dac5bc353ca0dbe8d6fe4520fd29c2ca2f1a79f8ce6009058c2003aeac,True
+e6f9793c-ffb5-44a8-b4fb-affc1a4adeae,Key Concepts in Networking,Adam Mason,networking,6,4268,92.87,9513cfa7cf89b4a5d2b12da9168055eb2d4d0e03c3808d039eb4f6a48149157f,True
+50809b96-e49e-41be-b5a3-9f1f9920fe2c,Physics: A Comprehensive Overview,Adam Franklin,physics,7,4810,92.72,b22201974f2b756371f22b930b99facb53d2948586f5ca4b4d06cc22a80ddb48,True
+a67dd5ba-31d7-42c2-845c-e12a6ab6060d,Discovering Programming,Abigail Woods,programming,6,4274,92.87,a09fcd7a67fef5027e8d279c3b933d4407fc528814df496229f270ef667dd3a9,True
+fcc526e1-85cd-4613-80e6-78251e368095,Discovering Science,Adam Barrett,science,8,5105,96.08,a0ec9b5c4ffd7960de27920b226a4d73bce1daab93397ca4485e11dc26e7f54c,True
+f70cd941-1151-4685-931b-cec04447a995,Swiftui: Core Principles,Abigail Kumar,swiftui,6,4692,93.11,ffb952044ae17020f4058971d03f04c8ce92f426ee9ecbcdeb43e4ffa5b0d964,True
+3753abf4-7551-42c0-9cc9-d3fe07719a77,Exploring Algorithms,Abigail Underwood,algorithms,6,4464,92.98,18d6da20e9c5a2e388a6530ca10ca60789fab08550628fc5ac5b439be34ffe00,True
+96494c71-448e-421b-9e02-7380c801d0f4,Discovering Biology,Adam Keller,biology,7,4573,92.61,c66ca8ef5b3b033aeb70f9ef0c20a82db95bb166c8f5f53c3b105e8fe4931c67,True
+e413b1c1-b2f4-4540-ac01-72b56179eeb8,Exploring Chemistry,Abigail Sharp,chemistry,7,4907,92.77,c478dbcc76a05d94b83f7926ec08c65995c188966974a88ca67102b539d0ee4c,True
+19488d06-7f9e-4855-9482-66938f480fc3,Exploring Communication Systems,Abigail Graham,communication_systems,6,4761,93.15,d361abba5bf98c18f069cfdcc850ee4089412a576b1ca149b7fffb6462f5b0c2,True
+1fb00abb-7668-4e40-85d9-c63ddfc4f1ae,Cybersecurity: Core Principles,Adam Mack,cybersecurity,6,4765,93.15,8a1aac2f59d9ed69ead0ae6b1304165ebddc11228b43a8d029f40e86cefed01e,True
+6af45061-dbb2-404c-8fb6-46e644671c76,Data Structures: Core Principles,Abigail Hughes,data_structures,6,4568,93.04,f9020bb27883571b0cf2f4e32a0e4d7c15d35de035a7d927d88906575027c82c,True
+ecc93b02-e2ab-4961-b4d3-c2bad80a0e92,Key Concepts in Electronics,Adam Solomon,electronics,7,4835,92.73,bd665583e09bf8cdedb13a0832e34dbc8be0e9edc09fa97f7b094770eb8ed837,True
+1c65caeb-654a-49bf-8d78-739cc6aef34c,Exploring Linux,Aaron Garcia,linux,6,4068,92.75,3b8b6dae4086623b5b64fe3b552c6aa7ba05c6b909dbe444aa44b1e786d80731,True
+5e9f37f3-e8dd-4639-bd50-d02b93e3f06c,A Guide to Mathematics,Aaron Franklin,mathematics,6,4530,93.02,d7a9ad20d8309cd00915a40a5e110b9932444b6c716d3611c333409e504ce51f,True
+f74cd3f3-a617-4de8-977f-4bac7b1c74eb,Mastering Mobile Development Fundamentals,Abigail Gardner,mobile_development,6,5054,93.32,00f210306d3999cea73f334770fa2b92bd1a819fda192b2e9cf4bc162e60ff28,True
+ca27f5aa-5743-4864-b523-8c4353f7285d,Introduction to Networking,Abigail Fletcher,networking,6,4137,92.79,e5f7affc6d7fdb384ae8b786cb67d54ef6bdc28d7433e0af02289ed89696444f,True
+efee24a7-a938-42ff-ab66-b40605962d48,Introduction to Physics,Adam Schneider,physics,7,5041,92.83,128a7e3162ab54b6e8957996cdcef1241caa66626b23e87ea969de5cfae07a08,True
+c5dbab32-660e-45f6-9665-35053b3e9ace,Foundations of Programming,Aaron Patel,programming,6,4420,92.95,ec77e290704734b68aafb17e745adb9b40c6c8bfd55e3d14a2249ff0e0142221,True
+ef1b213a-a2ac-4b84-a2e6-e985b45532d6,Foundations of Science,Aaron Ward,science,7,4991,96.38,5575d63cefddd5b1248687c73c26bf28e307d251f5ed3e55eba8ba3620f4c124,True
+3e6b2d30-279d-4b0a-86a1-6210eeac27c5,Introduction to Swiftui,Adam Schneider,swiftui,6,4430,92.96,85e6f1c074aa05ce975488270db74472345ea0c01d78c33f8f555bcf0115389e,True
+868970c9-30d5-43bd-a31a-f021ae6c7766,Key Concepts in Algorithms,Abigail Harris,algorithms,6,4460,92.98,1e26e226b6c8e1cf416c54511bc01910b5f27633345ddfaf7d6bde5fa69c8429,True
+9c5f3cf7-e0a0-4305-b286-299211d59e1a,Understanding Biology,Aaron Lee,biology,6,4270,92.87,2821de67a1ae8ee59a9043c8aa3057996ba286e8a67a9853808a11ab4cc95d86,True
+1b8a22d6-3c0c-485a-b351-64e8e41ef42d,Exploring Chemistry,Aaron Ramos,chemistry,6,4194,92.83,b3cea38579c48b3a2672e494139d8a68164b2ee4ac3995337de01f7a32ae2304,True
+d3892b35-242e-42b4-89e9-9d6a71438e8b,Discovering Communication Systems,Aaron Randall,communication_systems,7,4995,92.81,5f99326e094fa3be625d6e84e6e0e5fe1bd7ef3e0639bb53bfe6459a74d5df2e,True
+f170fed8-c18d-44ba-9b43-c6235124f405,Essentials of Cybersecurity,Adam Mitchell,cybersecurity,6,4846,93.2,4e16a1e6f21b90a7396a5837cd4ba3525bc8f6be8259a9dc0f9ace75a68d1ca3,True
+a3a6fecd-4441-4d6a-b2e7-73df1fba8bc0,Data Structures: A Comprehensive Overview,Abigail Snyder,data_structures,6,4948,93.26,f9ac210e94f7dcf9bde09065106ef54b21c5f155dc4ed78263f3caada254daac,True
+5fcf804f-02f4-4f67-89fb-a5ec246891f7,Foundations of Electronics,Aaron Marshall,electronics,6,4383,92.93,8b3cdeb2bea8dbe1649dabcf5bd7fda0c920e6da5420bb716dda18b3b06f44ef,True
+8323ac7a-17cb-440e-b480-4c2a6b107409,The World of Linux,Adam Pena,linux,6,4563,93.04,ea2a7eb53206b2bd1edee680e87d458af0c2e0b5233dac39ccd78c83d4b4ac40,True
+2bc3226a-233d-4a62-ad6c-642f58e3bbe8,Key Concepts in Mathematics,Adam Armstrong,mathematics,7,4558,92.6,d2b7f95cd08b895f6ef7d489f917d576166a78f008e9b00cfc177a216b7a73c7,True
+86afa8a7-5570-4255-bd89-92b365ca9b10,Key Concepts in Mobile Development,Abigail Martinez,mobile_development,7,4730,92.68,0b24a24f3fecc1c6352a0ca2d7cbf06a18f49246c74d322788e877aaa19ac28d,True
+901b191e-c862-4e32-9a07-c764f8453555,The World of Networking,Aaron Obrien,networking,6,4254,92.86,5df735349ad31f373060c5a9c603f7f6e28e777985f6fe0ad7a50842c75f1eb8,True
+80ac4efa-2f9e-4cdb-bc7c-1007d9099742,Foundations of Physics,Adam Martin,physics,7,5019,92.82,b0bd60459fd846c52023bc61a7f4a7a5508c6a479af17f277b8de03a72605643,True
+ee0ed5d1-5d72-456a-a1ec-aad837afb8c6,Mastering Programming Fundamentals,Aaron Hale,programming,7,4540,92.59,474e6dfdcfe38c0d36041c1f6b92b5c640aa95d191306e685385b331de293966,True
+61955ee2-71df-4e9e-8475-c1c89bc8dded,The World of Science,Aaron Carey,science,7,4785,96.28,c9e434afca9f557acabbb58faa2666405497e406f51a888aaf87575391eaf901,True
+c6b2ad7c-3832-446e-bcd0-e7effd2903f0,Swiftui: Core Principles,Abigail Ferguson,swiftui,6,4446,92.97,f3a99b96e8bcdb12e3fefd2c2ab9a82c036611325dfb524d0d704b0c05d1c99d,True
+3817d3a3-536d-4303-8881-86ca86c35c34,Essentials of Algorithms,Aaron Mitchell,algorithms,6,4843,93.2,e9511a5edefde0eb07b955b4af30598075e6480dca5aac14e89b2c166854faeb,True
+cb6cae7d-6c9b-469a-890c-18067183ab84,Discovering Biology,Abigail Holland,biology,6,4425,92.96,2b7e1285d098f3213aaadf33d4f8570d503166a5a7de4ad76afe7be6cdc05ea9,True
+851801dd-48cd-4f85-afb4-067c2af96f4a,Discovering Chemistry,Adam Kennedy,chemistry,6,4283,92.88,dd57df5bd82736a571fc3cb9dd259c829a4f64855372d2fcb95e9a8a801654f9,True
+5c34034d-cd5b-43cf-9111-9bb78944e0c4,The World of Communication Systems,Adam Ferguson,communication_systems,6,4995,93.28,66f597d01013a27b72bee0adfc3a4eb05d0cf4d2b9873550bb3ee0ea2080ab36,True
+1d3ba050-1017-4604-959a-23f3eb2c1195,The World of Cybersecurity,Abigail Connolly,cybersecurity,6,4697,93.11,c58b9ab0709a736b11e1e29e3658accc5e88323709a8d4cd298c6de5921de74f,True
+7073300a-8129-47e6-8893-1a5184f766e9,Essentials of Data Structures,Aaron Webb,data_structures,7,5012,92.82,421976da52c9e3c6de7b970d020af735db1fd0ea1dc670a1f9f858168486045c,True
+e7db2e9c-4269-446b-ac1f-ae255fbbef58,Electronics: A Comprehensive Overview,Adam Schmidt,electronics,6,4704,93.12,34509e5bcc3087d957bef5336052ff185e34a40360850f2716082e8b070ca317,True
+9c5bc42c-f562-4d95-8f38-92e24323d988,Exploring Linux,Abigail Silva,linux,6,4253,92.86,e3f5b9dc32c46928f5f569e037c8d4a3448dd71b68b03cdadfcf83d3f81dd9f6,True
+efca6c15-1ce1-49ce-bab7-54e5839f1c17,Discovering Mathematics,Abigail Russell,mathematics,6,4169,92.81,f93ee484a54c47c459405f15014f1beccd7c5e96eeb682156bf3873642430498,True
+e1bd7f6c-aae8-42a9-8025-3f1f83aac4e7,Understanding Mobile Development,Abigail Baker,mobile_development,6,4792,93.17,7c1b696d5ff8e52ee7f1fbb76753d5725e06f317921fcb51769731a0beb00d83,True
+24f90b39-5fda-4fa8-a4e9-70d5cf567f58,Networking: Core Principles,Abigail Perry,networking,7,4572,92.61,1f50473dbd9be9c0c2c221f3f8fbc5348314a2b33b8b786c4df4e83e25e1dbc4,True
+e77bba3a-7a59-478e-b169-e198082b467b,Discovering Physics,Adam Jenkins,physics,6,4262,92.86,262d4fc4f1e4ae5439aa4e89a7621f51865140a2d9d72c6ec3aefd53aed10c92,True
+4f11ab88-0d22-4a50-8a6d-36911f2340b9,Mastering Programming Fundamentals,Abigail Garcia,programming,6,4471,92.98,0ffde24205a12a52986d44892937ba4d17eca94cfeaa77a087eb8e005e34cee4,True
+cc939691-4a73-426f-a3be-875af2d67fea,A Guide to Science,Aaron Carpenter,science,8,5011,96.05,667f6640748d868e7a7d9a5a65792155eed5c108876b200cefda983f8cc2c430,True
+ef202172-f111-4db1-8a2c-4f2c8a1c8288,Key Concepts in Swiftui,Aaron Wright,swiftui,6,4345,92.91,2e70f5612c6c8012be0ab455bb611b137cc6298f0a5d3fb36ba6f6178981bb0e,True
+f6f9ca55-cca5-4b4f-9e7d-b8286b67ffb4,Foundations of Algorithms,Aaron Carter,algorithms,6,4419,92.95,94ed87a83cb757baa89ece0b2f8c4a14fd0824ba22608bb32432b94bcab92ae6,True
+a226aa55-706c-4de8-bfc8-c2d7ec959300,Foundations of Biology,Abigail Harrison,biology,7,4870,92.75,33d40a3a0593ea62522b10ce79863300176ea2204971ebcead4d8d5cc1d8653b,True
+7af7c5ed-7c51-4a54-bb74-389e4a307117,Foundations of Chemistry,Abigail Duncan,chemistry,6,4373,92.93,87a95bddf0086998c3b8af8865cbb8cc428183f41a6999220599d7a5091cfd13,True
+6c012548-b2d7-4e57-82a4-f3393ea7d3c8,Communication Systems: A Comprehensive Overview,Abigail Stafford,communication_systems,6,4542,93.02,4ce66fc3da27038cd674b40e9598ce204fe9407d8712d16c202521a3117388a3,True
+a2d32aa8-8804-49c2-bfc4-ec82b4011e2f,Discovering Cybersecurity,Aaron Morales,cybersecurity,6,4966,93.27,c77ca5e051a944c0d346e008d406726f29e71e1e0ca91316ae2b63526b3177de,True
+c257284b-fae1-4026-ab71-5a25faafb9cc,Exploring Data Structures,Aaron Solomon,data_structures,6,4488,92.99,c165fd3502ef67460aa4f2f73758eef798363eaa10ccde2ca8c97d4b328e2cab,True
+80289e3e-4d0c-456d-90d1-0c451cc936ed,Mastering Electronics Fundamentals,Abigail Fuller,electronics,6,4524,93.01,52a833b687e03768ae2677b21b8a9954cfc17153c789f62578ff47aac69aa552,True
+5cfe24d2-1e36-429d-a1e8-805582e636e3,Discovering Linux,Abigail Lucas,linux,6,4247,92.86,f930df1cf9e26e2360bc423baf1bad7c6194d48e84c27eb009c812412e49a280,True
+27348a02-21d7-45ed-977e-b52258e8ca66,Mastering Mathematics Fundamentals,Adam Matthews,mathematics,6,4705,93.12,01c99d87a1c6e07d0dd8a4999f3ea4d80d58b162370bf88c502d4771281367a5,True
+1583f53d-d4f5-492c-bc94-3e51c7887cdf,Understanding Mobile Development,Adam Singh,mobile_development,6,4716,93.12,b83485cf72661781fd427e91974d6eb61773f83553b53ca299952747b3acdf07,True
+d56d9a6d-ae5e-4e5f-a439-23c3228575a1,A Guide to Networking,Aaron Willis,networking,6,4538,93.02,b73d308c60126fe605ae6970ea26dafa6318834c278f2a6530fbe0583db7e723,True
+43440799-9bed-43db-bee8-91fab4b66aeb,A Guide to Physics,Abigail Vargas,physics,6,4462,92.98,5a6eaaf153eb4540d67f27e1a9d310db5c3858db22f1503601ff514b3ee0afa4,True
+73fc5964-3621-4246-8db9-ef53f1bbb30a,Essentials of Programming,Abigail Mendoza,programming,7,5028,92.82,2804faa3965417a2345ae9c05357be11989295b484b8f34c1acd2b26b8a3c830,True
+3b05fc6f-3a49-412d-96ba-d191894ce23b,Science: Core Principles,Aaron Freeman,science,8,5009,96.04,06ee5557b52d0ec2c5d3640119b4675c3e036dcaf4b041baa44061366e51c753,True
+10863f77-ef7b-4660-be96-1e7d6bdbe61b,The World of Swiftui,Aaron Nichols,swiftui,6,4161,92.81,2d4d6a70964724ef50d7b82d4b19ed0aaace4d80bffd4027c249f8995cf59a8d,True
+9069908a-476a-44a7-b86a-5206ccffa047,Exploring Algorithms,Adam Kennedy,algorithms,6,4373,92.93,be9062a52a70a890263140c3246264d2a1ac279b36d04460c153f682e7e87fe0,True
+d8c76d4d-41ee-49b0-83f1-a04ea06bbec3,The World of Biology,Abigail Palmer,biology,6,4072,92.76,30e191dcbc89d560bbcebce83d70ad57c08db3cbbb9ed7972528a3bd9d104725,True
+969fbad6-a3f3-4bf6-b2b9-ba7217b946ce,A Guide to Chemistry,Aaron Hudson,chemistry,6,4540,93.02,84e0de9256083832ee0b021af5ae4a4d4cd2e9ecfd554d133320b8140b726852,True
+4521d21f-b5ab-4660-a531-32d97556b4f8,Exploring Communication Systems,Abigail Parsons,communication_systems,6,5054,93.32,5e070e49092aff321a3a0bd06d4797907e264e06a37cb38b2585dd591064c103,True
+ab7a9e53-4066-47be-b668-19e76203d758,Discovering Cybersecurity,Aaron McGrath,cybersecurity,6,4545,93.03,058076f351cf893046c99302e9f8f189496e36f6703b2b2f6f582dbf6e620dbb,True
+a84bb0ce-3741-4028-8522-89264cd08ba3,Data Structures: A Comprehensive Overview,Aaron Wheeler,data_structures,6,4172,92.81,3ed7e97654f2bd617f43b10e3ae469f05c70a9dfff723880dc224c52d848fc0a,True
+d6d4a9a8-aad1-46f8-8be0-2167dbaf276c,Electronics: Core Principles,Aaron Carter,electronics,6,4324,92.9,f1a268bdbc38c217a40008d3feedad1be420bfac22db7cffb495d061f5e378c5,True
+c54ac36f-e154-4119-809e-1133948e7d1f,Discovering Linux,Aaron McDowell,linux,6,4040,92.74,4b4adc84f8aebc41aae7e87603c2c24e43b42c87f5b5b53c60e0d2b9e7079d0c,True
+461a3b47-1727-494b-9163-f79b0e3b9355,Introduction to Mathematics,Aaron Hunter,mathematics,6,4443,92.97,3840ceed563f619c2270b17ea2e0d154c109f877d4984b601713f07fb66711ed,True
+77a06dd2-72be-4e0b-b012-6382eac1b7a6,The World of Mobile Development,Abigail Bryant,mobile_development,6,4599,93.06,c847e0a955b6e7d8905d5b2ef5770377b83b7fbdaa4c2738adb5599e2d660f4a,True
+798221bb-d196-45ca-893f-9a68db3d05af,The World of Networking,Abigail James,networking,6,4104,92.77,16e7eed4f23ed9e2b7b879255547469fdff2084516ebf3f2ef280e50fc13608b,True
+ab0c86dd-c7fa-4770-a452-1a9f3a1b4e69,Physics: A Comprehensive Overview,Adam Drake,physics,6,4543,93.02,8d060e826e60ef1d622a0a997c6fed2da9303ce4d3770dd073ba0916ac41617f,True
+b4aa59a9-39f4-4f52-abf9-f99062d765ca,Essentials of Programming,Aaron Williamson,programming,6,4316,92.89,e1c0858dfe9f91738d3f052bcd1b45d3307f9b6e300c4c599fd69f5e0689a42b,True
+d09869ef-e428-405d-8ec0-8d709727bdc3,Exploring Science,Abigail Nelson,science,8,5051,96.06,d943823bf284ac22798e39e3ad8712d6e2a9d0104b756eded617c969f730b5e5,True
+b506b056-da74-4400-9bdd-29881892e213,The World of Swiftui,Aaron Obrien,swiftui,6,4395,92.94,a86624a648cddc9648981c4972cb127ce161057dafa7008652a9679ca3d8771c,True
+a5c5c882-0639-41c7-b661-90b165ddbfda,Algorithms: Core Principles,Adam Bell,algorithms,6,4456,92.97,961f8720a747b7ae80f49cd88be077d355433509dfb2ec70ca7076cf40f2008d,True
+4c8f6ffc-eb5a-497f-8f76-958658c48d59,Introduction to Biology,Adam Robertson,biology,6,4315,92.89,04452d77fdc7fd54ce9de026fd71e4b627fc3968f672e90b1839e6936d2328cf,True
+ae1834da-5597-4cb6-aed9-9c98f24ef2f8,Discovering Chemistry,Abigail Lloyd,chemistry,6,4487,92.99,1353cdf8c09cf26b9acffc22088e6141f9528f57773f6570f1d7481d92ae6e04,True
+5bb6bc8c-b5a8-4716-a1a2-e14a96a0a380,Essentials of Communication Systems,Adam Marshall,communication_systems,6,4679,93.1,b3e8ccf005dd1c2945885f42014b81ed13e6ff0c362043ffac447c3416852f04,True
+7ba006f8-8f7b-4a74-92b8-db6fcffcc1ea,Cybersecurity: A Comprehensive Overview,Aaron Ellis,cybersecurity,6,4850,93.2,5cec8665ee9942fe1a2d018f0ead7ee738a7f488d8c644b41f363a22138caa4d,True
+8ab5254f-3cbe-4150-8405-a187123d6e08,The World of Data Structures,Adam Reyes,data_structures,6,4303,92.89,de1758f71e766e73e8d4dfecccea57573a545263f4d2845be4741ea4e0a14443,True
+aeb8f153-416b-4e3f-ac80-bb41b0dd6bc1,The World of Electronics,Abigail Floyd,electronics,6,4351,92.91,68584ff2d6bd68f43207d69fdaae8266e2241a545fecab94aa909bc21cbca7b0,True
+c2c0a905-af0c-41b2-b475-139d47997465,Discovering Linux,Abigail King,linux,6,4526,93.01,90d1c43e5627b2f6930b3ace2987eab529f4ac02d5730d0b5bd31ac489491a2a,True
+d40ba362-94ad-44db-8d98-98ba4013e0c5,Foundations of Mathematics,Adam Craig,mathematics,6,4689,93.11,aaf8c90b95c457f990f4ea1ab91040519b044c98ff3dab0e27e74d32689e6e53,True
+2cd6b51d-6700-407f-a250-432fdc45056c,Essentials of Mobile Development,Abigail Keller,mobile_development,6,4819,93.18,a1dc5d18d44c0685eb6df8d56d13a0045fe94d1794a68bafc418a15358a8bb72,True
+cec439fd-94e0-406b-a833-ccebdd096501,Exploring Networking,Adam Bell,networking,6,4505,93.0,35a37acbde858e287fa5b0c84b36e0473f10a00d43d518b53abd552a78af1639,True
+7217a7e7-d2c5-46ae-9384-49c9d0e96f7e,Essentials of Physics,Aaron White,physics,7,4629,92.63,b9272d52d429ae1a88d2a9da442c90f48a9cc6bc97e4b3db3ee40402475f75b0,True
+fb0834ad-b824-41ae-bb41-8d15a63f798f,A Guide to Programming,Aaron Harper,programming,6,4535,93.02,664a8d9767c99ec7ffc11074741ba9b79b67e030f82f035e7d5c720ebc823dfc,True
+b268751e-4c27-4f7e-9640-2aa48f1793e4,Mastering Science Fundamentals,Aaron Cross,science,7,5134,96.44,c53da7849df8c4d58037fce51d9dc471c01834efb27a8570a413da50bc52feb8,True
+6e9d0d00-8227-49be-9ed8-f0272ee58b10,Swiftui: Core Principles,Aaron Shannon,swiftui,7,4431,92.54,540a9504d4e6be4547231f27c2e20459b3cdae6987aa5da6ebe6d282ba788f91,True
+6c89be59-9cc3-4e96-a34f-31fff727fae2,Mastering Algorithms Fundamentals,Abigail Kim,algorithms,6,4048,92.74,a4a36d4c828dbfdbf67b80d5272ed974689a9a9edb7e4e1ed4d15b52da70f88d,True
+bb1c02e4-25b3-451b-b758-a5bd80315770,A Guide to Biology,Aaron Coleman,biology,6,4593,93.05,b80813c36c16306319b2965970f11e79f075068d18411149c498636326096be5,True
+5dcf19df-97e4-45ad-99e7-7a87dd1e631a,Essentials of Chemistry,Adam Stafford,chemistry,7,4499,92.57,681274ad4794d77d0c941cb590c2706a569f09216a63041c687a86262d9f3031,True
+f2c4805d-6722-4d31-840d-5ff4afd5dfac,Essentials of Communication Systems,Adam James,communication_systems,6,4862,93.21,ac6b3f2a5210dc4e60aeafc0087ed5783d9556b8a74b33a34010ac0fe63efc15,True
+3fbc662c-e5ed-40eb-869b-a5d8b24c83a0,Introduction to Cybersecurity,Adam Collins,cybersecurity,6,4500,93.0,040e8464a09f1a2e5c577f68492fdddf0132ee716168cee89bf04a470a0dddac,True
+62298941-613a-44f9-996b-31f8ba117e8f,Data Structures: A Comprehensive Overview,Aaron Dawson,data_structures,7,5340,92.97,025f3f77280f73cd474ae8f6a38e7f2fecda749e61174abf817523baca6c6116,True
+6bdd2564-ab9a-4b1d-b1d8-a57015d3dc48,Essentials of Electronics,Abigail Ruiz,electronics,6,4487,92.99,e9f4332d2d085804ca1f425420888ce6fd030d453532917760d375a65f4a0a50,True
+c54212d6-1eee-4ff8-9461-3e857289ada3,Key Concepts in Linux,Aaron Francis,linux,6,4366,92.92,a583eee71cfe1910b049536611191162db8d89fd227d458db8f7c2464a1d6df4,True
+59fe7fdb-c4cb-4437-80cc-f9096bc4a76c,Essentials of Mathematics,Adam Douglas,mathematics,7,4987,92.8,e386e856b3c25a39a3514c9d5628f59a011ed83fee43f0761ae13ce99abb2392,True
+4fd33ee5-855f-40d5-8ff9-768b5720cec9,A Guide to Mobile Development,Adam Foster,mobile_development,7,5338,92.97,d627726f01cfd3ef21c4baf30e3d8101cf9aa2ef44154f0fdb4cb5cb04c73cf9,True
+8aba570b-9627-40a7-aae8-8c38a6fb59de,Mastering Networking Fundamentals,Abigail Wilkins,networking,6,4532,93.02,445db5a2613424b5725289263d54f9de770baf1f6abd504cef3a405c0c3a853e,True
+7e0f06a7-c15e-4fc8-b2e7-de9edbf6cd90,Exploring Physics,Abigail Moss,physics,6,4311,92.89,b5f4786563876830f134f1a469908577a4557ff5f6cbf023d7fe5e9f5ebabdc1,True
+4b6ddca3-7786-49fe-bb6f-5b49be7b1292,Exploring Programming,Adam Armstrong,programming,7,4601,92.62,957deeee8aaf624c390f75a6ee21e862432aa3b22d2208f2e1fbbb6619e1d520,True
+213a027f-7b30-4254-bc36-88d22e447e85,Essentials of Science,Aaron Cruz,science,8,5257,96.15,709045a855a8bccfe5280c9f0518b360e1b6f014e8a36d67c53113619d21c39b,True
+a11b6763-6625-464b-bb3a-02f2617fc085,Mastering Swiftui Fundamentals,Adam Spencer,swiftui,6,4126,92.79,f0e4162145ce5dcdba37402bf8aa42c8d6ee69e5ce0e1e5a87ed99ef15ee12ae,True
+fffbd87b-5559-438b-a3f8-8fba55a060fc,Key Concepts in Algorithms,Abigail Ramos,algorithms,6,4827,93.19,af8ed8c8376b6d37bcde76466a1fa0bdee9aa7047351e6bc2d7550b2e97bab56,True
+122c521f-dba0-46d7-b1f8-8f70ea62e0c5,The World of Biology,Aaron Duncan,biology,6,4629,93.07,d06b72755ecbd0e965df7907076866c2da05dc27f1cb6784acddf73d1b4586a2,True
+8a3dd06b-f56f-4b60-a70c-d59fb5c32f99,The World of Chemistry,Aaron Jensen,chemistry,6,4201,92.83,d2ade66dbe1e20590f04f2440d87c48eb8df167859d8bd6e287ad0f2d17f9dd1,True
+07344e82-e450-4541-952e-13ece9e6a02c,Communication Systems: Core Principles,Abigail Monroe,communication_systems,6,4404,92.95,123f7428be035a7dc5d83ee9f5c0033eaf08d78ef6a408198d41ae9f5c43b499,True
+93435179-1ad3-4994-a8bd-cf82f49239e3,Understanding Cybersecurity,Abigail Chapman,cybersecurity,6,4611,93.06,bd4366784fa35be4cf50dc7e9eb552bfb9346a9813f1bf94d2a5ebe92b87b36e,True
+9d203c81-ed8e-42f2-aa16-d4e2d0287a37,Exploring Data Structures,Aaron Fernandez,data_structures,6,4498,93.0,83625ea033522bf553ce69e254451e9f137f714ba88c2a7806481dfd3f890778,True
+2e1c29bb-2fe6-469f-9cdf-f68b485b8eec,Discovering Electronics,Abigail Green,electronics,6,4041,92.74,74c1c1df4f0abfab562b389f773c9c5a779a710c4791c84435ed8653f1f737c5,True
+ecec4885-8ce2-4383-82fd-ad7ed32fe641,The World of Linux,Adam Owen,linux,6,4226,92.84,ca0d07f17366c5fa7b888d11c3d9dfc78cecd92af5585347ca361507d47ac75a,True
+351705da-d02b-4531-a23c-11336b36e6dc,Mathematics: Core Principles,Aaron Hart,mathematics,6,4339,92.91,bb3c05e09a4e2003fceb72045372816707c5669f7b8b2187a6b8e14e011361c4,True
+7dad29bf-7090-4ae9-9928-e0995d50c18f,Essentials of Mobile Development,Adam Fisher,mobile_development,6,4879,93.22,9c9261c269605eb09846552ef71bfb5648f5142c4622da880ed459641303f5a8,True
+66cd7a98-32dd-404d-a97b-29f1d6cf77fd,Networking: A Comprehensive Overview,Aaron Fletcher,networking,6,4494,93.0,24d093c6f6cc260d0462e21a725814b7ab5ef630caa0d3f4849a6b6a6bb1f274,True
+647d802d-3bdc-45b7-b236-7b9750e523fc,Essentials of Physics,Aaron Norris,physics,6,4901,93.23,99a7b3130bcb621eeb95c1b9a516225a7f7ad9aba5ed7d927d6807c5a18375d7,True
+81dc4ba6-0a7b-40f8-8de6-79d86e49de77,Exploring Programming,Abigail Evans,programming,6,4380,92.93,9cfca2b5ad5fad36883aec2ee175b93216b5d6c73411d588552cc70a0035ebe3,True
+6637f745-a17d-481b-b66e-760235ed98ba,Exploring Science,Aaron Thornton,science,8,4965,96.03,c42a71d3fe80a714fe5f6f02d5d180533141cefc30b15f69aaf92ce98ce829d2,True
+0246959c-6af6-4421-9de4-facb377c8a59,The World of Swiftui,Adam Chapman,swiftui,6,4200,92.83,a1c75d780f27f8325cfc9c62b14afc7dc91412173f5173a7e98ec614418e6642,True
+b84e6032-1498-4714-a61a-4b98e46ff31b,Algorithms: Core Principles,Aaron Ramirez,algorithms,6,4679,93.1,93d560f2c99d335dcf3c40619ed2e7fa9163864ed35137a20282cd0f5a559282,True
+b0d0a918-bd49-4e81-bf22-bafcc475c5cd,Discovering Biology,Adam Strickland,biology,6,4635,93.08,c64f4c9531c4e94c0a6b4027aa0fe140c57d7e5bc1c3646ade33a5f146b04ee3,True
+faa87a0d-7cd5-40a3-a48b-c491b7f35400,Chemistry: A Comprehensive Overview,Adam Simmons,chemistry,6,4365,92.92,01a20245dead53f48077f799774e16afdba2f61e844f76f512212a2297cb367a,True
+01d99c92-2a20-4b7c-a031-673e7e692ed4,The World of Communication Systems,Adam Chapman,communication_systems,6,4686,93.11,6025530c2698599267c12a806c099599cfacbd43dce24b76209f756cff0adc96,True
+0c5d0b8c-db97-4e5c-b581-3e78e79c098f,Understanding Cybersecurity,Adam Rose,cybersecurity,7,5051,92.83,d62692119cdabfdafc7a466ed90b2498baff8c24ec01107b7209cdc7f1727bdf,True
+37a3f064-e222-4593-b04c-a80c3c9732cf,A Guide to Data Structures,Aaron Randall,data_structures,6,4467,92.98,54de17d01636745ec6176edbbeba51c3cd471196859c0b4938a6d61a0c70a337,True
+f8769a1a-b410-4c97-9e95-8dac4e38d50d,Essentials of Electronics,Abigail Vargas,electronics,6,4296,92.88,50d4b1b89120d4d398184a9db0aa117084bd53abf3939194fb762d64e1598d80,True
+41f0f9ac-2a4c-4ed6-9527-86da0134f32a,Exploring Linux,Abigail Franklin,linux,7,4731,92.68,eab653688e203d631e2cedd6e6b8c4ef6dc189aa4239d4b2739ad2e1267a72bb,True
+27ea89ad-1d02-400f-bcd5-516d76ff5889,Key Concepts in Mathematics,Abigail Ellis,mathematics,6,4356,92.92,33cb91eda070ebf762233efa256cfbee941acc4366918f75c33547f01b15d221,True
+e61d6f67-6181-47c9-8db7-a7632794ad4d,Discovering Mobile Development,Aaron Harrison,mobile_development,6,4881,93.22,204f1dba5d33b34e7f0a6904f3787de469fadc6165a477692e09960a6b54bc41,True
+d3037dd2-956f-4336-943e-27f7e0eb5fed,Foundations of Networking,Abigail Thompson,networking,6,4231,92.85,77c4a8873c20f0bdad69631ca3dc92986eb18f8144d86e78b8a4950e6e6f0b99,True
+0d8d19aa-046a-40da-b24b-174a2c0be2eb,Discovering Physics,Aaron Holmes,physics,6,4814,93.18,257550b205d26b773a5ff304c2514876b785870f3c4ec6c1430cf1ab7b8b2c71,True
+d1d19f5c-8af9-4840-8504-5adeb34a8e49,Key Concepts in Programming,Adam Cannon,programming,6,4246,92.85,5be987d55b2d9de257163cb8fd053a90898326053f2cea7443554ab81e14bbf3,True
+8b79056f-efbd-4bb1-b3de-f5fb6f6ce117,Key Concepts in Science,Abigail Singh,science,8,5276,96.15,03644384d9978c0e81a4724201749665db9b83044773755fc166074db1610d1f,True
+7a3ce190-bada-4e05-8bbb-2a130d4b9711,Understanding Swiftui,Aaron Green,swiftui,6,4199,92.83,bc2c878b29e622c8ec1a1c28e3db1ed2ee2e88a0451e0362ecaa676635cdfd23,True
+830350d9-0c02-40a8-8d93-28e7c75f1421,Essentials of Algorithms,Abigail Ortega,algorithms,6,4281,92.87,fd8eced56b0c59ab8f9d1b5a89c77746e128c800df6d6011221f44d4171c4f33,True
+78158bab-4b00-4877-bc5b-fa28bc452ada,Exploring Biology,Abigail Wallace,biology,6,4491,92.99,36d9b64a29e7b12125ba5cd4f22264984018fce8984a1d6f57beca189c11d7cc,True
+dd779af4-44e4-4b65-9d3e-c95cda104b1a,Introduction to Chemistry,Aaron Griffin,chemistry,7,4625,92.63,8f331b608ab4935645c7c89f1d927c1330c45d1d582a6c4afc4bc88a45ea666f,True
+0c3aaef1-b030-4126-acac-64ad1f3901b8,Exploring Communication Systems,Aaron Shelton,communication_systems,7,4723,92.68,3e53d2fcce6448af10d0f28f178e7b99865b82e55458b2ae6e33773921b48bd8,True
+db2eba32-efed-4928-a137-a3a42a066d05,Key Concepts in Cybersecurity,Abigail Davies,cybersecurity,6,4577,93.04,058eb32753516ef71429f397669cff0326d2dc23232b46f4a4f9a7b3b02af428,True
+f9b9494c-2839-4abc-b1d7-cd46744c78ec,The World of Data Structures,Abigail Howard,data_structures,6,4107,92.78,c5f284f0d66b2317f43083aed427505575ed86ece8a0133d386f5bca0db2ae56,True
+2a15c42d-6faf-4e80-ad31-491e12b15133,A Guide to Electronics,Abigail Jensen,electronics,6,4393,92.94,9f194569a6c29ff927bfa6fe378a9891e1a94edc06bc654c70183bb75eb2167e,True
+710cad14-83c0-4c7f-9b2b-b4113aa7939e,Exploring Linux,Aaron Long,linux,7,4769,92.7,ddc6b6096234c706fee90388cc2c39a7ec00c3f6dbf772d16da3c332bca64489,True
+6a4f1a18-4f42-43a5-a523-d1e7237eeeb4,Key Concepts in Mathematics,Abigail Newton,mathematics,6,4448,92.97,83ad1d0304e92cbd46ea1eb20bf745518bf5e03c079624b612d526d0058f3187,True
+8d7cee7d-2ce9-4e94-83d2-45b32fb6e6fe,Essentials of Mobile Development,Adam Chandler,mobile_development,6,4830,93.19,4fbac2a44fb4fa814d448df7914f9543a73f5e3be671af2c539a0f55f58f4599,True
+fdfcfe7d-fca4-47b3-ad50-85b06db96c05,Key Concepts in Networking,Aaron Griffin,networking,6,4243,92.85,3b3e07e620ea1ea195bd17b181b790d40d6a995dd27e2570f83cb2040ab65266,True
+1790f19a-03b7-4eb3-b830-7e588389bd5e,Exploring Physics,Abigail Carson,physics,6,4644,93.08,764f331d153f0c2107828c786499e1784afab5f24bd50a3b19134fc580f22cf9,True
+8fcc07dd-ac6c-4a0a-b702-9e358965bb99,Introduction to Programming,Aaron Ford,programming,7,4873,92.75,b7179a5bea35542a6f305a8ae3e32933e755cb76803696878394ebfb437e60bb,True
+5d328e53-387a-42ec-93ed-1d36da7f09af,Foundations of Science,Aaron Simmons,science,7,4824,96.3,deb0af4bcb5f23706ea46899d621c5e8305145efdf854fb39a05f454980ff432,True
+1526e6a0-7380-4567-ae34-e53de35c347b,Essentials of Swiftui,Adam Rogers,swiftui,7,4775,92.7,18adfaadfc71f473d42eccbd9202260f92b3b8e5f6bedac9b0c1762e766bf640,True
+50eea235-eafb-41f3-9c0d-536902360185,Essentials of Algorithms,Aaron Carey,algorithms,6,4132,92.79,698a1484a57e88116b0acd217382e85d7b34acd4aa0f9b40b53786b965b5a571,True
+c07bf9d2-cd09-481d-a940-932feb601a1d,Mastering Biology Fundamentals,Adam Powell,biology,6,4649,93.09,4dab982d5f04cee25b957414a4983da767d5957273374900e65b73b9a2f9ab75,True
+769d7164-6f44-44f2-b8a0-0de770834ac1,Key Concepts in Chemistry,Abigail Evans,chemistry,6,4088,92.76,c4fedb33141fb2b0ca8b308db7f1e12d0be58630782debea299d76225a56927b,True
+8daa5e91-296a-496f-955b-fbb1000f191b,Communication Systems: Core Principles,Aaron Wu,communication_systems,7,5135,92.87,011763d8db3f9dff78113d3613c85b3b7950310c20d2784569579013c468c3e5,True
+25e806ee-a60d-49a7-96b7-cbd66be4e165,Mastering Cybersecurity Fundamentals,Aaron Monroe,cybersecurity,7,4831,92.73,2f47ff49445a18544e4dec65a520f290debb43149298f6fae0c370ee05441ab0,True
+4e8043f1-4e54-4902-bbaf-78405434159a,Understanding Data Structures,Abigail Lin,data_structures,6,4377,92.93,68792cb5250633e3361fbfd5cabc296cbbec0246dc12b3e2d00048e01e72218a,True
+ee768b74-cf66-4c0a-8f8f-13f6fe99a32e,Key Concepts in Electronics,Abigail Harrison,electronics,6,4230,92.85,1c5a0bd22a89b65ab37595169059ad56e03e370ccf89d4df596e7707148d943d,True
+098cc83c-77fe-4403-8423-683b29a8a24b,Essentials of Linux,Aaron Walker,linux,7,4712,90.17,b858c2e2b49e08f45131786ba66068218453c7fb94512fb8ab558129c23f35a1,False
+91a621c0-3dde-46c1-9c1f-1a2fa62284d3,Foundations of Mathematics,Abigail Larson,mathematics,6,4585,93.05,4d7284f72a475f5e039d8f5d3ca4446b461763d4e04d169793d4989bb88306ab,True
+a0209bab-c86b-49f9-9156-fc212bbbeb01,Introduction to Mobile Development,Aaron Newman,mobile_development,6,5099,93.34,8c887944bf6299add121d9afab6ee49a646b1327824f4034ed8f3d85ca1b32e4,True
+e0dfab06-cac9-4350-8ca0-76079fd95ee2,Foundations of Networking,Abigail Hoffman,networking,7,4676,92.66,e785c1d64d9eeee6f4f092ec64d736d2c56c99c3cf056e6724274ddc6e51ef27,True
+427dcd51-7eaf-41ff-aeca-ffdd44d13dd3,Essentials of Physics,Adam Mack,physics,7,4671,92.65,ddfd822c131134ced9b3df2381df060b30848f18241414ba177520568142b8c9,True
+68a13569-6828-43d3-9e19-4fb670c6dc64,Discovering Programming,Aaron Webb,programming,6,4584,93.05,6a194158ddb1d2bf2f80b3032990d9aee5e167ff6457178339db4c0347454053,True
+f4455ee4-4ab3-4632-97a7-bf49339aac5c,Mastering Science Fundamentals,Abigail Todd,science,7,5009,96.39,8c2ccfd4579770d8a68fddc0b49cf2a2845e21438e3d7d610dae7c4884aa5ed1,True
+5e146d4d-ec8a-4b6a-bd6b-7799165e0e02,Discovering Swiftui,Adam Armstrong,swiftui,6,4483,92.99,0e9a7f1fe71c21f0fb10c3a257fc8bcfde6a77b675e0709c8b8605089ee8d6fd,True
+00a58e08-89b2-411c-aca2-ee5424302e0c,Introduction to Algorithms,Abigail Reynolds,algorithms,6,4585,93.05,3883399fb79589e67dcfacdbed480387d01ffed0ba55c66956ce3c9f974d9a9b,True
+56ea4e34-792e-4816-8275-3c7391de67ca,Understanding Biology,Aaron Larson,biology,6,4466,92.98,84e09cec7e95c739681f12c9c0f99502705b1c520064057cfed62b9da117f767,True
+b2172334-ecd2-4ec2-86b7-07df50c5b9a2,Mastering Chemistry Fundamentals,Aaron Vargas,chemistry,6,4712,93.12,ed3b4583b5394eff088a32d17405cab9a631c44e3b5887ffb6fbd88efcc3faf9,True
+75d52416-1b7b-4749-9680-94c752f5e779,Understanding Communication Systems,Adam Holmes,communication_systems,6,4537,93.02,f624a619cb205897493584ebff01add4d1b38d995cf3bf4d600f7197daecf899,True
+43c81de0-61aa-4760-88b0-d6a87e8a688f,Cybersecurity: Core Principles,Abigail Little,cybersecurity,6,4470,92.98,e78a439855e9d8d0d3ca4361179cfae2dce8a53e0c4d2fab43b7c9d92f82286b,True
+a1173e77-d4c8-4b8d-bbde-230fb1c7e944,The World of Data Structures,Adam Perry,data_structures,6,4150,92.8,6ca30625f6191b092979c13e3f226f1e9ad526cad4b14fca2e2203215c85232a,True
+7d311bb2-fa66-4881-bbc5-115bb9ce2419,Electronics: Core Principles,Adam Brown,electronics,6,4387,92.94,bc63790bc43190fa0b2a3346e4c009c5e0d880bf88ffa03f374f7ee1a20ec735,True
+a6ee071d-deca-42a0-82ff-b067927da5fd,Linux: Core Principles,Aaron Mills,linux,6,4643,93.08,d01e1be681b9f0dcda6849a6467ff217cb0e5aaeedf626f4850733a4dbc5a975,True
+9e91aa58-5aea-4de7-a320-ed9d36eba714,Key Concepts in Mathematics,Aaron James,mathematics,6,4600,93.06,a3566ca0c668e59cb25cd2c61e33b1fe12223cca6364024b93d7479e966bc7be,True
+fc0729c7-0254-4f7e-bb0c-ff0484aa934f,Discovering Mobile Development,Abigail Harper,mobile_development,7,4887,92.76,e81f3d83f059147080d7062f1395227103a2b44da2d053c50eaddbd877d7bf68,True
+00b5cbf7-7e9c-42d6-8298-531b934b02ef,Essentials of Networking,Aaron Miles,networking,6,4307,92.89,01ee2e900ed33d8bd9b327b3b436a8c4f67450757cdcacd40f740132d4ed9a29,True
+e8f51627-7c3b-4ab6-8ac9-5d20896743c6,Physics: A Comprehensive Overview,Aaron Fernandez,physics,6,4497,93.0,238d4a226fd40cccb1d95b44a3baa41654464d8e32b2fc93fb42d108192704e7,True
+b2b17c6a-5276-42ad-bb3a-290fdee1b4bb,Understanding Programming,Adam McDowell,programming,6,4630,93.07,dea47b94f190d20e1c9f7d81102209bda49b034569f9baea30d7d1a589322abf,True
+706d6bc0-50b3-40c0-ba73-afbe314c772a,Key Concepts in Science,Abigail Gordon,science,8,5038,96.06,8165c57a85f0b7fe58f3e8553a4db9c6e141c817c6fe32f3062758c1b880006c,True
+ad486d9f-20e1-4cfd-bd1a-2aeddab2727b,Introduction to Swiftui,Aaron Murphy,swiftui,6,4718,93.12,e4e61c79a7732004da5f73adb4de4b5b0b006bd7047e6648178120d3420c297c,True
+99a3a45f-888b-4d9f-ac4b-c8d96648830a,Discovering Algorithms,Abigail Myers,algorithms,6,4713,93.12,46a988d0f6c6752738262736d2b656ddb5f2abf2c2e5c945b3296380df426db2,True
+949bbd83-0b79-42b8-99ce-bc27595564b5,Exploring Biology,Abigail Silva,biology,6,4516,93.01,33227852f059607c5831b837552db4d6ead1506b7d699719e32567bf025bfc9d,True
+2a078889-2f14-4ff8-8515-c917d7dca40e,Foundations of Chemistry,Adam Stephens,chemistry,6,4656,93.09,7e3f56823932276176b86f7b5afe9c57d1dc5216d42d86166910bdbed7195782,True
+6e74297d-3215-474c-aa6c-1dc25189c42c,Mastering Communication Systems Fundamentals,Adam Brooks,communication_systems,6,4656,93.09,43857109e0585057bd71971c59578e20b413d714bb5e2ce2c59faa22c3b07cc6,True
+ccb9634e-e40b-41c0-88ca-7dae73ec0502,Introduction to Cybersecurity,Aaron McLaughlin,cybersecurity,7,4969,92.79,aeb55ec28e04cbd95b5936d4a5e8e1747eeaeadcda028a14cb499ee107d40b29,True
+da476613-2d1d-4378-9a6f-b11d19ba99c8,Mastering Data Structures Fundamentals,Adam Henry,data_structures,6,4676,93.1,bacf587e749b3590166935c03fe0e59f0158fb7da3d0219e824462029a5cc347,True
+74b639ab-9374-4b38-a231-d7dc918c6af3,The World of Electronics,Aaron Richardson,electronics,6,4447,92.97,677c1d7ed540289c93ff19178ee5855ce16b8c8fb31b50072eefa6944d757267,True
+70c60314-d97c-40de-bcaf-1d0001835118,Exploring Linux,Abigail Hudson,linux,6,4353,92.92,0470b2829eb8485ab9de7e0803a22bb0c0a8b5a6a27245cbb3999db34992416c,True
+10de221b-302d-4dd8-b678-2293cba022fa,Exploring Mathematics,Abigail Lee,mathematics,6,4842,93.2,a1a313c48959a9b4a077ae9192bb6cc1d543e3e5c21a7749490f47a7351fa7eb,True
+bf05423f-020c-4c86-acdb-b97368d4e580,The World of Mobile Development,Adam Chandler,mobile_development,6,4713,93.12,c529ce66b6ccef43e091f345a1d293b807a22af0d42e513d593474e9a5c4f865,True
+94fcc70b-6094-47f4-b444-fd19d1a705f1,Mastering Networking Fundamentals,Adam Adams,networking,6,4162,92.81,b1369e87f5d2253c2dd870bfae8193f9535af8b822f8dd94909268904dde86a9,True
+a4b3e81d-51b9-47c9-ac13-252fe27c7382,Introduction to Physics,Aaron Valdez,physics,7,4607,92.62,515afd782d60adc0bea8808e10152e0606addea24957dcdd3be05abcea23f12b,True
+c9cbb5d8-cfaf-4bb9-a99f-f785aeeee913,Understanding Programming,Aaron Kelly,programming,6,4553,93.03,2d53daa98550201603b779a8c54ac03b9ba8a09099cc0114c2903f50747447e3,True
+1b05c23c-55ed-4072-9b45-b759bdfee82f,Science: A Comprehensive Overview,Abigail Reid,science,8,5232,96.14,4d064e22578882434ea106e64f66764b12540d6cc943ff0dd65d2f97e2c9f184,True
+39fc5523-461b-4586-b4e3-9606617ca34d,Discovering Swiftui,Adam Simon,swiftui,6,4502,93.0,edf47d6784a7299243fd0ae79a6c1023c43d4583729567ae5609e53a9a89e9d1,True
+9e516c0e-496d-420b-ab8b-3282a3283851,Exploring Algorithms,Adam Elliott,algorithms,6,4395,92.94,b44fd233a1052cbe11debe1e28ac654009687fb4c7cee60d31eb055fe15f66da,True
+83836d8a-65ce-4808-b039-2a4a7fd21844,Introduction to Biology,Aaron Snyder,biology,6,4275,92.87,1757e865a7c4a58585c4ee6139749ea82384fdaba03afcf2666d0023903d69e9,True
+e80c09fa-b585-402d-8672-db33ade0d4e9,Chemistry: A Comprehensive Overview,Abigail Gutierrez,chemistry,6,4643,93.08,b6baeea5a0815178cf8bfa84fb67008ea745adee5d8176dc2505b1db6e09fc4f,True
+3653919b-f5e6-4ddc-a594-416e213161a4,Introduction to Communication Systems,Abigail Pierce,communication_systems,6,5043,93.31,2998ebb1ceb3cc8cda08f13f1167a1d281cce3b1b03105925808d0884914b5bf,True
+28886e97-208a-44b7-a6c2-139d4f5ea740,Discovering Cybersecurity,Adam Burke,cybersecurity,6,5260,93.43,c29477ca5b3d72ee77576d929a1b4a75b55ec58b53436fcd3084013b63a3671a,True
+1ad61abf-2f04-473a-93d2-3aa635761177,Data Structures: Core Principles,Aaron Hall,data_structures,6,4596,93.05,2a6042d902020cb43850827213d5cca1eb5a745d3e10373fb6fd55e1f7d89c6e,True
+8319f5e4-93ed-43fc-97eb-6f805d840186,Mastering Electronics Fundamentals,Abigail Jones,electronics,6,4176,92.81,0acb98b8b77911dd5374e181dd30a576f7b9b1440798499964572cf223c8c95f,True
+8f45aaf5-28fd-44c4-a894-3366ec57b37e,Essentials of Linux,Abigail James,linux,6,4340,92.91,6ce1c459f0b2df716d546e8510b988d526d3614252195fd91f1cf97b7394a0c7,True
+20d6daf2-bd0b-4a44-8de3-2f05588da8a4,Mathematics: A Comprehensive Overview,Adam Patterson,mathematics,7,5018,92.82,34c4c1e8218b21cccc0ed204d470d654bc0490e1aef97506967092c983dd1840,True
+9f34bad9-c813-4661-9d4d-3c51c3c3f7ea,Exploring Mobile Development,Aaron Jackson,mobile_development,6,4971,93.27,289c58fc74b04775a1c33e1d809f6e4504faa48e8ab27b0ed18a5b633b0646ac,True
+f42b0847-c1ef-439f-857d-25e1e9eeb55a,Mastering Networking Fundamentals,Aaron Simpson,networking,6,4251,92.86,b3d35e931fadb11ff25d4688de9b17995867a1c0ceeeb5d8b10a9d7ce1533dd4,True
+0bca8040-a344-48a7-85e9-034d56faa6b3,Foundations of Physics,Abigail Hughes,physics,6,4486,92.99,a58a65aa694076f3667334b9a1a254665dabe41ed208fa816be3f7ec57f3d1b4,True
+f4c6b5b9-0ac0-4ea2-a253-dc0a87bf6bb7,Foundations of Programming,Adam Kang,programming,7,4831,92.73,b6bcb9fd319bd964d20438db9c4b2359588b855ffd9a9e86fed3cb8d98d9714e,True
+ca16e873-987d-4e68-8fd4-2ab660dde5c3,A Guide to Science,Abigail Lancaster,science,8,5048,96.06,45ec8ee7e1b2d461bd6efa387b44fe2a0366b4252b904fdd4de675730d967ae8,True
+57726698-0ef7-4dd8-b0ed-885bceb81558,Understanding Swiftui,Abigail Hardy,swiftui,6,4302,92.89,711d75cbcb291fc53b95fefd8d9521210522d7dd14be2a51063bfe2c34eeb15c,True
+fbb354c7-0070-4c8f-bc04-30b429f3c2be,Exploring Algorithms,Aaron Richardson,algorithms,6,4012,92.72,4e0aee744a7e38ae458555d05acf0530611046115ea538b668a7b27b6b37b16f,True
+cf3fe670-773c-4e9b-b74d-d76254c52550,Foundations of Biology,Abigail Rose,biology,7,4977,92.8,e9fd645d687534171dd61e193dcf6fb832eefa7fda0a7db44fbeeec346b79b76,True
+a109e9a9-0f0d-47c1-bfd2-eb701e3ca620,Key Concepts in Chemistry,Abigail Tate,chemistry,6,4286,92.88,14b3f2c5ddf976fec93d2b79c01c772ae0940e2273d5c3d291c28b5653ee3569,True
+807274b8-ccdc-411b-abf6-5bc58f123d7f,Exploring Communication Systems,Adam Hoffman,communication_systems,7,4917,92.77,96a4bd818f366001af6f30005193c870015e8efa4f9c9ff26b1b10b4a6bb0f51,True
+09ddd195-e8b2-4c29-a1b3-680894175644,Mastering Cybersecurity Fundamentals,Aaron Roberts,cybersecurity,6,4711,93.12,732ac4c261c193b1176e680e2d5cf9f4343c6965472ee78a228e32ad1a85dce4,True
+57de1c5d-ef15-42a8-a7de-f707fcf79f3d,Understanding Data Structures,Aaron Lin,data_structures,6,4340,92.91,6ab7a636c6acfc821fd8dfa032d7be4c2e99a64129ac760d4a7f02d3e1d7aac0,True
+2d831adf-d306-480c-8be8-c5e3a06b3792,Introduction to Electronics,Abigail Summers,electronics,6,4524,93.01,32988ba69a9f63dac4e848861ef18c30218a6e5e26e267265eac067dffbcfb58,True
+390d5aee-6b08-4216-89cc-c2678f1d8b7b,Essentials of Linux,Adam Little,linux,6,4637,93.08,1f69a108d694215364991a0534091a89bdd5d2c3db4357f9dd83e3c6a5d06954,True
+b1342d72-0a88-4ecb-96b0-345c1cdaefd4,Foundations of Mathematics,Adam Spencer,mathematics,7,4779,92.7,62791b3cde20adb91424fa8195e90faf47189b043078eee16c5d606923263b1b,True
+e81e4253-d6f9-415d-9694-51a3b81d16e0,The World of Mobile Development,Adam Lee,mobile_development,6,4624,93.07,083c8cbdcebd7c19ddb617570a32ca3528ff968c6b69c708ee19aa5a711579ae,True
+581c83e3-dced-43de-9a99-efe9c337f655,Understanding Networking,Abigail Wright,networking,6,4221,92.84,856b4d675d29fca50ee2d4e1d2bdb5127abafba7ed6080f67f27be7b8f2cd291,True
+f3de341b-5385-4ad8-a816-b48055252745,A Guide to Physics,Adam Kim,physics,6,4692,93.11,d6e115be6cbd67e9aa9484b56934e3bf58a0e1f5566f60b2f5fb13a5cbf743bc,True
+b805170c-e1b2-45ba-ba1c-1df6ce417dce,Programming: Core Principles,Adam Davidson,programming,7,4751,92.69,f3566ddf15a9ae4efb3bdf7f694050b6f2728e9222e8a39170a1a716f984fa69,True
+2eee9e6e-58f1-4cec-94ce-10c76abe97ab,The World of Science,Abigail Edwards,science,8,4951,96.02,4aedc1304462ec82be6f885ce73eb0ff194965e1522d00b5a35d389ad11d5daa,True
+a9884c84-9a65-4148-abb8-e8fd2e45e89d,Understanding Swiftui,Adam Manning,swiftui,6,4389,92.94,02a00006b2a943de3577593f359154f4041665ad1a83d73eb19e4048ab6fde9b,True
+c7181f07-5c75-4d18-b9ac-5b11eaa88f6f,Exploring Algorithms,Abigail Vargas,algorithms,6,4433,92.96,9364eba9e518e97bddb25cd1ab5de6d69d68d1de4e87d3f6cc9b0bba628cca9a,True
+4021c768-de77-45e9-901f-b31c9ea67c45,The World of Biology,Adam Howard,biology,6,4447,92.97,37723e25098ec54449c16b7c937858c6c2a3e517b2029f9e606f015ee0a51247,True
+af271c92-b693-41c0-8ff8-ddeae0e359e6,Exploring Chemistry,Adam Richardson,chemistry,6,4389,92.94,b9cd032d2780ab3015d3210a7a882b8934794f99d6c72a4820ed13b8a7ee1369,True
+34adb449-89ec-476f-a041-eddfcc077ffb,Exploring Communication Systems,Aaron Griffin,communication_systems,6,4864,93.21,28bbed636dd29772cc671f1c53098d7bcb2fa4330c86b22951da0c59009b2a35,True
+2fbbabc4-1ebd-40ae-bf81-4db0d27897eb,Mastering Cybersecurity Fundamentals,Adam Hicks,cybersecurity,6,4913,93.24,1ec7337d9f22b7793d43105052956df30e76afd800c6727566a726aded8aff18,True
+166fcccc-a9ec-45b8-943d-06a248d4809c,Introduction to Data Structures,Abigail Howard,data_structures,6,4139,92.79,f97cabd578e868c1c5e338c2f50d235b3dcd0fa835ebc9d6db3be8373c20b4e4,True
+67cea43b-fb78-4dec-b802-f5389b9ad066,Foundations of Electronics,Adam Kim,electronics,6,4382,92.93,6e7db82f66b9d165c99480197c9192276887e3b46f218d4e787ca9ee79331d87,True
+3d4aa0d7-2b88-4706-8679-7be50b0bb5d7,A Guide to Linux,Adam Graham,linux,6,4569,93.04,f5d79d1f5b11a4a7e7460f7962622fbd58619a3dbbe960275f166cabfcd6dcf5,True
+4c2b0476-aa84-40e2-afcb-2f62291144fb,Key Concepts in Mathematics,Abigail Dawson,mathematics,6,4792,93.17,414049318f6d63e6f14d8f8b95dec00b7cabe082d88374c817c49135b04adcbc,True
+a73aa6a5-995e-41b1-89a1-f534a754537d,Key Concepts in Mobile Development,Adam Perez,mobile_development,6,4774,93.16,be1f8eaaf5f4157d60c0b124d7ce51b9d01b6d6b235565903ecc2c2d78fca35a,True
+11558c54-b419-4b61-bbb9-54cbe88865f3,Key Concepts in Networking,Aaron Tate,networking,6,4607,93.06,ebab7bb24bb602cc06ea1f3a5b8dca6f6463b19214db43b123c9aa1d54e2821d,True
+ec745f92-c981-45a0-b73f-d873383448e6,Introduction to Physics,Abigail Rivera,physics,6,4626,93.07,5c7c2c021fc46733c02dfe20cbacb2a3430cd910e5c3abecd0f4699c912bb9ec,True
+11914e32-4fbb-4d5d-aed7-e15631e99d91,Foundations of Programming,Adam Peterson,programming,7,4798,92.71,10f77bbef7a28a7301f4e365745e5671154c6f9cc828b3c7d39db281e6bf768f,True
+132cff00-75aa-4cdf-93d3-40f11761bb4b,Exploring Science,Aaron Elliott,science,7,4883,96.33,5e78cd0450588782cc64aa0af0ff263149b475b078f412cb7cbc5d104a4fb0a5,True
+e259c3bc-4ae3-416e-94dd-b6f215da1bc5,Mastering Swiftui Fundamentals,Abigail Ryan,swiftui,6,4315,92.89,39b87fac57f050da53e56ced8c31deff94b414703b09c4528703be2e052ab93a,True
+f88cb3fb-7989-46de-8cfd-3042053a1129,Mastering Algorithms Fundamentals,Abigail Carpenter,algorithms,6,4147,92.8,fcf89065e74e595453b2127e4756277f24531903bf6eb2e3170c96f05a0195c5,True
+72d73867-53b8-45c9-bd47-fecc0316e823,Introduction to Biology,Abigail McLaughlin,biology,6,4391,92.94,5e1f013c9a889611f370888736eeebc63f4826701dd6a04638455e7040ebe5c5,True
+aa1139be-d8f1-4347-b8c9-2ed44702e474,Essentials of Chemistry,Aaron Moss,chemistry,6,4416,92.95,92536e6293383d52fc7c29b63db39b1801af940c40f9404fae3d0873b22fe3b3,True
+3e09a1d4-d529-44ed-b4e3-cd204a097d3d,Foundations of Communication Systems,Aaron Bond,communication_systems,6,4620,93.07,6ffeff3ba9f49f43bb7bd5419784443a897f86fe464b2972e739d38dffa42dd5,True
+15d8b739-bd86-43c7-a345-63199582fa2c,Foundations of Cybersecurity,Abigail Hughes,cybersecurity,7,5003,92.81,6f0a9a84c0530319935993f3dd42c226365709b7d20243b2b28db0bcb9f8911a,True
+0ad347ac-458c-428f-887b-ec503c6288bb,Key Concepts in Data Structures,Adam Brown,data_structures,6,3958,92.69,7cdd6f0e4737e2f72a2085c724c09796de98c7786f49d438720e2d0483f1d98c,True
+22675874-9266-4cc4-b90f-85a19771fc18,Foundations of Electronics,Abigail Wang,electronics,6,4279,92.87,6b9d0c82f0369618b8e9c8a18a42811a0a36fe16c686c00a57d5a9149c5ef7d6,True
+fce7abda-ddbe-463c-8ef1-38e1a9856c13,Discovering Linux,Adam Coleman,linux,7,4452,92.55,9cd4609551cde9f41629b28d8ee4673d0916ac6cd6256d82d4289866cf90d0c4,True
+d7a58dc4-26ac-463c-90f7-868f75c2f2a1,Essentials of Mathematics,Adam Barker,mathematics,6,4526,93.01,581a164cefb9df64a02d6d19bd3cba2776450ff80dec2c765ebc3cd3d6e56605,True
+5e6893ba-24bc-47a1-b4d0-eb33390e75d2,Discovering Mobile Development,Adam Bolton,mobile_development,7,5333,92.97,70fdecf6e4435a90e4a2accb4a02f8753abc021197b7dbd9dce8b7cd54cb1181,True
+8c28edd4-cc3c-4577-b92c-fcafcf3fe80a,Networking: Core Principles,Abigail Wheeler,networking,7,4593,92.62,5abc2037a21aae361c41594fd8b8ec03a838a11aed8b109d66f4f04b1d861451,True
+bd0474c8-95cb-40d5-96e7-1e22ed6bcf8f,Essentials of Physics,Abigail Barrett,physics,7,4566,92.6,ad3ba3cd0f4af51d7176a2a449a857b390b8e6012b5adae12a37c39e444129a1,True
+9a07147a-dd56-471f-9eeb-b4bb2613622a,A Guide to Programming,Aaron Rice,programming,6,4479,92.99,9694c423c8f79f6bcaf676128d2b7dbc0c91da28366840b88bb60b7b8fae60f9,True
+30647b1e-9445-4f57-ad27-0ea8752f689e,Understanding Science,Aaron Walton,science,8,5120,96.09,10efcb2c64ccb360e97ed402b41ae8681eedf1f9717d395c23165cf9d60e5519,True
+ffbda90a-c618-4bf9-84d9-effa1cd1a7a5,The World of Swiftui,Adam Sanchez,swiftui,6,4191,92.82,a4f31a6c61814c684e078610b7586980dc80a539444bc32fb34c9ab485dc5802,True
+400944a9-1444-4e63-8bbf-d2de8d7d6f65,Algorithms: Core Principles,Aaron Chambers,algorithms,6,4418,92.95,6229c0255d83b4420da2350e3b19bd4e45cbb1c129a1928c600e617577fa5eab,True
+941d1166-1231-4311-b0d5-b5642858bbe1,Foundations of Biology,Abigail Smith,biology,6,4526,93.01,4c9a688e9ef74fb127d1ed6725f2af981bf7c9dac492875eb6669ce7a1b0129e,True
+b6ce9c27-c8ff-4025-8ef3-dbf5f7defc44,Chemistry: A Comprehensive Overview,Aaron Schneider,chemistry,7,4654,92.64,b6f46f5712b79b27a1f7adb7f27b2f6efbef7042ef02b696a8cd177a303aa670,True
+a2ccccfc-6879-4353-bff4-520762373808,Communication Systems: Core Principles,Adam Newton,communication_systems,6,4759,93.15,5534dabf4d05d0847e44a7c35ae5a146d9051a7f7f6a38a1b47c26e64cbf017e,True
+5ce24176-133a-4a1b-a16c-4e2c7f0336ce,Understanding Cybersecurity,Aaron Sanders,cybersecurity,6,4666,93.09,5c30ccf6f0ea52f67727417a881448cf4fc8692af0881597338bc39b96624e35,True
+cb0451ed-436d-4571-8802-fcc9bcd95cd7,Essentials of Data Structures,Adam Chandler,data_structures,6,4139,92.79,2ce2531ca00bce438e069d91f6948ad7d42f6074a35692e3edc5c9a2f6e7997c,True
+2e3a1c45-c803-4d0d-96fb-71246219d3b5,Introduction to Electronics,Aaron Rivera,electronics,6,4774,93.16,c88e8b650f5044f061a4d90fe16d505d26189e61a1d27dee7f4e55d4773a4b70,True
+87c298c7-f176-4fc0-a02b-c6e0cb74e1e2,Foundations of Linux,Abigail Hall,linux,6,4374,92.93,907c00575bd9147e3af9ef92861f6fcaa05913dd2d9f67a56e87f8abf65ed187,True
+e9b2298b-fb7c-47a4-8ed0-991b03e9ef2a,A Guide to Mathematics,Abigail Summers,mathematics,6,4512,93.01,b20b556f0f6003e24be15cd0d0186cc3499a85c9f1fd1d7985bc5ce990e2b8a7,True
+a74cf0b5-674e-421b-858e-20049f0b058a,Introduction to Mobile Development,Abigail Douglas,mobile_development,7,5234,92.92,6cf8374d6792ab54b1121399dffeaaa5d734b11b689110b2a9578ca19717f4dc,True
+6cf23160-751c-4363-b4aa-30956b788154,Key Concepts in Networking,Abigail Turner,networking,6,4141,92.79,5f04d3f2c6dd5f9362a5d8342256dbd363c9e4de5b754ac59695cfdedb367f92,True
+2ce65e04-7caf-4b45-8a53-112df3a6eacc,The World of Physics,Aaron Wilson,physics,6,4424,92.96,73fa3e03d895dbb7cc092c544c165326e5339e3c59558109ec48afe4e03f0e60,True
+49d777d3-a828-4678-9f7b-54260a541945,Key Concepts in Programming,Aaron Patterson,programming,6,4517,93.01,d2be9ee8bae50489b71db89ee298c37869212afdbb215e824b0c7787ad9067a2,True
+0c75b039-f1ef-4f13-a70e-43862719a288,Introduction to Science,Aaron Craig,science,8,5194,96.12,1b3c60786e89077835598e673d016b5aab0164586c3f383f2be8fdc3b0eb9270,True
+23a14734-ce07-4ab7-820a-9d279b670a0c,Discovering Swiftui,Abigail Brady,swiftui,7,4581,92.61,9bc6b0b8f1a8ef30b19b8f2ccb233ac8ec4b183c7eac80e5b5b5b410446e2a54,True
+2609bf87-cfaf-4b1d-ad78-c5b2c1f3f954,Algorithms: Core Principles,Adam Moore,algorithms,6,4187,92.82,e4e334414a7c15112bf3f758cb53247a0d5619940ee172d8469155ea433828ae,True
+2088c21a-0e49-4c8b-a70b-e423e0143460,Essentials of Biology,Abigail James,biology,6,4708,93.12,aa692f1cafbdfbf998ed919e5acbdf036a06a0856c32f8495828b31bd506f6ed,True
+7e15e90f-cebe-4fa3-a82f-4792bcba3a9d,Exploring Chemistry,Abigail Quinn,chemistry,6,4514,93.01,57eccb3bcde4e6d97b990f32236f4c1bdea317df642ca9df6a1a9c5903961add,True
+48173852-131a-47bc-81ec-1a9a9b385b3a,Exploring Communication Systems,Aaron Woods,communication_systems,6,4314,92.89,f3b5e92f8d684ca4f203e9145a427ea9f9a22d1dca4a9793118fc3eec401b9fa,True
+f5163a84-603c-4263-9e85-a54da2a5e2a0,Key Concepts in Cybersecurity,Abigail Wang,cybersecurity,6,4788,93.16,a1a0cdd987a7c71cb5a6c89f09e55f9a2c4a1a25ea8b4a509ef1dc40d5d743d5,True
+99ca9891-65ee-4805-a367-8d04ab99ff42,Exploring Data Structures,Abigail Jensen,data_structures,7,4631,92.63,83e491470a15276c5063993882a341e336cedd1a0cfb47cce02ae745257a40df,True
+8e124aec-97f2-4866-9d0e-4caa0c53a383,Key Concepts in Electronics,Adam Garcia,electronics,6,4467,92.98,bbeab8d00e9b018f44a058261bae7ff2d02981ed259e9a3b92eaed1d78519c91,True
+7e34f013-2b95-4064-99a0-6fe6f5ec3c10,The World of Linux,Aaron Simpson,linux,6,4210,92.83,5bb236dd66fcad90e9d8d4227a102b411db92c69c71cdb08d10ff5f16042723f,True
+62af1ee7-586e-458e-abba-ff660bc56e01,The World of Mathematics,Aaron Wang,mathematics,6,4586,93.05,de98ffce6dca561bebe430a3611837712260f7aaf3724132649c4c78dc4d5c78,True
+6a786891-3f48-40cb-a7c0-4f548fbdff69,Foundations of Mobile Development,Aaron Stephens,mobile_development,7,4950,92.79,c0c1479ef24a25e9da08f99daedaf48f1408732bb96b60b527e6c700ecbf651e,True
+1a931cae-93e0-4223-babd-4fab2a9b1855,Essentials of Networking,Aaron Hunter,networking,6,4500,93.0,bf5efdd4d943208d96a50f2d9b1bc093ef4597df5908d95fb05a0e54e1f8e59f,True
+427099c7-17fd-47a6-80eb-a86c7c2a466e,The World of Physics,Abigail Walton,physics,6,4767,93.15,694ed862a50152751f7558f3b76132ade5b1ae26151d668d6de9366bc4c8fa87,True
+8ba1beb9-12c8-40d9-981b-1009b8e74a38,Discovering Programming,Abigail Shannon,programming,6,4506,93.0,24b7454794f3d4c28d9517219cbff4251c24769d47e1f855e5bce3b66f0c3867,True
+e7f59054-bf58-4bec-8005-df656fb1f7f7,Foundations of Science,Aaron Hutchinson,science,8,5082,96.07,a15cd1ce5f22a64e8ab95e68e601b81f207d693410736b5152db19a800755c9f,True
+8e0ba648-de51-4cd9-ba8a-a1634fa62ccb,Introduction to Swiftui,Adam McKenzie,swiftui,6,4522,93.01,6604d8d954f81401be89f505f6324b2f48997b4a201a4ace72fc63c3a2177132,True
+ce6c9c28-276c-43bb-bf14-078e39a07063,Discovering Algorithms,Aaron Gilbert,algorithms,6,4711,93.12,9dcb4adb4ef07f5f16d16314de3544b550b038448a6c509cce22f9946c6e5520,True
+decfc094-9615-4dac-a4c2-bc0306e6a9b6,Understanding Biology,Adam Martin,biology,6,4644,93.08,6a34fa8ba5bded69184e6b466c84d21fc49d58e06dc12afeff290f84527d42cd,True
+ab6b547a-1f38-45a8-b711-f1a77b14eb62,Introduction to Chemistry,Abigail Gonzalez,chemistry,6,4634,93.08,c23b9ffbadcc34eab034b942bd8a335e10eca804a30bedf5a0baaa0688516a7b,True
+2637af03-433e-499a-a71a-7a69c3ee70b0,Discovering Communication Systems,Abigail Matthews,communication_systems,6,4500,93.0,5c4477080dadac33cc3591df57b50c98561d24e157a678b409c091a6e2e26437,True
+6da3deda-5292-40d2-aa00-636dccc47f3f,Key Concepts in Cybersecurity,Abigail Kumar,cybersecurity,6,4782,93.16,9d5dbca097efac7e82119dc4d5966717fca1a0eb808d100a6a2d5d81ecd81c28,True
+1ac6d2e2-d34f-409b-922c-eb9d3934bda9,Introduction to Data Structures,Abigail Griffith,data_structures,6,4407,92.95,657e731c00c2f8e97432a84fccab38a815d117a79d5942a1e584796bb3e9a1e3,True
+c88f8a39-f5b1-4762-a629-4efdbcc137fe,A Guide to Electronics,Aaron Stanley,electronics,6,4675,93.1,6940a2b29b33b1c1d0a382f86a91f36307d4a700b5cb416a0e50cc57e8afd6d0,True
+c3146f88-71a0-4f1c-936d-34da413a0ec3,Exploring Linux,Adam Lancaster,linux,6,3992,92.71,03de63a58d0314a819848f4381876e4217f4d36612fccfe20f17626abb562c3e,True
+6c98c07e-09c4-41be-8d2e-7a6253e4cc77,Mathematics: Core Principles,Aaron Carter,mathematics,6,4394,92.94,66465ad330dd9ca3758357e6a007f54fc3e17c2a0c8cb24bab4bb1518ae82088,True
+48aebd19-3fb7-40f9-b178-5eae07957977,Discovering Mobile Development,Aaron Hayes,mobile_development,6,4782,93.16,862197636d11b1dc775f5708a501902dd11d8d64697dc7c34214caa5dd3092dd,True
+2d1c8a47-5557-4dab-bfa2-6bf1a109618e,Foundations of Networking,Aaron Ortega,networking,6,4483,92.99,f1ba79d0828307441bf1ab4602238a1f0c1d3272fadd654e916296d0881c8538,True
+d9c1e046-7a25-4fa5-a841-f5fe1c55bb0d,Understanding Physics,Adam Baker,physics,6,4351,92.91,cb67f6df3b2298c8206f3afe44c07df9e4c1dea28e1b411d9aa9643ed00d8f50,True
+bbedca7d-340e-4c0c-931f-42b1154b3767,A Guide to Programming,Aaron Ferguson,programming,6,4506,93.0,28d934c367164d636c15c6cc0ed4c9465c71c023d1656a09e5ca71012543a37d,True
+8c073f75-b643-474d-b350-fc5777c30896,Science: A Comprehensive Overview,Abigail Reeves,science,8,5198,96.12,20d70b8134e05cc65282554c9d86ead71743ed153f19ec35dc8eb8b3fc8121dc,True
+207c4767-a485-4b8f-a0bf-08ceed1e97c7,Introduction to Swiftui,Adam Burton,swiftui,6,4369,92.93,23c4ddcdb6454cd20ed47584d5d8bffcd9bb933a4e711a02e0daab52d8a433dc,True
+a4d172c1-052e-4f7c-b6e4-10016fc522f2,Essentials of Algorithms,Aaron Ryan,algorithms,6,4036,92.73,17654a5dee3e75d93ccc8f9306eb0d6af8eb9c5b44838e1409dc387e80b3e523,True
+3b8e2d85-f07e-471c-9481-6f6614d1ae61,A Guide to Biology,Adam Noble,biology,6,4609,93.06,9f33714d29a7fb13c408096cd5642e28756d24d2c15e8faa4f176ec16040a866,True
+c61d59c5-7087-4f19-a316-8c5aa655a951,Discovering Chemistry,Aaron Matthews,chemistry,6,4695,93.11,de04b4151d4937b510bf2fc46ef1e884bd2ba63b2c8c09292a0423b89f6b0918,True
+d7c070ce-8b59-4935-98f7-145e53812b72,Key Concepts in Communication Systems,Adam Nelson,communication_systems,6,4619,93.07,eb1afd2482ab8f5d43521df5ecbb118cfa615a0f6cebd13f48b98902ce3ee50d,True
+a457889a-08fd-4cd8-b29c-389505f132d6,Cybersecurity: Core Principles,Abigail Underwood,cybersecurity,6,4537,93.02,af7e31865183a3f7542cc6d6ab6240e579819e668be2315af25e22d7e6efdbd1,True
+7e3db24a-339a-47eb-9bb7-620fa26afa81,The World of Data Structures,Abigail Myers,data_structures,6,4634,93.08,b2dcaaa69c0927b43f1d7e41fd0a82d04812ebed1edf6b0d3a8b123d6ae4f31c,True
+699e80ce-6c22-42e7-979d-04eceb4ba542,Understanding Electronics,Adam Clark,electronics,6,4404,92.95,55504a7ee111b68ec8f457a0c74f866df4bffb170b0262ca32e8605bbb5a3093,True
+ff318ab0-45d1-42d2-ad64-8b8b23392a94,Essentials of Linux,Aaron Carson,linux,6,4080,92.76,c79fb49f89a064610f68cc54f5d571343b7e85c1f685567c9d7617c789046ae8,True
+22ad135f-3752-4243-a4e0-c71ab012ad5d,Key Concepts in Mathematics,Abigail Hicks,mathematics,6,4574,93.04,47cc00bf3a77b9833477f9b556e10e1de6021bbf24ce8c02f8cb9fd5dc376f71,True
+97751162-58e2-47c6-a9de-a700a1c1cd33,Understanding Mobile Development,Abigail Anderson,mobile_development,6,4654,93.09,3ba512dbe7566539b4849cb7eaa69defd42a23d0b5f07a32c8f1b7b46a61efac,True
+b0dbb8b1-ab49-46d6-bc03-918415f44d5f,Exploring Networking,Abigail Hunt,networking,6,4617,93.07,a0a02cc513dcd4eb7ea490ee6ad97cdd650bd04f8a65bff4e6951b8ce9b04eeb,True
+b63ff2ce-70b8-4e4d-b26b-7273907f668f,Discovering Physics,Abigail Lee,physics,6,4505,93.0,36348e5c8ae341a71f5ba41d8ad573b6819848a6be99deeb73f87fa8d667cd55,True
+db0893aa-db21-4748-b503-592a52f5a404,Key Concepts in Programming,Abigail Nichols,programming,6,4249,92.86,0ff89b328af08a80e45f7b0ff856b63c926cf1748a3eb58ac5f82e3740fb88f2,True
+ed353940-e694-4464-b1eb-8fd9830778a4,Understanding Science,Adam Drake,science,7,4881,96.32,c13aa361d1921e56174e8ed74bfb8e8281ca9919013c5c98bcfc1d194822d61e,True
+53c43726-ab51-45ac-898d-a64e8be5fe0f,Understanding Swiftui,Aaron Connolly,swiftui,6,4336,92.91,c4e53ebd91767b0f40d736ca07c57e0a85c9ffe6c5331c04d5973f4cff19b91d,True
+15d16042-b876-4e25-a534-dcebb17c8f89,Foundations of Algorithms,Aaron Hart,algorithms,6,4120,92.78,3741ce93850fbfb45f67b4882791003658575cd13bbef1782738c495d2e7bbba,True
+d98de2ee-65fc-4098-a332-dad6b9060663,Mastering Biology Fundamentals,Abigail Bolton,biology,6,4396,92.94,a548c32bf33565cd052191004ef3f5d041b947ea4b4272181ee105576d6d23b5,True
+0580c5f0-6f94-47e8-bde9-f0a10bcbad71,Key Concepts in Chemistry,Aaron Robinson,chemistry,7,5078,92.85,5694644b05d3d908aac13a3b3c5fba7373e8c2a23eff783653f94c7a695e11b4,True
+11e37c34-a2dc-474e-9de4-23756091b3fc,Communication Systems: A Comprehensive Overview,Abigail Wolfe,communication_systems,6,4634,93.08,e9e4878d910dc1388bda9a70a4d52ba12227033db282c66bf194a70910a86504,True
+62338dcd-5b3a-4654-acd1-19fab775446c,Cybersecurity: A Comprehensive Overview,Adam Bishop,cybersecurity,7,5275,92.94,84d8ea3d570d53ac4ae0eaef4a8f0e4e624ca90856ab74518ccdeddc677626ca,True
+44f23cb3-a20e-4958-87a9-707ae965bced,Data Structures: Core Principles,Abigail Roberts,data_structures,6,4060,92.75,0fc9bbed6b67cdf003e529125ccfd75f00505f9cf5885c5c26a90c2521ebe047,True
+33a56100-e395-41bc-bf06-b023a841216e,A Guide to Electronics,Abigail Matthews,electronics,6,4210,92.83,16967ef1be3a2e92a5333fe3d5940ece5e82e48d166ee81e1fed788a1a72b878,True
+cd4253d2-056c-4404-81c7-ac80ac24b758,A Guide to Linux,Adam Carroll,linux,6,4084,92.76,80c8c54b0c2735dd2a122539e9d1076914d473325f6d53d191a743e0e012188e,True
+07876058-ed50-42f1-95cd-2daa6bd99bdb,Introduction to Mathematics,Aaron Carpenter,mathematics,6,4701,93.11,f12c586d3a9baa1ec555c62c8f40b08cc548c7e72f4fc657890d322ddcd9309f,True
+df63c977-4697-461e-a4bf-c160867f93d2,Introduction to Mobile Development,Aaron Robertson,mobile_development,6,5082,93.33,a5672f191920205da7c909a963e71d9079367b02d13baf886238f85dce32ba64,True
+6efd5e38-4a5a-4757-a0c7-6d5a1654dd63,Essentials of Networking,Abigail McDowell,networking,7,4311,92.48,63192363bffea5a66bd28520287c6a41a6906c7f038829a6c6301f2aa9c10da8,True
+503ed4c9-461f-42b7-9f7c-b83c18e829cd,The World of Physics,Aaron Hoffman,physics,6,4960,93.26,eced10295564cbe734aa54b96b68e2fb820c20a765cd806a61557dc47cc8a4ad,True
+bea21788-a071-4f8f-be82-6e19a9ad6e16,Understanding Programming,Aaron Grimes,programming,6,4407,92.95,fb58b51a159a29df811542271d73d86fd91fb3d8468016ab568314a27f074406,True
+bdb332cc-e184-44a5-a78b-33262afb22e8,Mastering Science Fundamentals,Adam Clark,science,7,4927,96.35,9883b81dff03a04255b7da328af9407039da204d29a25a48bd5afbe100d8beeb,True
+fbb2047a-f8ff-41b3-b824-445f3b96d2eb,Key Concepts in Swiftui,Adam Reynolds,swiftui,6,4570,93.04,f35671289492af2fd9014d87d6d0da719ad3f15ced8dfc719d0f68d919b0c44c,True
+348314e7-e371-4553-952d-bd8b03701e03,Foundations of Algorithms,Aaron Clayton,algorithms,6,4421,92.95,bff0ead124f1968eeb6f3d55d6503c6425fe5f66dfeb6a1383dd39dcfcc513f2,True
+bc14c3d3-46d9-4339-a768-8290c88f5672,Mastering Biology Fundamentals,Abigail Lancaster,biology,6,4080,92.76,257efe7f5df0ebc451097c33d63b2d823077a5a8add34fe0353249429cedd9e5,True
+8b766a59-9b02-4530-a25f-925466e7a90b,Discovering Chemistry,Aaron Monroe,chemistry,6,4232,92.85,19a24e99e79d8c5074e19377ea9f1854ed978a14a7b6fd9aabc9b3813897ff32,True
+011c55d3-2145-4724-b17f-b86862b93a53,Essentials of Communication Systems,Adam Brown,communication_systems,7,5400,93.0,0179df8dcf9f6f8ad713ea6eb85f19f985d10ca2b1fb2717a2e1376917a0ebee,True
+36b13047-7e6a-4603-85b5-775e62406f1b,Introduction to Cybersecurity,Abigail Stone,cybersecurity,7,4774,92.7,95b92ecad8fc23b5d76c56be4c48a5cd0338c453b97d36a643d0d1d0ef99b303,True
+15d2acf5-2dec-4b44-9f13-fe136faa34d1,A Guide to Data Structures,Aaron Matthews,data_structures,6,4208,92.83,3423a885906409a79f281e4aa31524c8c6a179cb58ddf878322e50d6cdd8df08,True
+03d1e9d4-7eac-4f27-abdb-4cf6acfad88e,Electronics: A Comprehensive Overview,Adam Griffin,electronics,6,4288,92.88,cb6532055e8b2aa2646be69dc133951b04a61b9019dbe4cc14e3f3c63f1da5a6,True
+98edb14e-8b00-4d23-85b7-cdbf83c3fc87,The World of Linux,Abigail Diaz,linux,6,4331,92.9,bcb0b7e7b52dfb9fa75b96d341dd9f251b369533a6d7fcdfe164888af212b5be,True
+1862958b-c356-4c59-8144-71d75f85ce53,Understanding Mathematics,Aaron Vaughn,mathematics,6,4378,92.93,558a4e3cad46aa46074b5438eb1d6a354b918c91a478189da2383f567ddd37fd,True
+ec06548f-5181-4ef9-996f-b455e1f98301,Key Concepts in Mobile Development,Abigail Shannon,mobile_development,6,4676,93.1,89f1880a086f4460953697459df7db09a7e2f5336d867ec94c8811cbbd99bc45,True
+41f1d400-426b-48da-99d2-19afb2ac48fe,Mastering Networking Fundamentals,Aaron Bennett,networking,7,4536,92.59,f196ad281c5fb1501678d2bed13a632f11ba6dcf8481e4eb95d3eca5acf9ebc5,True
+25aad390-ffae-430f-b170-0fb8a72d7d0b,Foundations of Physics,Adam Edwards,physics,6,4620,93.07,cec9d4ebabb1aebbc087e288e6b3060e58d3c9aec970519642f567080a7656dc,True
+558d197e-abfc-43da-8134-742a588b1064,Key Concepts in Programming,Adam Shaw,programming,7,4715,92.67,491827131230d9f88b58edb768164c755bf8cbc315626f2f3c4310fadd162032,True
+90e08232-52ad-4c32-8026-3740eb907863,Science: Core Principles,Abigail Wheeler,science,8,5183,96.12,1257014b821fd8c3b58cc7ec64d886b8434d0097271301f3bcc6429e66e14749,True
+6f041925-9d9f-4518-ab5e-b77447ff08ce,Swiftui: A Comprehensive Overview,Abigail Newman,swiftui,6,4526,93.01,b7681f1628a542e55685f785b188d1d164bd095b7eff5091a77e648620f06fd0,True
+505e1bb4-15a8-45ca-8111-d9b84966d655,Understanding Algorithms,Aaron Blair,algorithms,7,4888,92.76,b0a66ba4260056eba974420f6a4a203c82eaf8bc3d238ba37d05d565627d28ae,True
+b80cab77-d9bf-4922-82b9-6be7153afed9,Key Concepts in Biology,Abigail Powers,biology,6,4553,93.03,b8c28bc1cd5beb3899050df65295edbfe742741b1d0b268b45fd3ca0c788b610,True
+57e775a9-3b2f-4da7-96e2-85899faa8a6d,Chemistry: A Comprehensive Overview,Aaron Arnold,chemistry,6,4258,92.86,7b15f9aba5c785e6cefdd7d1d3e28e72a1e35301813a41fd81bfec150677fe48,True
+07e0194d-17ce-485d-a1e0-12ff6ab27600,Introduction to Communication Systems,Abigail Carpenter,communication_systems,6,5025,93.3,45b1c6a7ca896647e41b4319e1472fcb656d7f6db76596de31650609c42fbfe7,True
+9c3913c7-f44a-42fe-b686-409682f28e01,Cybersecurity: A Comprehensive Overview,Abigail Griffin,cybersecurity,7,5341,92.97,e9c2a2b2f83f63c7205bd7c061676b0339fe29c9f6661711fa3a6f3373d311c2,True
+261fed5a-6dcf-4ff5-88bc-dac183ce17f3,The World of Data Structures,Abigail Powers,data_structures,6,4370,92.93,2df5f4ebd89f7e36ea850edce365fa32c301ebaf8f8b0786d608f45aad31be30,True
+54e82098-cefd-478d-8e59-ed6bda149cff,Key Concepts in Electronics,Aaron Strickland,electronics,6,4202,92.83,cb62bb83915e2e60cb57d7c74bde65ac576eab2a2eb929f07f451f86344201d6,True
+9e382128-4925-4609-87e4-0e72c926862d,Linux: Core Principles,Abigail Payne,linux,6,4581,93.05,a82cf07f634c5402a480391cdb1229495caae717f45a45f42f290c85bd098ec3,True
+93d90d4c-fd44-43d9-b912-832baf6c3fd1,Exploring Mathematics,Adam Lloyd,mathematics,6,4661,93.09,f9f3fd4d139d6ba3c429cadddfea7bcd138e4c08dd7d13fbf198b322e0a2a137,True
+afa82a92-c4cb-42c5-972f-e3294da136db,Mastering Mobile Development Fundamentals,Adam Gordon,mobile_development,6,4912,93.24,a8e2dc9265df16cc5b91fbdfe07de6373d6685d79c389384c94f8cf3dfaf12ad,True
+7aaaa412-6626-4f4f-8731-866179368cb1,Essentials of Networking,Adam Arnold,networking,6,3948,92.68,18136ddd3750afad8702e838acd96e519ce7d80823a6bcb63602ffc8cd35fc79,True
+e31291d1-610f-4b06-aa80-73392233ebf9,Discovering Physics,Adam Harris,physics,6,4375,92.93,78ea5a6347d868cf9b02318ef2b0b9fce788dab5daacafc59c34a8037d64516a,True
+12052a61-3a20-44ef-9698-895d15b1c10d,Programming: A Comprehensive Overview,Aaron Duncan,programming,6,4360,92.92,18f6810ed8617867e40d2a4179b0a9cce99deb8aed20583903ef09a93424e4ac,True
+6a5e3a99-bf7b-4840-a2f9-86e6e5cb888d,Essentials of Science,Abigail Norris,science,8,4971,96.03,4225ce2ec9d9295c4804987708762346128456f44e168fb7672606a8d37ace28,True
+370bd077-61fa-4ca6-b234-611651faa418,Discovering Swiftui,Adam Lee,swiftui,6,4024,92.73,711a4f5edfa5f9b9dfb2d75122a7f9b60d093db5c6e41e0c8ee73a2c42944a5c,True
+facc9ab6-ded5-4219-9336-09e8a0f2fc69,Understanding Algorithms,Abigail Sullivan,algorithms,6,4424,92.96,f6aa62843d22e9ed51ffadc1fd2e50b743ec9fa4629ba61bd34b2ac33e4e0bb7,True
+09a2982a-e9ae-4590-81e4-25c6ac0b1fbc,Understanding Biology,Abigail Hunt,biology,6,4785,93.16,0e1037133d351610163aeedfa27c2a8f8a94414b8583d32dde2a248119933e17,True
+23e3bd46-37e3-4f49-a019-9172457a2d3f,Understanding Chemistry,Adam Dunn,chemistry,6,4420,92.95,5c9b1648237fb14642eafd83c1cbc614e8765c19c393734b852f2b80a0ec3723,True
+e07afb5e-1627-464b-9dd1-386be2d40c53,Foundations of Communication Systems,Adam Atkinson,communication_systems,6,4539,93.02,8cb5a73ba2b47ef9721b52befdf6e5fff358809ebac396e82d37b8f7cb872efe,True
+a23a1324-cf52-4e93-8a7f-dc3193fb74da,A Guide to Cybersecurity,Abigail Wu,cybersecurity,6,4310,92.89,0e00435f896304cb529a2d2d5c276242a55add6f161b045aa1512f5f281d8cb9,True
+2145f176-78c4-411d-ad77-c265299b00d9,A Guide to Data Structures,Abigail Richardson,data_structures,6,4127,92.79,415f8de1aaac6f93f3d081f17b2ade965a0c16fdc25236c91b629f5373c513eb,True
+17aaffe0-e3f6-41d7-9d9f-407d310e796b,Understanding Electronics,Aaron Cross,electronics,6,4355,92.92,b6523ee6964dc8b2cd5fc192f5ba746115d804244b5a6750662676f76e2a2813,True
+d34c143c-497d-4a39-81ff-a395c0f89926,Linux: Core Principles,Adam Graham,linux,6,4530,93.02,22a3b86e04b4eee851173d88ea1304984309fecc6decf8db85035c0c1b441df2,True
+8db2bb14-8f55-4e92-9ea0-d2d8b9ab4062,Key Concepts in Mathematics,Abigail Elliott,mathematics,6,4643,93.08,c2ee2ea67f616d1cdd28de9f50e0843501b77c06ba69695fc5c040315a6d6f13,True
+ecea3dcc-5594-41ad-a401-4e2953365e7b,Foundations of Mobile Development,Aaron Nolan,mobile_development,7,5103,92.86,569970cb30768fe3ea5861374c82b54db149e89c0b7b37a786b8437234d6d146,True
+fada814d-b33c-415f-b08f-5807c0b80daa,Foundations of Networking,Aaron Wu,networking,6,4398,92.94,49b037f9ccee1fdfe6fdad60e1a1d6a42898f5416753001c64f1f33b995321ac,True
+13d15249-0df2-4132-93e5-ef042a4d0c20,Mastering Physics Fundamentals,Aaron Holland,physics,7,4987,92.8,3696548e9ac3949480c71cd21347ffc30a132e73b55cd35e2f7e46f69b07ccfc,True
+2901977d-de13-4d24-abc8-d6e69234069f,Introduction to Programming,Aaron Kennedy,programming,6,4398,92.94,f9942a35937e674d4a3ead4dc5da40ed21a7b5c8e9d14cd157beb9bc33685f34,True
+a659403e-838d-4e12-b18c-e56cd8ad7f62,Science: Core Principles,Aaron Fletcher,science,7,4928,96.35,7f53b8714b17da4254b88c7fa9c41f62d35a8d35fa47696a9ce6f2e66925cca3,True
+520d2cc6-137a-406b-b3b1-42aa940b79f9,Introduction to Swiftui,Adam Simon,swiftui,6,4299,92.89,769a105592f9b4cbfba98c556565e8e13a9306741afef948aed557bbc9449924,True
+81a07fc1-f4d0-46c1-8e96-111f08423230,Key Concepts in Algorithms,Aaron Burton,algorithms,6,4165,92.81,349d2048ca8d3e95b09890e54a247bb5511fe1ab483d3214f822a57708c84229,True
+9732179e-3d5b-4444-a265-48dac4082ed6,Introduction to Biology,Adam Kelly,biology,6,4597,93.06,a680dd618b7ef7a465cc096ec06877e96aaa985369cefcd274d909fc227e9c4b,True
+a9b465b0-62be-4747-94ae-dd00703ad3ce,Chemistry: A Comprehensive Overview,Abigail Smith,chemistry,6,4858,93.2,9566eaaaf7a6b29946a41d7adf8fad71e2f2f923492c6a7bc8e3bb92722cb964,True
+b4f02008-fa91-452e-940b-a43584e56054,Key Concepts in Communication Systems,Aaron Kent,communication_systems,6,4584,93.05,14a24b0ec9c4aedc80c08d6db27223b37692f3b33145befc441bd41d238b7deb,True
+526803db-eb81-448d-a193-9b231d3a09a6,Foundations of Cybersecurity,Aaron Lin,cybersecurity,6,4684,93.11,f290fd49e0bec83530e5bf5f5d9a97697e5a2cb02a6bfa31e7b6cfcf36332b82,True
+8f2e065c-9f2c-45e2-a35e-4cc44d01dd38,Understanding Data Structures,Abigail Keller,data_structures,6,4325,92.9,9c8392622f0aedfe360e0e22f720e778db4e9ffba63b7a80524508d796d648ca,True
+f0a57651-855d-4eb3-90df-0fab24fca282,Foundations of Electronics,Adam Barker,electronics,6,4731,93.13,f1c6f8a4dd756565630560094f63d34bf62a9e71c5b50213f30197644915f663,True
+05e62a48-0bec-47cb-b486-ed6d13ee201e,Essentials of Linux,Abigail Lin,linux,6,4311,92.89,633558f318846b5a6cbd5457a26014f8a0dd8e7adb88925e903cd9c27d114efc,True
+4ad7148f-a835-4be9-bfe2-05a4dd856711,The World of Mathematics,Abigail Hopkins,mathematics,6,4799,93.17,52f0eb456217bdf791ab8dadc21964e064178abe3aca49569de59024bcbcc173,True
+ff448b33-bebc-43f4-afc1-f6dd93ef0a5d,Key Concepts in Mobile Development,Aaron Maxwell,mobile_development,7,4958,92.79,55441421188109e7abc134c126a9f973d324aebb1da7cae18f25415310c42dbe,True
+4fef8391-dc08-49f1-9099-c43551488578,A Guide to Networking,Abigail Fernandez,networking,6,4670,93.1,1f5d232e4bcfe78f89852b6cc4a46e9cac3a33d0c9c543a2e7b5c9c4ff45a5d1,True
+c9695f2d-6628-425e-8266-e7d5b51ef9bb,A Guide to Physics,Aaron Khan,physics,6,4781,93.16,366f67e114ec1602dd9b7bc9e2ee29f1fc8f5b535afc7de786209b25a9fa6363,True
+163a6642-6795-4cd1-9958-d14e5f673f32,Foundations of Programming,Adam Brady,programming,7,4331,92.49,4e2e99c08a3a6625c6be4c85a92ca82891487212817b2ea83dcf69341f32765c,True
+b46a1c09-e465-49eb-91ac-6a3d913cf61a,Introduction to Science,Abigail Butler,science,8,5036,96.06,4896f8947fe52f7df44117246f629785c31b401ac9f80099654641d0a4f67be7,True
+ed7b2233-5566-4f0b-809f-ff35c7b18357,The World of Swiftui,Aaron Lynch,swiftui,6,4368,92.92,df5a6e3a8292d799977f3032ac8eaedd73ec6968a947a6e25b5ad6aa72456c14,True
+a82b6420-5958-4eda-b740-560cbb2f5a15,Understanding Algorithms,Aaron Martinez,algorithms,6,4601,93.06,c2be84d78053527c6c1720da882b24a899d954ae15a70e3fffdb0749d6ebfeb7,True
+18cab3b3-baae-4ff2-84c1-505abefe9b10,Discovering Biology,Abigail Armstrong,biology,6,4360,92.92,a03ef80dfa2c77e5d8db8e2a1ae38734168987c0b3305c9a8341c1112c44881f,True
+64921010-5b15-43cf-a485-7e9cc2136ca6,Exploring Chemistry,Aaron Long,chemistry,7,4845,92.74,8c90f31a044255920ce821f1f844345995d45c6ae9dc8f50e3678dc7ef902e25,True
+49e48176-76b8-4d55-8762-acac37fb14ce,Exploring Communication Systems,Adam Nash,communication_systems,6,4715,93.12,efacee4c808f53d10b54ee2ff5d20b252a06ce7a8a7beca196946e649247ef40,True
+78c17539-2d68-4b17-94d3-d77efdaa8ca7,Understanding Cybersecurity,Adam Duncan,cybersecurity,7,5287,92.95,46d277248e38e0ee4ff8c44ca02c902a1d17cd9a68623d0b570b234fdebaa985,True
+748c4767-d260-49d3-a9f4-f860fe7548bb,Exploring Data Structures,Adam Burns,data_structures,7,5014,92.82,197cd275da61d6544b0519b04a61e853e0f2bd344f5a8bd0890ce1d271330ce2,True
+6450da41-47d2-4b81-abe3-cb1cbfd0affb,Understanding Electronics,Aaron Walker,electronics,6,4319,92.9,9967550d6f537464f106d81e9cf14b79b853e14a69ea5bd6413fbdc54549f9a3,True
+82436983-6e46-426a-b4d9-fc5473f5644c,Discovering Linux,Abigail Mitchell,linux,7,4838,92.73,be799368f2b21009370fa86a29ca314988a4e0861f03fa071de8910e9f5ec283,True
+f87498c0-0346-4d6f-873d-2044915edada,Essentials of Mathematics,Aaron Simpson,mathematics,6,4514,93.01,51b4126847c0fc3459c562bfe4a50ec00ccdc72ffb278bd955eb0078b3b04cd0,True
+6a67a698-65d7-42a5-a232-261df9c84c2c,Discovering Mobile Development,Aaron White,mobile_development,7,4800,92.71,2816e05823fa351f6f5047747521afe8dc45d76be698f780e69e5c2feb3405c9,True
+b3ef18d5-5326-4035-bd8e-f8b0ea6c2dd5,Foundations of Networking,Abigail Garcia,networking,6,4193,92.82,4bcea489a146662eb38821ee7e9e1825298d970a5880271468a7096622a30dc6,True
+ec6a7270-8752-41a2-bb14-82d3e1edfaa2,Key Concepts in Physics,Abigail Chandler,physics,6,4684,93.11,9d9fdf0a39fadc631c312f1c5bfeede3d3743c30b19ac6dd2ac47e725a98cd85,True
+c4145741-6cae-454a-adde-3de0602e42db,Exploring Programming,Adam Mack,programming,6,4326,92.9,9f5afdd36b1c9d0e87ac5e6855e0893d92ffa7f0e80c38777c6368638bbecbbe,True
+3b94a99a-05a5-4805-8353-a3e14d6eca3c,Foundations of Science,Adam Duncan,science,8,4962,96.03,e442e56f03c4b20f8717d9e3fbdb5f8da72da3d615d77ebd4ec9dc87b632f71c,True
+e5d0d78d-e578-4372-a537-3295b152f057,Essentials of Swiftui,Aaron Hale,swiftui,6,4288,92.88,290519868eebef6337cf088a913ae3a00302ea870bc32e3999ccf45a45c1e1d3,True
+7e29080e-1332-40ed-b2b8-26dd46da0877,The World of Algorithms,Aaron Simmons,algorithms,6,4754,93.15,cee2b60afab70afe2fc77df9a5aa86d588bcf4107c47a504d50d706862805f62,True
+7208c552-4919-4b2a-8e60-aa6edc18296b,Understanding Biology,Adam Stephens,biology,7,4696,92.66,0c58b8ae13bce453d9339903a6ce11856620108a0a21ee472661df5002b86172,True
+8f44a601-91fc-420d-93dd-75bf658d978e,Essentials of Chemistry,Aaron Hughes,chemistry,6,4130,92.79,5803881c220ab810b3f527303d6633018934f59963f9b6571409958611bd2712,True
+b8bf5505-c3ec-4a1c-a5d4-fccbc6a1e39c,Introduction to Communication Systems,Aaron Walker,communication_systems,6,4691,93.11,7594c0f386bb2d38e26b52d666d01424eba6cbd7913606f5e02dae0e1a67cc9a,True
+6940f6d6-55e5-46f6-84e2-d239cab14db4,Mastering Cybersecurity Fundamentals,Aaron Wood,cybersecurity,7,4973,92.8,4b3dcbea732e72151667cd994ea4dd5fc655007a482856c435bd1f499cd0c0a9,True
+6fea9583-ec25-46a0-a8a6-b83f4f2126f2,The World of Data Structures,Adam Blair,data_structures,6,4321,92.9,1d3a9d4b9246a0b821d8662d967dc330cfd8a0664779c42b5c89f5c048ac4ae4,True
+1b16002b-8e27-479f-b3a6-e480756d4da2,The World of Electronics,Adam Mendoza,electronics,6,4344,92.91,a8a0cd011473c80d1d0fbafbeb6323b756dbe6f76006febb8c59b8e1d94d4515,True
+7e604036-eba3-4ad2-8525-e56bc4541454,Mastering Linux Fundamentals,Aaron Tate,linux,7,4892,92.76,3ad841a4423b979e3c86c0860d77782984249ea6285d2436f13345afad787b42,True
+8b512ffe-4d08-40b2-ab14-6ba5592c8a9c,Understanding Mathematics,Abigail Blake,mathematics,6,4201,92.83,d570e9c932d3830ec0c2935603a7fd6cb8f71d83de133a2f1b348f5e4f202e7f,True
+d16d2998-d9bc-4143-9f7c-ec79cf6c2c2f,Discovering Mobile Development,Abigail Stafford,mobile_development,6,4562,93.04,0909e4f6cf53f43979a49e4f7dbd8b0517b3c00968f3043794e36e211a20044d,True
+b4d86a7f-2beb-4809-a899-31f24e668dd6,Mastering Networking Fundamentals,Adam Morgan,networking,6,4193,92.82,32f0c09ecc7150ca36a98f448ad003a35739c4f837ee4290e10bbf3253395033,True
+d0bd1589-43c3-4e6d-b22f-20e25cbcbb72,Physics: Core Principles,Adam Campbell,physics,6,4877,93.22,2028a1cc2b579e8f33da4297898b5b5af8b085ae7a5006514688533cf885fb31,True
+dd9977dd-86a1-4d55-b1e0-a0ff411f7daf,The World of Programming,Adam Gutierrez,programming,6,4358,92.92,3c6c4def91976f9d1540c45bc498b619ac6f4e4bf218e7c05ed94662867120ba,True
+5877cbbb-b65c-40e9-9a53-73fc0379e2f6,Science: Core Principles,Aaron Gibson,science,7,4893,96.33,40d47332c81c6a0109608282630e7e60514d9b637d1cf8e5ca5bd4f6aabf74f6,True
+005417a1-69be-421f-9b81-0d74c1069855,Swiftui: A Comprehensive Overview,Aaron Stevens,swiftui,6,4494,93.0,092bf0f4d38bc517daf6c92450e3f41cd4cf2ba772aa9b60d1f25976c59c1f92,True
+1bea0b10-ca6f-404a-828a-97873fca07e2,Exploring Algorithms,Aaron Atkinson,algorithms,6,4784,93.16,cee864574069e22bac358dbb776655ebe7975c8ed928baef35d67099c545a29a,True
+df30889e-c5f5-4e3a-bf82-8c253e4fad3c,Introduction to Biology,Aaron Jimenez,biology,6,4397,92.94,844d11253f049ca36cdaa86443ccf1c69c0745c9f3d6f0e1d20bec52682a5719,True
+ac65ab69-7a13-4440-9a4c-9acc004aee3a,Chemistry: Core Principles,Adam Powell,chemistry,7,5290,92.95,4bbf59c716c9a06a3cff57339b33b1550c96be0755315c535c636ab2a402c2d2,True
+37d2f556-777d-49af-ae99-02948bf5defe,Discovering Communication Systems,Adam Johnson,communication_systems,6,4902,93.23,7387d5115e633b47f7443fe75599b384548d4e36a8994ad5222cd491bd45ea0c,True
+ecbf024c-c620-434d-a2e6-93bab8b15b3a,Introduction to Cybersecurity,Aaron Barker,cybersecurity,7,4952,92.79,91b792239a076f090718840a649b475ff567bf85df038d256af9488d2e5c1d0b,True
+b5caa191-3dc9-46ec-89a2-7bd955ad0f88,Exploring Data Structures,Abigail Lane,data_structures,6,4255,92.86,5311ac9ac3c620ba5f140576d1772bf77c81b0fd174a25bc4fd9fb21003a2c19,True
+e858b137-2150-4dca-a1e3-2cf4e92694b2,Foundations of Electronics,Aaron Gomez,electronics,6,4335,92.91,00e4cad211ed63ce4c25f8908e10ab65732ace6ca1fe17775e15fdcdc8ea9114,True
+d35332d7-eb80-4cee-af68-007c134583ab,Introduction to Linux,Adam Rhodes,linux,6,4433,92.96,bce156449db8fd766c9a047b87ca77943e74af4e2e3bb56a7c3b3a4138b17717,True
+ffdd6595-4249-4ac1-ac57-1979191f4fc6,Exploring Mathematics,Adam Russell,mathematics,7,4747,92.69,1e3480bcce8aff4f68c14203d4c7cfab3dbb458c661a902365de7d215202245b,True
+5f960bde-8a41-44d2-a457-454e9c812ede,Mobile Development: Core Principles,Aaron Ray,mobile_development,7,5317,92.96,242285d795bc1aed17235a5a5935a5f04b150e3b54cec3cc9c1d26d1462c40d4,True
+bf0c8ded-1760-45ab-8da6-b1ff136539c7,Understanding Networking,Abigail Jenkins,networking,6,4388,92.94,fe8d2fe47679a9b143debabece3f148905e6d6c55a14d6d84ea0ab11d070ea3a,True
+3a6e30fc-3495-40df-8cb8-a4ae6772d1fd,Mastering Physics Fundamentals,Aaron Hunter,physics,6,4550,93.03,d3cb89e6080eddc3e1ee8c57cddf718e27370b777dba8618db2421a33b670f3b,True
+047f6e57-6893-4e50-8cac-2d66ef34f610,Key Concepts in Programming,Abigail Perez,programming,7,4577,92.61,6dbe15f1cd9c80101acc1c61fb1ba6b87301533930fffddef4964ac902096f60,True
+981be447-7788-4cde-bfc3-8d6730edcdb2,Essentials of Science,Aaron Fletcher,science,8,5228,96.13,2f07caa745b628ae9013d7401e05ccc2b4481c66a3f79610b198fdcd1ca9eb95,True
+3e7e7de6-3fff-4066-a9e5-f65ab42ddd49,Swiftui: Core Principles,Abigail Hunt,swiftui,6,4576,93.04,bde626c4f40d8b2ae0706849daaaa77a0961458a8e88de6d93bd58bdeed873ce,True
+87e554e3-c953-48f2-91b3-c1b17d8fad9d,A Guide to Algorithms,Aaron Kennedy,algorithms,6,4080,92.76,ebc712d78c86dde9616c0d9347a060a9947fffb7ee4f7ba4b4bcf7281f633f25,True
+fbb9122c-9a3a-4ca7-b7ed-00d88750e1c2,Discovering Biology,Aaron Watson,biology,6,4501,93.0,455765bafc14141b9fb8e141b4ee3c7e06d1e810968a14c64dde095cd9d5a919,True
+7ff3c398-ff83-4ee7-a969-667f0adf380d,Understanding Chemistry,Adam Johnston,chemistry,7,5016,92.82,28c10f270e0adb0dd622602620e3958d2c59ba351d46388a7e2c2b00aa6ee999,True
+d6db8286-22ee-4460-bc81-a2dd2a17352d,Mastering Communication Systems Fundamentals,Adam Patterson,communication_systems,7,5049,92.83,41ab73524e8704f4660ae5695ef679079e5358701ade65e19e89ffac46ca557e,True
+fd5be99b-cca4-4e0f-9eed-b4adabde6b09,Key Concepts in Cybersecurity,Abigail Davis,cybersecurity,7,5016,92.82,9874ba7e4f62395d01a0085e47c4a3db56e82e4174ceca44d5b8c5ab3c2d26f1,True
+b8a19e54-1739-4de2-ad8a-98faa34f323f,The World of Data Structures,Adam Bell,data_structures,7,4744,92.69,32bdd348712ebfe73fbe98c9ffcf5a5d98ca988674a85444facd6e7662a9d746,True
+f0d81b45-4eac-475c-a0ee-faf07d6c3a5a,Electronics: A Comprehensive Overview,Abigail Meyer,electronics,6,4602,93.06,cf666f9023027f9d3edc84b0efb27c0f2c22a793d6a54bb2ecc8c63d8f79c231,True
+a4e1a206-7fc1-45a5-bde1-243643869e5d,Linux: Core Principles,Adam Sullivan,linux,6,4323,92.9,3b9fdde5544311e8a0d4d50fa53bde08f1e93c0d306ac3d0155896c67e83c375,True
+fd8fdc9b-28d8-4556-b0dc-317c2da5c6aa,Understanding Mathematics,Aaron Cunningham,mathematics,7,4915,92.77,ed845fab4cea22782cf036a4f8feacdc07a9dcfe1a3a7f13890d3d9cfbfa088a,True
+42dba3d5-6ec8-49ff-853b-a7fb598fba71,A Guide to Mobile Development,Aaron Pierce,mobile_development,6,4652,93.09,e0124582edb5d4d543fa2bb26741fb95e1c2223ba66c795dd0c12bb032f454af,True
+1a7f8fb8-833b-4130-a4ed-760ef0a11f1c,Introduction to Networking,Adam Cooper,networking,6,4486,92.99,dd092364112cd7a995e87b5e34e7193bd77d1db48b536f06b495ed992eccd29e,True
+9c42f1e9-6679-4c19-a051-f393e1224e8c,Foundations of Physics,Aaron Maldonado,physics,7,4987,92.8,2c7f900ebf2668904c44e86c6fe769745994befe5b6b9a994f1611c3d0b12de3,True
+ebf544be-7399-48e8-b0d8-81946dc21dca,Essentials of Programming,Adam Ortiz,programming,6,4235,92.85,4571f068b66c3adedd0b749337c73e79b17ad072ecb93950ea0bb7161987d52c,True
+1faa53d6-5383-4ebf-b627-c97dedffef51,Science: A Comprehensive Overview,Abigail Williamson,science,8,5204,96.12,b1b1778c636bd2c85c3b203aac04abc736e4ad409756ce6389b4a113610cf749,True
+518b5f2b-fb85-4cdf-9118-81262cbd0617,Mastering Swiftui Fundamentals,Aaron McDowell,swiftui,6,4372,92.93,0be361831084540359170220db74aad639741288c3decd56e6a153188c609b39,True
+b51dbb86-1988-4d75-8f5f-60842b5647f5,A Guide to Algorithms,Abigail Williams,algorithms,6,4447,92.97,146e598712a9e9a3986c3a02ca4a2524f07e0cc56dea11e7c1b80b22bf968795,True
+61912767-9319-4164-93f0-270fc5668046,Mastering Biology Fundamentals,Abigail Butler,biology,6,4502,93.0,afc55cac11f681639743d8ae9fda38f0bfb399701e2d6479b59b70d0be0756e6,True
+929cf498-b6c2-4ca5-bd34-e724851461cb,Chemistry: A Comprehensive Overview,Abigail Farmer,chemistry,7,4743,92.69,3572d39ec21d44d8b95408d283a0c5180fb3de5319a99ee1f55982227a519a90,True
+07cca16f-162d-4f92-82f7-8433b0da3e1a,Discovering Communication Systems,Abigail Ortiz,communication_systems,6,4895,93.23,6c88ccb1620e32c02379f0094507e8be76cef889123e398ee09a541bdfe9d9d4,True
+b541dd63-ea0e-4a2a-92ad-bea27469b0df,Introduction to Cybersecurity,Abigail Lucas,cybersecurity,6,4127,92.79,4eafefa735c049b680d323195d4b6d08fcb2d3f57177324ebd1693e62bce9dfd,True
+632b7c85-80e5-4203-bc6f-91f8f8d825fd,Understanding Data Structures,Adam Maldonado,data_structures,6,4379,92.93,cc86d1f274f36d230e4b9a3b950ca2800d122e22ba4ac0d104a65b850f1dd20c,True
+f7f00143-73a2-473e-96fb-e5ac0b76d509,Mastering Electronics Fundamentals,Adam Silva,electronics,6,4418,92.95,b27e7862d4ac4c2666e0ae62313dc734f6f36e4e2fb6f0a4c9d3b41fbd3d1b7e,True
+927414c9-5e58-434a-912d-2bac9e1d8f4b,Understanding Linux,Aaron Carroll,linux,6,4305,92.89,122ab38ff62837079d747d97c1d333580a11786170f207b107703897c4aa13eb,True
+e9f8d9f3-b3cd-445e-a718-60e4b3bf6581,The World of Mathematics,Abigail Daniels,mathematics,6,4509,93.01,64e7f939f5d94d880fe74afc4f22eec71f51e4df8d2489508456fad9f3d621d4,True
+70c840a6-61c7-4622-9454-23606f2ce2e0,Mobile Development: A Comprehensive Overview,Adam Gordon,mobile_development,6,5159,93.38,7ee94587f6c4624618b753d7c4b3d90f013b48c829af666d94fdb13b67b3af47,True
+55a94276-10d3-442d-a030-f05d197545c2,Networking: Core Principles,Abigail Anderson,networking,6,4095,92.77,fb76c15eb85fb3e3a9b6b30cef2c86935dcedae17f8b9503059a541a8981db25,True
+70269a78-3d18-4c9d-b5f3-7da1cc662bad,Understanding Physics,Abigail Nguyen,physics,6,4095,92.77,dffe9feb0999e909b7e8ffa7cf2def28f84257d12cdfd10229c11c29fee6190f,True
+13e02a4b-001c-47ce-974a-57a7ac273e55,The World of Programming,Abigail Myers,programming,6,4214,92.84,a1fe030cc1563ed02e40a494d4d704cd98ce91b56c446fd4c204d9d571b54a0b,True
+969523c7-6df2-4d7c-8859-5a7f50549856,Foundations of Science,Abigail Monroe,science,8,5208,96.13,8a42d50cbf9c86945a79994bd294854b9b426d5a2a507f102dfd1affbb4191d7,True
+3d91aab3-d4c4-4c6b-bb06-e91396817664,Key Concepts in Swiftui,Abigail Woods,swiftui,6,4438,92.96,c1e2d10e83032afe39b7d44a3e87c8e80374b98514e227022dc028427c53ebe1,True
+94c61b5d-eaf0-4e80-aa96-93fb740e09a8,Algorithms: Core Principles,Aaron Scott,algorithms,6,4308,92.89,cbef525d9e3d73175cc906307254e6b99ea5ac041c0cbd6df8af0f44fb2584d8,True
+48007729-56db-4e62-96e3-0446aa7bced2,Discovering Biology,Aaron Wallace,biology,6,4582,93.05,c49bc0f150b0547a8e515c20d8b797302017e6caf601138dfe7f0a7ac54c7288,True
+6688a220-5c52-429d-9d8f-f8032a9f6d54,Chemistry: A Comprehensive Overview,Abigail Burns,chemistry,6,4387,92.94,129459e8804c4242ceeead104edbed64768421bc7507aea441baf49657b8eaa9,True
+374d3094-047e-4adf-89f3-8081578787f4,Foundations of Communication Systems,Abigail Patterson,communication_systems,6,4790,93.17,8c766e1553964c155aa8f2a0a644ceb2d8a38fa13b5cf4f4fc409885ca6465f0,True
+8e167d77-aeef-4ee0-9c9a-179c310c0469,Essentials of Cybersecurity,Abigail Hughes,cybersecurity,6,4464,92.98,340a7ba52afaa444ac853a5e317007df36447460186ea0b91629446a4d6a79ff,True
+54638512-72fd-4d27-9fc7-81d9eb5e7f89,Data Structures: Core Principles,Aaron Brown,data_structures,7,4478,92.56,f8d130d50d2d64eaa353707e8514fa1489c168ba23a945127ec26818944a9115,True
+c9883666-6c22-4e33-a480-6c57639ab153,Introduction to Electronics,Adam Sharp,electronics,6,4084,92.76,9916f69f383e9a7c7ef501ec755e5c7713b8698af1317323c406bdd558f86327,True
+7b85dc0f-480a-4ee4-932f-4a6b9b729539,The World of Linux,Aaron Bailey,linux,6,4415,92.95,2c12b3605bcfae9831d5f90a31f93072e82555e55d41206176c5330dbb45f185,True
+d57ea882-3cca-4c4b-ac0e-73738b07c4ab,Understanding Mathematics,Adam Knight,mathematics,6,4470,92.98,627f5c565f104d90b99dfd6bfceb5fcd43e112340e0bc88f32bfc5e2fc34174b,True
+a2af8b86-f82b-4eb5-87db-5ab94f98821a,Key Concepts in Mobile Development,Aaron Elliott,mobile_development,6,4553,93.03,cb4f713d9c0c9c8217e2ee396a5e0cfa3e0569e52a024efb369b167b8e0b02d6,True
+c5867b43-a9cc-4de9-b4b3-c106d4726063,Discovering Networking,Abigail Gordon,networking,6,4463,92.98,f099ad5d4c305c5be573e2b27e5f22590a14b60467b686396834984e7fdd9d2c,True
+70d82783-8ec1-4304-ab68-4aecd798f0f4,Exploring Physics,Adam Booth,physics,6,4278,92.87,6baa4b86f01decad7b86708276d9ace94acc316c87d7bbd384fa8ca6b4611689,True
+a45350a5-7951-4563-b2e7-3ff0c794c3f7,Key Concepts in Programming,Adam Nolan,programming,6,4413,92.95,87db705ffdd4ff465fd1436ca2cebecfa0bb3278cc2063a4570491288cb471dc,True
+f7f810f0-0a06-4c7f-a0a0-e351704699a6,Exploring Science,Abigail Watkins,science,7,4719,96.25,46596d3c6784d152d6ac5edaecc3a33ca3ce51cd59011f0e3462241e8f091145,True
+6f1f5e13-0911-40bf-a7ea-aaf094847671,Discovering Swiftui,Aaron Baldwin,swiftui,6,4370,92.93,e3f0e02b77d722b85cd1ca8dcff6069554af941991a879065ad32b71fa1e9a5a,True
+b70cd442-fba3-48a0-a557-498d1c665456,Algorithms: Core Principles,Abigail Malik,algorithms,6,4534,93.02,166029861b33948302f6bc49affd4847ab2bfe3ad465c3486aee9d81d1d07282,True
+bb0c95da-b170-486c-9c29-c98798481952,Introduction to Biology,Aaron Nelson,biology,6,4816,93.18,13f4d47caf2a496d47393a929a8be14b557213aefdd5f2d66267e27323b1a405,True
+14140ceb-44f8-455b-8d78-56bc3b491cc5,Understanding Chemistry,Aaron Rodriguez,chemistry,6,4642,93.08,c15aa23de938538e1e5540cc23805c29b3bbe708a16577573aceb05c2947fce4,True
+8dcc223a-efda-4fe5-9122-58ac3f7e08d6,Understanding Communication Systems,Abigail Parker,communication_systems,6,4582,93.05,87ea3924a0e959e57ecdf031aa337acd9b3666731b1eeadee8698adeab1c4a1c,True
+37c590ea-db5e-4e45-838e-3cdb84636860,Cybersecurity: A Comprehensive Overview,Abigail Woods,cybersecurity,6,4765,93.15,b765adc1965cbd00f4f4468ca643e77fd4a97c58b3b9076b8f787ff906e4494b,True
+fd0de6c7-2754-4b11-9218-6d2a32c70b4b,Data Structures: A Comprehensive Overview,Abigail Murphy,data_structures,6,4747,93.14,04a80e81d1d75e9d4da7555bb2df33b5de1f39d8bf3dc422a1584e81d62b3b72,True
+dc6c0fd8-6cc7-483f-a362-ab77142f2a5e,Essentials of Electronics,Adam Ramos,electronics,6,4466,92.98,3e07c0b8622d0d987f2567035af046d38088c80e7f0acbd2abdaf14ba0930709,True
+ffd2794a-14ba-4403-9443-97ece68f8f4e,A Guide to Linux,Aaron Solomon,linux,6,4151,92.8,e5c439c31fae67962c3b3270ec29fae7548ba19f82d0dbb04af5afeebb8feb2d,True
+aa99f51f-5492-407e-921e-fbd70278b703,Mathematics: Core Principles,Abigail Webb,mathematics,6,4590,93.05,14cb9750880e4e46b3acce9e9afb0f9fa1496463718d6497ace42e4b4a52af61,True
+333707b9-9c4b-4de0-b912-802a74ec0cf0,Key Concepts in Mobile Development,Aaron Lee,mobile_development,6,4697,93.11,bbde72c82fad6b45e11f1554547d14df7ba600f1315e2537e8cd9e1dbe351c0e,True
+5c95de80-3340-49af-ad04-bb966f6824c9,A Guide to Networking,Aaron Li,networking,6,3850,92.63,77c53f27ea2edd779fe526abaa057ae24a4ef62c0f6b2ff8d1aeb7dc13757a2f,True
+9ae6bcb3-0e72-4c5e-899f-2f91407f1ce5,Physics: A Comprehensive Overview,Adam Martinez,physics,6,4891,93.22,eabd0a028618727f3dc8fa7b8cbd8a74c2862eab7ad94dd51f70c02c045e9d6e,True
+689568c9-03e4-4c41-9df4-15571b875580,A Guide to Programming,Aaron Carson,programming,6,4401,92.94,3a9cba7aab5ada73b7efd5fff7854a49a76266558f82d7515a88b9ee0dfe8206,True
+cfe21ecd-44b6-44b8-96ae-9f6635734034,Key Concepts in Science,Aaron Montgomery,science,7,5031,96.4,3aac8eedd533118f4d665e0926f101a72c72033ebf7bc8aeb1f1b008ac22a694,True
+87becaf4-2c07-4c44-b22e-c33373e78f92,Mastering Swiftui Fundamentals,Aaron Jordan,swiftui,6,4309,92.89,5fca18060e7337798bf843c21083938c8c92a772b29205644cbb8dd7eaa79f0a,True
+822fb8da-af25-494e-97b4-dd63a9aa35fa,Foundations of Algorithms,Abigail Bradley,algorithms,6,4815,93.18,8a907f2a3e282b79f12d0fea5284d9a7a75b40d3a4f23f9615cf15152cbb8005,True
+1ec77ef7-2ed5-48d9-bd9e-831259096d92,Mastering Biology Fundamentals,Aaron Daniels,biology,6,4356,92.92,9d848438d8b016238b015d34cd553ad23e2f5e4044c466ea43256706bc1bf900,True
+6a7f3642-3c7e-47dc-808a-e8db38244991,Key Concepts in Chemistry,Abigail Hudson,chemistry,6,4534,93.02,9e740cf30edc3f620073dfe6a1d33ff03c5c933eb3c28db38dfb96235aae9f48,True
+59696339-e832-4b93-ae01-c0b4150d398d,Understanding Communication Systems,Abigail Powell,communication_systems,7,4831,92.73,ab8936d5a05c2a6695f90711a8efde3f54a75d4d876698c6eb02f4cdb77e45bb,True
+9936ce47-4b84-4f3b-bdf1-9083845a26a2,Understanding Cybersecurity,Abigail Stafford,cybersecurity,7,4910,92.77,5474ae95c3dc02f948ac9e6446bdbe797246a155ec4b4354496c8e8c3db9f87c,True
+b5a8594b-f027-4658-a88e-94c5b3bc9703,Introduction to Data Structures,Adam Davis,data_structures,6,4405,92.95,4a34c8cf5570779a742638fce80d817a3aa7f5ae0abacba99a9e8a224c51d807,True
+5fba636e-cc8a-454e-8fee-2bca04f44c8a,Foundations of Electronics,Aaron Hardy,electronics,7,4500,92.57,f333d737e97be240f7abddc16ed0623388bc1f75b7409ac9c925c174ec5dbd26,True
+839e13c5-30d5-4ee2-bb78-4053c03e37ff,Mastering Linux Fundamentals,Adam Cooper,linux,6,4430,90.46,4ea4cfefd906684d15c5ffaa8d08a67675b65caa147cdb1b2b182c38f1818d29,False
+334c2c8a-dac6-4710-9e1f-679581b2ae60,Mathematics: Core Principles,Aaron Osborne,mathematics,7,4940,92.78,5401c5e1a0c030d1873c07b986333ae2a3892af5b6c2ace877a8df65112b962d,True
+e6ba5561-8757-4e25-a9b4-151b84cfcb97,Introduction to Mobile Development,Aaron Walsh,mobile_development,6,4500,93.0,034187231f481bb0f1dc44c8147eaf8b9b12866b0ca811ddb07c85faec1037e4,True
+c545db9e-58c3-4df3-acaf-92bf11535298,Networking: A Comprehensive Overview,Abigail Cook,networking,6,4354,92.92,e1f23ec0c1f0555361a398f6b28eb94cc5a3082fd9ff73e1caad32b14937cacd,True
+f08231dc-7ac1-4e7a-8a50-4ee7c385c739,Essentials of Physics,Aaron Hutchinson,physics,6,4622,93.07,c21673a640a8d873f53769e362a5f27c600156eff029feed72c7903d5a27dd47,True
+49dd08bc-9bee-4569-a52b-54282f178c7e,Understanding Programming,Abigail Patel,programming,6,4969,93.27,934e9d372b6f4007f896200f997f20770adfbf02ef67ed38d30b4f773120a165,True
+b78497e0-52d8-41d6-870b-3e3d29a7c4fd,A Guide to Science,Adam Davidson,science,7,4964,96.36,614531141412f7980761e670c414bf5eb9cc6285940e1dc9c8fdd11cb8b0b141,True
+0afa258d-ae0d-4263-bd8a-a1cfe63add29,A Guide to Swiftui,Adam Price,swiftui,6,4273,92.87,6d73bcdc08335fb0d1f8877b266d8df7e158b302f835b8e5c2a328e6d9e48b9f,True
+991e49e4-5d87-45ae-93a2-8ca6133e9a0c,Mastering Algorithms Fundamentals,Aaron Hammond,algorithms,6,4104,92.77,d1fc6fdcc0895db291980a889ba2d25164d155b6009996dda00499cc26cffe4f,True
+3b3b47eb-0771-407e-a7b2-9f87febf1563,Biology: A Comprehensive Overview,Adam Smith,biology,6,4600,93.06,f211e1d942b3253f660cf3d76ea2cb8728af3c62705a6929cf50d457b3e42f50,True
+1e21530e-cf8f-4dd3-b3ba-6a7350307f7a,Discovering Chemistry,Adam Sanchez,chemistry,6,4439,92.97,22d49c66c02ae3628f407f9a0ede33e981e972d0091de776f16c2b9904f24df0,True
+24a8c89b-ec17-481e-a414-fb4c6d8a3757,Essentials of Communication Systems,Adam Garcia,communication_systems,7,4652,92.64,16c819279ecf39f3217a7642ca53a6b4323b9540d85d0c6b8a52a7f88cb9b8eb,True
+2f631a79-478d-4c1e-a7bf-147f5de2f478,Exploring Cybersecurity,Aaron Davis,cybersecurity,7,4931,92.78,e6f761067ce411f8e9705f3ad75793bdb46f6f652a446fd00c1899df46bb4212,True
+e8d060ac-b836-42fa-88e3-e331f88be011,Foundations of Data Structures,Adam Jordan,data_structures,6,4021,92.73,d6f93e89fcb91a1bec96d542a77c6818a1611f0bfa7cf59f9e4da20519f7c266,True
+fd93fd8a-6b7e-484f-9817-35db684662d3,A Guide to Electronics,Aaron Lewis,electronics,7,4577,92.61,a3a04c790eeeb3ef33239ed5062df65ba6ab7e0bd0c1329dd67b63092960686d,True
+3d5d6cb1-8f98-4989-a28f-eb31b304d619,A Guide to Linux,Aaron Santos,linux,6,4478,92.99,fe548b41089c7f9dc4a80acc02c8bc83a6b8adbf24ec2e1f67f8e539df5fcfc7,True
+648b9771-68b6-448e-a846-76d1300a2e7b,Essentials of Mathematics,Aaron Diaz,mathematics,7,4741,92.69,f08b7930ae2af8d37c0707a027851fe871f79842228a040bb033a76c575add92,True
+95be0d79-d2a6-43d8-b851-7ce53bcf7afd,Key Concepts in Mobile Development,Aaron Jenkins,mobile_development,7,5080,92.85,7e52d40acd5b162e5164f196ad3cb385602834b390a1b10539d1f8254b6f8b24,True
+4f3cc5bc-c7f1-42a8-bcc3-a51e932b8f04,Foundations of Networking,Aaron Bishop,networking,6,4223,92.84,424e6fba8e1aef029f610c15a9689f59b20a54585d98458b87f91b1958a14e4b,True
+d9272f18-2ea8-4e9c-a90f-fdfba3076640,Essentials of Physics,Adam Romero,physics,6,4669,93.1,fe85c94b626263c7a243ed5d2ca4c223c7862799c770a0a889fb049b9d3e1145,True
+b78bd121-328e-4b66-875d-c046fe8b635d,Exploring Programming,Adam Myers,programming,7,4700,92.67,2298c14373ef3542ead5fcac8654ccfb685c41ca68e03ad63238ea5317ea8ff7,True
+3b4ae341-0562-47b7-9715-70328503f362,Understanding Science,Aaron Gomez,science,7,5096,96.43,adabe21575686dcf6bb74f53041397fbb592fd31c2184f52df066ea4e1b7f3b7,True
+37fee923-6df6-4e4d-b914-8ccdf05e6666,Introduction to Swiftui,Abigail Blake,swiftui,6,4362,92.92,1e556f6842f7068a0fb6c5ef29922566bc1027103965d0eca8c662a7ce388df3,True
+e8b39555-6336-4ebe-89f7-c0110f79e713,The World of Algorithms,Aaron Hunt,algorithms,6,4177,92.82,db4bd77db9e45715baef6f3157c1178c024a0e190e0d33e25cdf5c62afbd5a55,True
+5023167d-ef98-4471-9b0a-deeb2086bab6,Exploring Biology,Adam Montgomery,biology,6,4426,92.96,ee601bd10d2fca2025f7d5404602a842eb7ce44a3d6c5841e5b57c26a77c9732,True
+4d870dfe-67f3-46cc-8355-8a7069d48dfb,Key Concepts in Chemistry,Aaron Marshall,chemistry,7,4554,92.6,78e4279973f169112ff5a45fc6c72fe66935fb8b3d0bdb8c749e94fb21996da4,True
+a1503d01-260b-42db-9ef4-73bd13898037,Communication Systems: A Comprehensive Overview,Abigail Parsons,communication_systems,6,4821,93.18,d8f2c9f04d84959cdd1e9cd70309df4907847b4994b8bb6d5c61edab83803074,True
+eac56f58-2686-402a-86ae-81c47dbc47ca,Mastering Cybersecurity Fundamentals,Abigail Thomas,cybersecurity,6,4739,93.14,b02f5819790ac3e822878151b71521c199964d8dba806109846b5b21f1789ad7,True
+a5fd8216-3c0c-4f7e-b408-527d719a1a74,Mastering Data Structures Fundamentals,Aaron Atkinson,data_structures,6,4641,93.08,85e20ae177119810bf78accbcac61df3619ca0bea638ba6d37637ffd75608f83,True
+36e089ae-a955-41d6-b50d-318d94b162a7,Discovering Electronics,Aaron Carpenter,electronics,6,4180,92.82,ef8c79f80d937eea8c269fe156ac5b3901c90210524ef13ee262c543514ee6ea,True
+0f2f44cd-bf05-440b-9de1-532db6cc583b,Foundations of Linux,Aaron Taylor,linux,7,4316,92.48,5097b49200a23a1dc9c92240fcec45ec722af1e9e48c59ef1352fd38a41a3368,True
+72f7415a-3960-4b20-94de-2c4f03f212a7,Understanding Mathematics,Aaron Clarke,mathematics,6,4678,93.1,e855887a37b1dd26f3a07a5352a5e208adcefe036b90cbdeb1173af55ac08da4,True
+c351d5bd-ccbe-4f19-81de-949c9bcf91d0,Discovering Mobile Development,Abigail Myers,mobile_development,6,4801,93.17,9c55d2708b6b3a7b43dad37b33940ecb17ffef683ecf48bb15841ebc358dd4ca,True
+a96ddc84-c92d-4b2f-b624-1ab706952a51,A Guide to Networking,Aaron Payne,networking,6,4064,92.75,7cfb20eb868e0a1299aa74facf83c284e80420dc30039223eab555fc38cab48c,True
+0676a4fa-1ffa-4c45-99f4-ff6fe97df95e,Introduction to Physics,Adam Nichols,physics,6,4659,93.09,8256ccb14ae515878aabc910b7c722eaaa2bd535fc0295e4b02d5090dc7aeb62,True
+a8b5c3a4-cb7f-4d9c-be2d-ce014cab2dcc,Understanding Programming,Adam Coleman,programming,7,4424,92.54,b6643b433f7b10a93649350037c5cc853e3c526d0f2bf937ee5910255ab52619,True
+1d763424-d7a6-48e9-a556-fb9cd7e610d6,Essentials of Science,Abigail Burton,science,8,5079,96.07,96005db087343bca70ec89e9af78c83daccf28441cf5b41bff09e3fc637ae25d,True
+6579be5c-e06a-4407-b302-9592a1d6731b,Mastering Swiftui Fundamentals,Aaron Walker,swiftui,6,4570,93.04,fdc26979b70c560ec68eeb024d637ac508ca3e5c9ed9318e7047bf8edb43162e,True
+b734ecbd-e7af-416c-8488-9485a0b4a3f0,Discovering Algorithms,Adam Evans,algorithms,6,4480,92.99,371334784d08df303d8483f81e3d817d6ed12bb36dfc47c59096ea2442ef8528,True
+d10a9a25-5f75-4f07-8e1a-b5f82e7621d8,Introduction to Biology,Aaron Simpson,biology,6,4463,92.98,c3efcc13782aedbdcf67f43293d036f35267b2f8241dc1b5cff326e624ac6ced,True
+5b52e5f1-9637-4cd4-9807-2e64ebb75fa1,Chemistry: A Comprehensive Overview,Abigail Kerr,chemistry,6,4327,92.9,e8814567fc4f35d8ca264a7d552d41d56890e2ad9dc11feb59ed8260c1e500e5,True
+c682c878-6675-487f-ad3c-65003763cc10,Discovering Communication Systems,Adam Scott,communication_systems,6,4166,92.81,3b5ef59a3851ad3c946c18dd8b35578338b0da486a15aa94f60f4f8aa9885e09,True
+2b11e792-4ca7-4f80-8127-af1af15aaf54,Introduction to Cybersecurity,Aaron Moore,cybersecurity,7,5022,92.82,e9164dbc078ad7997ed0b4dc38f8f1eda2b98344621924a6b7e692ceffb8a8d8,True
+7d903ff9-4aa0-4e28-b88e-5c25b79d5d8e,Discovering Data Structures,Abigail Wolfe,data_structures,6,4406,92.95,06a571a7182ab1abf03a2eae4ade0cbbb8bea4ef1665e8e4764b14e8ec8df514,True
+5c0b75b3-1b6f-48ae-a87c-4cbf78870452,Exploring Electronics,Abigail Sutton,electronics,6,4495,93.0,be1e65f5f0b03354fda0e0e8c5e787b7b69c814a99b687b19ab786a712b3ff93,True
+ba29669c-5b12-4ee8-aa02-2db11c5998af,Essentials of Linux,Adam Knight,linux,6,4028,92.73,95d076432f2ddde49ae2b700cbb921f996a1cd78987135fd7151fb25b997c2c1,True
+adbf277d-e562-4864-b267-bee9e9a4e8d7,The World of Mathematics,Adam Mack,mathematics,6,4390,92.94,d79d5bd631da92f4d5eb42b8079dc9977370a47901aaf3451994df00ac22d1e5,True
+f41f477c-92cf-4c76-b3ec-d749033d00a6,A Guide to Mobile Development,Aaron Holland,mobile_development,6,4996,93.28,4322223863fa851acf5757b90171380791f6f612d8aa8011581825744df57529,True
+4d640cd9-92e6-4598-bd7a-d8a83d4ae9fb,Foundations of Networking,Adam Peterson,networking,6,4335,92.91,c40e0584ab518e8c927b9aeea06a444a554cd5289af4753b1b39ed4821a0cba5,True
+49a01370-f6ef-49e3-8430-159fa582bf53,A Guide to Physics,Aaron McDonald,physics,7,4902,92.76,a6c4c7c8fb0711931887aa97a9cdd9f3b4f06f8066960a6dbdb4757f332741e2,True
+9b01f449-5df0-491a-8cbb-49500bf26e59,Essentials of Programming,Adam Atkinson,programming,6,4460,92.98,4c4bdc33387e5cf6af0c3a5a06e881cd3e9d234a0290990ea77305f36e03635c,True
+da73ea69-550a-4a8d-919a-58405519cc7c,Discovering Science,Aaron Pope,science,7,4678,96.23,0a46ae24dcff0eb521f38664ad0bb1897744261862f0975a472c6404e0ece7a3,True
+c821f1fb-0eff-4182-ad05-d61d4e85b825,Essentials of Swiftui,Adam Burns,swiftui,6,4604,93.06,2976f01425d354eaa17fab58b1eb93bc0dcfa8373b3082bc896eab071b484dcb,True
+22188808-6728-42fd-8d32-44f134b1aadb,A Guide to Algorithms,Abigail Manning,algorithms,6,4046,92.74,ede73d40cbd600b0bff690f23448c922cf1983bb2cc4d8f22a70d5a6391292c0,True
+64e13d8a-7ebd-4e22-ac6d-8398bcd2aff4,Mastering Biology Fundamentals,Adam Parker,biology,6,4662,93.09,9a435ea7063c6da77cf0f7686c16114d1ca1b78267155e6a16cb2e29da60db44,True
+2ceac342-159c-4e09-a2e0-078296599ad6,Chemistry: Core Principles,Aaron Elliott,chemistry,6,4345,92.91,3fd5a83d83d411eee5668b331e3520602a2b13f80b36e785f3ab509291ca0e31,True
+6bbf9392-f563-489f-92d3-34f258f34b82,Discovering Communication Systems,Adam Nash,communication_systems,6,4540,93.02,a41d9c566c771d15c051e352cf12849c21d9284647e7468a967569d412848719,True
+3da9a15c-d71c-4be3-9045-d6ccf8182ce8,The World of Cybersecurity,Adam James,cybersecurity,6,4709,93.12,62519724d70ad53eb9e04f297afde4063352fc073ecf149e73fe6906328ccd3d,True
+2a108b95-d19a-4a76-a408-c94c398d6580,Essentials of Data Structures,Aaron Smith,data_structures,6,4530,93.02,0825c12498814ef46a2553a995303de52bcd098c589b0660f653152acf52e877,True
+5424c387-6a59-4901-9549-ac677babb82f,Discovering Electronics,Adam Burke,electronics,7,4446,92.55,54db07813391dbe6a1be1a234ce679c819e2dc106d37136a69508264250dd31f,True
+158cd8d4-d5f4-4d09-8542-f019dd7a4211,Foundations of Linux,Aaron Thornton,linux,6,4412,92.95,ede5643964317e8f2523971d7df15a2929551304cf2c5d80f149a5441569a592,True
+e3fe46a9-7ff0-40dd-98db-a8bd09724499,Introduction to Mathematics,Adam Richards,mathematics,6,4719,93.13,2c64428625246464cfa229b3d520f2009449f711a58831b12e227429acdad563,True
+819f9f7c-44ae-436c-8424-d9d535d58cb4,Introduction to Mobile Development,Aaron Simon,mobile_development,6,4980,93.27,f3d99edf53a5e64029547e737de82d8e75d2e3efc49cb3f9be0550f0e0644dbb,True
+fb838e27-ce4f-4c2d-976a-8113623ae61a,Foundations of Networking,Adam McDonald,networking,6,4478,92.99,737b296b993b6a6160facf45460e14877d90d77233fc2a50ef911096a54fc525,True
+87be69d3-43ad-434e-8d95-d4cdd3732c79,A Guide to Physics,Adam Kang,physics,6,4066,92.75,d83c70c9512e9c67a3f924eef5a28f2d4ed906c45b0ab63156969df1c0ebd51f,True
+44c75268-fc25-4e8a-b55e-9bfee4ac03ee,Introduction to Programming,Aaron Hart,programming,6,4731,93.13,3b5c7942bc2bd2e4d3dd3468d312d3db884bf05420eb9dd5bfb2fe271bbb9bf0,True
+90ac46af-2d1f-485d-b079-324098bd45bd,Exploring Science,Adam Cook,science,7,4712,96.24,b39a44bb856c7d15adfce6128df92be4960558d889a55b99e141e8b6d476737f,True
+8943da9c-942c-4c64-8485-84eb437b9ba5,Swiftui: Core Principles,Aaron Turner,swiftui,6,4584,93.05,97f5baeeae71a2595fd6552b4b970b58f231f5edd88df25f489076a61dc5463f,True
+5fd029ba-8cfc-4ad1-9e04-972d47ea4d74,Introduction to Algorithms,Aaron Brown,algorithms,6,4221,92.84,9a0411c6e220f91cfefd3bd8a5e6b9723b1590042e0eb541cde91ee2c9c01df1,True
+c808b9e5-fa22-4d17-90f3-2fa3d9985798,Foundations of Biology,Aaron Smith,biology,6,4487,92.99,c0b5696df8d61d44f25d361518abcbbf999d4b5041935e514bb52abb6cb0107e,True
+d1380d96-311d-47de-b779-8ce2a994e14e,Essentials of Chemistry,Aaron Lloyd,chemistry,6,4843,93.2,39ad406b199e704504a32eff9e2b380831f0c509f7e68635415895d20e980343,True
+1c922f1c-efd4-4264-a630-44e2204c6280,Key Concepts in Communication Systems,Aaron Peterson,communication_systems,6,4550,93.03,519062dfa04c6a5bd0b990f581329a7ecc157c51b5a16e6f43347459c7a48c9d,True
+fc824b54-1ad7-469a-b916-ac5d5aa6f7b0,Mastering Cybersecurity Fundamentals,Adam Carson,cybersecurity,6,4692,93.11,78b2e8e5286b04167d9384059738eeb321a5bd1ef887d0244804bdc93f7745bd,True
+66fd97ad-4d5a-4481-a9c5-0268430e0e71,Exploring Data Structures,Abigail Randall,data_structures,6,4438,92.96,8693d60e91c738143f7caa08c7c7047242f389158ffeccbe31266afa91d3b87a,True
+e36859bf-2dad-40d7-93f9-0613cb11844c,Key Concepts in Electronics,Abigail Johnson,electronics,6,4564,93.04,dd91d6cc065f2419ce83ceff6076bedbdc2626a282c88942b83edb60e84f2c8c,True
+fcb4b4c2-7a5b-4796-b1cd-3b6352283fca,Foundations of Linux,Abigail Myers,linux,6,4085,90.26,e26d11920a6b1e0d540d7969924b9ab6583a3e7ad5fbb1646266bc1bc0b8493a,False
+2a6c8e7e-0907-474b-be68-ebbbc884a017,Discovering Mathematics,Abigail Moore,mathematics,6,4436,92.96,06c4edd252e6049326f8bee6597fc50026d1ec027c0318d1e3e76918615a4ce8,True
+3d124d67-4da1-4bf2-9f7d-25c3c43c1aee,Exploring Mobile Development,Abigail Clarke,mobile_development,6,4340,92.91,8bf365bfc5d59625c77ee62d28856b263b1db3254f5a53aeffee6dbd704cd6a7,True
+36ae57aa-d703-4cae-935a-4e352b7aa377,The World of Networking,Abigail Curtis,networking,6,4150,92.8,fa029bf31c84b2a60949afb93e81586e722d98d68b82bbe071ddec2e346e3d1c,True
+d4280f25-8415-44f1-8f60-96ab5bcd1bde,Foundations of Physics,Abigail Baldwin,physics,6,4409,92.95,ae7f8e15d1ad66ee2ece1cd9ac2c6ed7af74763fa95ec75e247988478162505f,True
+187d38a8-8e85-447b-9536-3d8a1e799675,Discovering Programming,Aaron Hall,programming,6,4532,93.02,80bc3f36ae990dd5a7583938a398be1ffeb3320d6732e0d5f183ad70c83d9bc4,True
+5a825877-c0a1-45a8-9167-5203255981e5,Science: A Comprehensive Overview,Adam Khan,science,7,4917,96.34,2c0aae20f555daa854ba853366ea5d796934a15516b951c59c69a5f7aa84636a,True
+86237902-1cef-4b34-aac4-86193f5e0883,Discovering Swiftui,Aaron Smith,swiftui,6,4239,92.85,e0c28bc01e5ae7bfbbb517d3293c2b3d2f0e841d7f85621557521b6b94f27efc,True
+665e27d0-770e-44ea-bbd2-a0cc510f7058,The World of Algorithms,Aaron Kumar,algorithms,6,4495,93.0,90384e895b6fca08ab7f98722acb34221e0b8d580e4e51331bee24391f9b9ff6,True
+884cabbc-71c5-4266-8c91-7f3ef7cfcfd7,Key Concepts in Biology,Abigail Vargas,biology,6,4225,92.84,08664d712446e8ca8e764d8e050476490e841dff66058b154888edf0a233644d,True
+88ad5f71-2b66-419c-87a7-ba4cbec0a7fb,Key Concepts in Chemistry,Abigail Webster,chemistry,7,4531,92.59,6d99626f82fc534ac96117224c10bf7f51b702e52914b408f7cf5c0ff4826c4c,True
+eef5bd0e-dbf0-4a03-8262-90d4b10b31cd,Foundations of Communication Systems,Aaron Russell,communication_systems,6,4557,93.03,b95c0309e44f310f02df7dc173a8b5337898c7edcf1a40f02ff125b181bdd0f7,True
+29ee41d3-5070-4416-95c7-1d475576883b,Understanding Cybersecurity,Adam Rivera,cybersecurity,6,4439,92.97,b6660982851971d2486990c2b3e30c97977a44580bcb60edde9c4b8dcecc3819,True
+3de4bc61-4b42-4009-a6db-e6a5304ead5c,The World of Data Structures,Abigail James,data_structures,6,4121,92.78,5cc6e2763fe70fea15431c13a8c56fa2d748ea253ad75ec2aae93a73f3e8acdf,True
+d867ef74-1ed1-4c85-9d47-967b944b7044,Electronics: Core Principles,Adam Richardson,electronics,6,4629,93.07,3df6bfcacff1d65253499724e45fbdf4a9285a5c247049a6e50f682539e3efaf,True
+cbeadf8d-1126-4d5d-988c-3cbedffb828b,Linux: Core Principles,Aaron Simon,linux,6,4472,92.98,358f363164a64737aacdd9e92de8f1a0b79238fc85fc19d20d007ae30540d957,True
+f9b20e0b-bc35-4d85-a670-9c6e2fde772f,Mathematics: Core Principles,Abigail Harrison,mathematics,6,4250,92.86,fb86cdca486fc92faee5c3417b2aaf6370737965047078abb3f7c9838693b34b,True
+3053b0f4-2951-4b5e-8409-ae17696e0e25,Mastering Mobile Development Fundamentals,Aaron Carter,mobile_development,6,4701,93.11,8e6bb34504e2d98aed7338f135bceacf0cabbf10756dd12cb2330d705493038b,True
+c78a4c98-1482-49f4-863b-108af9b919e1,The World of Networking,Adam Smith,networking,6,4449,92.97,959f4f71601a8cbeb3766b9f82d99480afa6f80f640513d347ca4b31b93425c8,True
+2557e887-57ea-4409-8698-b83a9b7b6850,Key Concepts in Physics,Abigail Russell,physics,6,4238,92.85,e015ea056991246b0d731e3b6faa87431883a9d86053fee07fa2fc362186b719,True
+b2dba057-a06d-47ab-960e-07a71feedbbd,A Guide to Programming,Adam Collins,programming,6,4567,93.04,5505e167bb1796b59240f2e93b348ff383827d0fafe59ab0b9a5d34fe0078bf3,True
+fe65e637-9257-4497-83b0-9bed651aa80f,Science: A Comprehensive Overview,Adam Bolton,science,8,5186,96.12,505405f38cfdefb631baa98a9644dfc1a29f7a5dc44608690143a6751b047c56,True
+92dbd4e0-ddfc-4e26-91e3-0bdd90fc35eb,Understanding Swiftui,Adam Cooper,swiftui,6,4537,93.02,328e8c40ba258facd587b0bfc96cfd73602ed49b01b8cf2edba3b7efcaac513e,True
+f5fae704-7285-43d7-9b49-9aea18d54aed,Essentials of Algorithms,Aaron Newton,algorithms,6,4245,92.85,763ebe155f840be1a4c9ff917e6b2148c98d5ce40d8c0b6a71bd5a21d54929c1,True
+e260ce67-633a-4bc2-876a-7a940ad0c799,Introduction to Biology,Aaron Page,biology,6,4387,92.94,4a2e1a64dc6bf336114524f7a96a44ca11b9c8da189d6664fb39c8f593fdb409,True
+f74785de-80c8-45f6-a313-a6c809a65f53,Chemistry: A Comprehensive Overview,Aaron Graham,chemistry,6,4269,92.87,6388c304b77d0e71f1f909372eec3ef5bfebe7b90d0ce1a6c8ec22f952c8fd6a,True
+5b919873-a815-477c-a18f-5e6cc40806d5,Essentials of Communication Systems,Aaron Palmer,communication_systems,6,4682,93.1,f0b871f1bd34acf79368973a4904020d0c593edb53ef5f3458cf3c4e1f2596c1,True
+cdb2ea76-1f29-443c-935e-7a1c3a6c2a44,The World of Cybersecurity,Abigail Washington,cybersecurity,6,4472,92.98,241436936e23600d103dfbd87dd1d40478c21acade51ee5ef2f9e754fb7b0542,True
+086b019b-15b0-475c-8782-9db1be402c32,Discovering Data Structures,Adam Mills,data_structures,6,4810,93.18,95ed8d8110733350ab9fde70c93197ce9cba61badf2475aa81316b4d230fbff1,True
+45a3d5af-1112-47af-bc0d-a6e6854896b2,Introduction to Electronics,Adam Reynolds,electronics,6,4189,92.82,7633d8319c5d5547c33b0817ca18a55f33c45262f9571ce0b3493fab5f620502,True
+e908166a-b88e-4b21-b1dc-62bf8b154e1e,Introduction to Linux,Abigail Jackson,linux,6,4703,93.12,a28fc6fbf15fcc7c33ad28aa72c20034f40cfe33d5581516ab4e1a289418db9c,True
+81477e88-f98f-4448-9890-7cd38ce9a40b,Introduction to Mathematics,Aaron Martin,mathematics,6,4668,93.1,134c167b147d5c8be8c7a8e4464c1dce91d976e4cd75b9309b4f647df4c28959,True
+ce65ebe9-8b3b-4a2e-a471-bbeaa6712e54,The World of Mobile Development,Abigail Collins,mobile_development,7,4989,92.8,4144a8b3011cc30b90b8d4d073ab644524b98f9a644c0dea02c25203ce2ea7a8,True
+c6ef01d8-a7d3-41d0-b15d-07764e6959c2,Mastering Networking Fundamentals,Aaron Foster,networking,6,4462,92.98,6e0130ab2861ebea8264c541c819364c9bab40e86abbeb5183b200bc9d7b1963,True
+5bc1d8c5-ff6d-4f98-9787-d0f9e925f2fb,Introduction to Physics,Abigail Singh,physics,7,4362,92.51,c9afcfe918a84b0aa6fdfb26956754e1955ef52ed4359cb8c6c21db6951567c2,True
+8dbed733-9633-4ca3-a48f-b1d7cc9fc926,Key Concepts in Programming,Aaron Kennedy,programming,7,4913,92.77,d27868507f1ca62bb1c56fe2306c908751c17438fe9aa39f9de32a11f830af72,True
+5259bed5-a84c-49cb-bf5d-0a71d4e83cc3,Key Concepts in Science,Abigail Silva,science,8,5195,96.12,0343c073d4de7772591e067fbfac920a6e6005cae18e8c818e0aa82661f675a1,True
+372b0fec-5bba-48b2-87fa-ca16c39ab4ff,The World of Swiftui,Adam Chapman,swiftui,7,4726,92.68,48bf43694732f02b47dd4a0278237181d25c6bfe997dd9b36e19a0a980f818f7,True
+4bd9493c-e957-43df-be25-d4032c7ead34,Essentials of Algorithms,Adam Ortega,algorithms,6,4368,92.92,1b3d09925e9b8c41305a4b8eb5cc2e4e006a53e82ffc40f6d66e41ec3ae0e2c4,True
+95563ea2-78ce-44ed-b4bf-7a1ea764b014,Essentials of Biology,Abigail Hernandez,biology,6,4643,93.08,59b0e1be4e54cb701657b57ef09f319ca02ae1834707d11c9e65224374bd9d58,True
+a72090c1-b161-4f74-8bad-82a3f587319f,Introduction to Chemistry,Adam Davidson,chemistry,6,4402,92.94,7bfe297fbf484bc69227baba6a7e860d95f1f0718671e60db9811f48a507dd36,True
+e1b6f22c-038c-4540-9026-10a9ce74e161,Discovering Communication Systems,Abigail Todd,communication_systems,6,4467,92.98,b75a56e93ceb165a5d062709a046a502c902351b62eda037a325a63e6383b9bf,True
+63da41f4-4134-4168-b53f-8191ee2bf939,Key Concepts in Cybersecurity,Adam Malik,cybersecurity,6,4669,93.1,a0e169a794625bbe86d641d235ad7653869e586a4b40c8227e35ea05bedfa609,True
+d0844017-80d3-4fcf-8d96-e8b67e033c0b,The World of Data Structures,Aaron Holmes,data_structures,6,4463,92.98,f2e6105fe4a8bb96c824a736870389d63631f9824c51db500db9fa5ccec16848,True
+be4c0afa-be59-4f2e-aa36-42da4ac3592d,Essentials of Electronics,Aaron Newton,electronics,6,4179,92.82,bd8c7d49ff767faa4a41250671a7ac1a8712ce7c63165d10169a47adb564c70f,True
+bf15366d-c1ec-45eb-8038-be5b2b70d3ec,Understanding Linux,Adam Coleman,linux,7,4486,92.56,6c97c7dc483f6de95b2eab0b732fb602719b1775e682752185330aa1913d568b,True
+1fbb824a-1744-4848-8abc-558ef06021ff,Mastering Mathematics Fundamentals,Adam Ellis,mathematics,6,4855,93.2,dedd32012c7cfed7604d57a4db9a54d71f86e06bcbb32f1264ec586c202592d9,True
+54859c7a-ea2e-4e61-a84c-2155d67fcd3f,Mobile Development: Core Principles,Abigail Taylor,mobile_development,7,5020,92.82,2f167cfdb42fe7677fbfc997a30dd2968b1c2dd8fd4fa48f2463294c78737f54,True
+f5b86240-3c6c-46c1-af1b-811238c7357b,Mastering Networking Fundamentals,Aaron Booth,networking,6,4331,92.9,dac70cb04d1f9537d88bf581184a2f83c2c1234ecfc38b2a12a2cbbd06c92a42,True
+28f92ad9-8fd7-46b6-b747-5b346badef43,Introduction to Physics,Abigail Bailey,physics,6,4449,92.97,a993aa6a02b33e384457a00b7aec5f428ebd6c5feb95917dfa6f054e8c9a358f,True
+2a5851f7-d9dd-45cf-8045-eec0a9bf70df,The World of Programming,Adam Arnold,programming,6,4525,93.01,ac52cfd3167b11691f308d07897ec1680c4e974f2e2d6fc2ba789a35d587f15b,True
+b0ff9648-7d1f-4bd5-8198-cf2d0c23884a,Foundations of Science,Adam Olsen,science,8,5127,96.09,db0216a1c7b30689e7289533dee76166b54efb367f08df6d5383924cb071df16,True
+9c0ec793-4c90-4ce9-b695-ee9102699e88,Discovering Swiftui,Adam Medina,swiftui,6,4321,92.9,c61260de8d8bbcad2a265dea6ab3c48505301185b038ec7fbd56c93777592095,True
+a50f8221-cfcf-43a3-8ad7-cbfca1f60836,Discovering Algorithms,Abigail Simmons,algorithms,6,4425,92.96,41ab2dca27a716f92574e42bfcd0b34951fec3fb7715c00c1a30f353913b88a6,True
+3da5d9e3-2e31-4ecb-a2e0-a7101d64d5de,A Guide to Biology,Abigail Lloyd,biology,6,4486,92.99,8129d9db52d211403cbf8c88ef60fcc87d659a4f58ffaba01e63d23a3d2c9a91,True
+eba94dc9-0ef9-4758-94a7-f5fda936c7d3,Understanding Chemistry,Abigail Wells,chemistry,6,4726,93.13,88750a991648b6441eeb94a6c9dc76a1664510cf2e8839331d3d8c43cb9a5b71,True
+a5480a20-a904-4780-8698-816387b77787,Exploring Communication Systems,Adam Gray,communication_systems,6,4689,93.11,edc3b4060f14526a22acce1fd1f29582d7b5cf28d6e51c15229bcd96560d5cfe,True
+ea93a3c9-b3f4-484f-8cdb-ba6ef45125a1,A Guide to Cybersecurity,Aaron Peters,cybersecurity,7,4792,92.71,e3d49a60e6a74ba9afbb5eb4a64c7a2a4526cdace89e3f4f2d44d0cbb850f7d8,True
+8affe48f-f830-46f9-9f6f-fda8ead47525,Data Structures: A Comprehensive Overview,Abigail Walton,data_structures,6,4411,92.95,00af2429e3d22d09e7f19a59850929ed13595b195c20dc95a602efaa1d4c919f,True
+97f9ef3c-8d19-4b98-b93a-3da2cda9f6d8,Key Concepts in Electronics,Adam Pearson,electronics,6,4413,92.95,7e93c330fce5839e128d1ddbb0503f6a26836acda3168d1ebdb946a2b4d93f04,True
+16edbe72-85c1-4b44-ac12-f1444ba4a7ad,Linux: A Comprehensive Overview,Adam Lewis,linux,6,4232,92.85,2bb210b2854e1429079c8fbfde9eaa28794b3b79174f4925071b9cdad53aa320,True
+39ffaeb3-7631-4abe-b4ca-182509203e9e,Understanding Mathematics,Abigail Vargas,mathematics,7,4748,92.69,8c990610b4f3a5ed221c80517a440c39af5805f68c9278cdcf7faf59dc0af912,True
+269b4728-70b5-422f-87d0-94298edf3647,Introduction to Mobile Development,Abigail Nolan,mobile_development,6,4864,93.21,864180ffe10424e59cd39f4d21c2936ccc9f8190e395af65714d3576cc35bfa3,True
+f93eec35-5f12-4519-81f4-dc516628213c,Discovering Networking,Aaron Shannon,networking,6,4493,93.0,c2f5d5ae42006a96d228e2dd0231a90c2aa89e2af86631995845cd51d0e15762,True
+c39fdc00-1412-4e76-a28a-3ef83f89f739,Physics: Core Principles,Aaron Wilson,physics,6,5034,93.31,6e2bfe4047215ffe7d3ca7f6a722948a63300014cb3ab85b604f88cf92b4f3ee,True
+2ff0e692-47c0-4a6f-8a0f-a156935a6b27,Introduction to Programming,Aaron Clarke,programming,6,4220,92.84,edd128008749fd4da2bd5f6d57f9b1b9bfa6ee4791a2fa45f7cff1252e95d973,True
+e8aaf1a3-ab4a-400b-afc0-7954a545779e,Discovering Science,Adam Medina,science,8,5218,96.13,00058ec820658cd9d2416d49671b38ddccc27e6c815f8d71cf3122f6756be851,True
+f7e9137b-1f28-458d-94c6-7752743dc098,Swiftui: Core Principles,Abigail Woods,swiftui,6,4452,92.97,d177e7c92f286daf85deae3629f85499f75b766821a2edf7bf9c6ed43d0dc32c,True
+9c8ff957-f79e-4692-8d3e-1115fc332928,Essentials of Algorithms,Aaron Valdez,algorithms,6,4162,92.81,092b5a4b21ea29d1fa8f00200f62a7fcfea5e670005d9002e2c028150d5f042a,True
+dcafd9eb-5b17-4a84-a4dc-d599024c466b,Introduction to Biology,Aaron McDowell,biology,6,4532,93.02,9f3f45e351ce7ee48b36f492c3874279016bd6606b7470abfee1e301a7f8df0e,True
+47110f21-8934-4e53-8aa7-70fa46e30abc,Foundations of Chemistry,Abigail Hernandez,chemistry,6,4289,92.88,ee4075e17438ba7deb8ac3abcc461980f1fa8a16c79496ae863553674616879f,True
+82c91c3f-0fc7-41e4-9068-6c558579c86a,Understanding Communication Systems,Aaron Lucas,communication_systems,6,4425,92.96,93bf7810b01f5736bc86fa60cb7b77406a40d7769a9e9db34680cec4c4952540,True
+81e86798-a4b6-4d03-a75a-34e97c940b1a,Key Concepts in Cybersecurity,Aaron Shelton,cybersecurity,6,4366,92.92,b2ce9db38040074342185df4aeec1e77c58e3717ad4036af3560f8d480790514,True
+3ff92988-65c8-4993-89bc-951182272301,Introduction to Data Structures,Aaron Owen,data_structures,6,4270,92.87,8e2408211e7c2e1b097f70f57f4d587780249bc1d34b10da3818994e323f7bbb,True
+a2565654-50da-4d17-876d-1095b3080881,Essentials of Electronics,Abigail Simon,electronics,6,4355,92.92,7ad0168e88931cac32308b676efc018eb341e73a82962b4d82f1941f7c69980f,True
+6d3f9029-a5cf-4208-ac48-9130338bae54,Exploring Linux,Aaron Swanson,linux,6,4050,92.74,583dfcd15af7c717c2ecf178378e5540576d4ea2483660fe126694e4d638ebbc,True
+b39a4541-618b-4285-9881-a3f2b884eb91,Exploring Mathematics,Adam Dennis,mathematics,6,4284,92.88,69dfcd2e01b64cdbd5005f1bdc547600ce4871f1d141514178bdb5981e871389,True
+a18f591d-327c-4c5d-897e-1e5d9d1d92b8,Exploring Mobile Development,Adam Green,mobile_development,7,4747,92.69,6185f7a12b14417bf5c9e55e06a11a3588cfff5f250dbbde7f150837974a82ba,True
+dde9616b-b530-4d6d-bc8b-d9663cebab42,Networking: Core Principles,Adam Ortega,networking,6,4593,93.05,dc303fe319c7ede951da33167d66d83831c555b1cdf6ce4112682a56e312a2de,True
+11719b9e-8a3a-4be7-bec1-09630acd6a0e,A Guide to Physics,Adam Solomon,physics,6,4719,93.13,63d537362a2364b72d584b11bef91d75ae8bae1068e20ebb6cb4e442326e302a,True
+f2bc73d6-b8c9-430f-a3ad-11cf42b4a60a,A Guide to Programming,Adam King,programming,6,4298,92.88,c999086b2d3574a8f04d90ef040bcf85b0b4401fd32697ef8587a3f63731c09f,True
+8e778a1c-4e20-48ef-bb9c-83df961e8ecb,A Guide to Science,Aaron Lowe,science,8,5048,96.06,502852dccec01c6703848a1d7cc7eb0dc71d51af56df0a435c6df74fb256ec50,True
+c9377c8f-cdd8-4231-b8c7-9b659a2bd3ec,A Guide to Swiftui,Abigail James,swiftui,6,4393,92.94,07026d533b090b0c2cd7c0c8cdc8742bb4166f956e5f552fea755089213434b1,True
+fb6104ae-cb02-4056-ba91-02f9b84d5240,Essentials of Algorithms,Adam Shelton,algorithms,7,4854,92.74,b5b38bd585ff2904b2ae1446fecbc8a603ce106698610648c82d6b11ef8a70b0,True
+2fb83a5f-4132-4cfb-8174-414a87a115ae,The World of Biology,Aaron Stevens,biology,6,4758,93.15,dbc81e59185146f9b8c1829917aa23e3cdf683a20069ec896399dbf8bfeaaed8,True
+8e610553-1ac2-493f-a42b-08bd6ded128d,Key Concepts in Chemistry,Abigail Cole,chemistry,6,4114,92.78,d58014da0df9627b67e4af1ec9946b5ff1be32c4c94769b04e3f73726a1b17dd,True
+bdd02a65-3a47-49f1-8900-fc7ef3da6d35,Mastering Communication Systems Fundamentals,Aaron Swanson,communication_systems,6,4844,93.2,b309aa6c0c8315f567fe1f6f878ef84e7e3690eb699e719dadefe57cadc8ed51,True
+386959de-db07-4a3b-bb94-3e8096722f5f,The World of Cybersecurity,Aaron Maldonado,cybersecurity,6,4795,93.17,329b6577ad2880d7f91dcea637c1bbe1fe4bf17a995e9fc3ecf327232e994d35,True
+0d61b3b8-e99f-408f-9334-9c609df19764,Exploring Data Structures,Aaron Diaz,data_structures,6,4253,92.86,6f4714abcb791e65bc362f5c253a505e3df7d75c329eeab0282edac774906781,True
+3496e517-8796-4a7c-aaf0-523a33e327dd,Electronics: A Comprehensive Overview,Abigail Myers,electronics,6,4718,93.12,a6794e52c7577a9950df64bbbdb74fe78541c405b62567b484c198279b1a82d6,True
+93cc0aaa-15b3-4155-ac69-156585f15806,Linux: A Comprehensive Overview,Aaron Jenkins,linux,6,4360,92.92,8297097c5824bc9e42b46481fe712d0ac2b0287cacfaaa713982898d8d06fcd8,True
+cbf74a2f-b183-477d-b2d8-d1e61f8c4f6d,Exploring Mathematics,Abigail Daniels,mathematics,6,4433,92.96,50275709cafd211e94fd48917548415abf7e1f418e72600eb70a68a52f886a3d,True
+1ff706a3-f967-44e9-896c-0ab8e5e4f049,Foundations of Mobile Development,Abigail Ellis,mobile_development,7,5183,92.9,49fd232ff8be6efe76d5840097ed25507b05b970184aa861d508a21c85919099,True
+2c3bff2a-d46d-4fc1-9665-0a30493bd8ad,The World of Networking,Abigail Green,networking,6,4268,92.87,34e118de7efbfac77637e9b1fb6a3046d648127aab782d2f63d74c5015d087fa,True
+cd622933-b03d-4836-bca0-898ab7390e76,Discovering Physics,Abigail Griffin,physics,7,4824,92.73,73bc19b49af17bda74c9d9ad64b9e75921e4b2b0fe8785cd3a03b3c72e72f4f3,True
+4785b721-18dc-4aa1-a2d3-0dd17ee1ec59,Introduction to Programming,Abigail James,programming,6,4654,93.09,47984d957cc39280b5b0c7af29e34cc3100a90f80276b4d741a190ac6c772df3,True
+5a67ddfa-8758-4e41-bad1-a1a93deb927d,Understanding Science,Abigail Wade,science,7,4990,96.38,a0ffefae33df3fe07c97f82abb580d7bacd7829fbf148c28f996036efe688ec5,True
+6c99c56e-21ca-43fd-ab2b-2f0d98131324,Introduction to Swiftui,Adam Nelson,swiftui,6,4169,92.81,6ecbaab6c3381a83d9a7f45626c5bbaba10788acc6fb0d3653ca89ac76dae194,True
+2e07c7ea-105f-40dd-88fe-ffc3ee015bdd,Algorithms: Core Principles,Adam Cooper,algorithms,6,4208,92.83,0932da60b214ca02806a35a3fea2a23ab57db8e5208bc7a9e608deba85a95579,True
+5347e118-8b4d-4335-892f-354c88775e6e,Biology: A Comprehensive Overview,Aaron Warren,biology,6,3991,92.71,e3ec017569110b8bf8ebacb4790f755f8febde59eb472b45fa2aff2a323398cd,True
+1f221260-44f6-4750-9c49-42e8c609f263,Understanding Chemistry,Adam Marshall,chemistry,6,4451,92.97,13f79225eb78f62409e89a5e6f2ede4f696066991f5b963ccdae499a45185641,True
+ba478d93-0926-49ba-bef4-2c9733409647,Essentials of Communication Systems,Adam Rose,communication_systems,6,4515,93.01,9635be626aa030cad04ada84d6e81e5e97cd1f4167bf6316ff1c50ccd3a234e0,True
+51f55edc-166d-4df6-98eb-0126d8d3f55e,Foundations of Cybersecurity,Aaron Anderson,cybersecurity,6,4516,93.01,b0d76658905a8f4550798700aca6ba2955a6d4a4e329711a0ebd5558ef8c5347,True
+459ce437-730b-4bcc-bfa9-2d66a2bc09c8,A Guide to Data Structures,Aaron Barnes,data_structures,6,4291,92.88,5934345f2a6449562067efda04704c6012029314558eb3c41ce87d13f324d445,True
+609c9f92-9e57-4022-a532-787da7fbc67e,Electronics: A Comprehensive Overview,Adam Clayton,electronics,6,4170,92.81,b9450ba829b09af64ae5053229a6977b162075beb5fde4dda4c339304b4f8edb,True
+51e251d2-aebe-418b-b10a-74873c56dbc6,Understanding Linux,Abigail Roberts,linux,6,4556,93.03,6f87a727d6bb0a64dcd917088452016e49ea998562709812b38119fd6ba18d6c,True
+03924fee-49db-4e33-a08c-9fba4c74120e,Essentials of Mathematics,Abigail Taylor,mathematics,6,4666,93.09,5ed49055f9474cb0d4803874030393a7d16e5663a77ffdac1ea8a551f4efca2a,True
+442feb9d-5529-4650-9a9f-112d88f151fe,Understanding Mobile Development,Aaron Zhang,mobile_development,7,5494,93.04,c290f467ae7462a1b0166ebe3d5ec032ec03d99f1e71f19172551685ee614c31,True
+c4f48fdb-cb9a-403e-be0f-65fde2187b66,Essentials of Networking,Abigail Jensen,networking,6,3952,92.69,e95cb878e0cc982a661b86c9942cfa9b5deb9c282264327f274756314bdf7469,True
+9ac434ea-7c82-4751-a8f2-4d6a6da7d5a8,Introduction to Physics,Adam Hunt,physics,6,4700,93.11,877ef988dca808a721e57b819817113c4395bfd81afb16d67c6866df29c06adc,True
+9de632c0-ab5d-4b56-9461-7f52f5f60aec,Mastering Programming Fundamentals,Abigail Ortiz,programming,6,4815,93.18,c49095b07f0cf3d030d716cc1556298adfba56f642ccf1c1ad7656a0cd17e9e2,True
+dc639fc2-be25-487d-adf8-8fcb863fe0f3,Understanding Science,Abigail Hall,science,7,5110,96.43,6bae66f6fd42b97de2f4d9938765209c51129f63ede6a3c7e608176d5b7b86f1,True
+33b2ab4c-970f-4133-9f5e-6ffb65725a94,Swiftui: A Comprehensive Overview,Adam Parsons,swiftui,6,4170,92.81,79e3db3eb7ef570f8e3b4c3d62bccb3589d7f9fd28775f799f6600726ae20857,True
+7bbd51a8-45a5-4de6-9805-247725b999cc,Key Concepts in Algorithms,Aaron Ross,algorithms,6,4430,92.96,8f26d5550d2f0c142569a3115953b7ab23847d4b0524310eab8025be1f0a1a13,True
+961dbd1d-dc43-4b89-9469-85a0975f2468,Discovering Biology,Abigail Wilkins,biology,6,4537,93.02,990a860056e807fbbfb1c2c217721d62fc8221d5312799bf3f86407cc598be29,True
+c7b63b58-100f-4ef7-a84c-1b3e287886af,Key Concepts in Chemistry,Adam Jimenez,chemistry,6,4211,92.83,3beccc64a8e1fa22959dc2ffb74ae3ddfa3274e0abb24d6bc0ce9a4bbbf04e98,True
+8cffec3f-fea8-4055-a53a-845e967b9c8d,Essentials of Communication Systems,Abigail Torres,communication_systems,6,4770,93.15,8791e5e04641682bb22228bdbfa4c57177a9d0b4f1dd955671d364f5bbbeac3f,True
+3ced39cf-a2bd-48a4-9174-4e6e7813a170,Exploring Cybersecurity,Abigail King,cybersecurity,6,4611,93.06,0f67a11d5a8ae90db0691e2d981ce7b533cbfd61d8f97c5a2384c75d0d1611cf,True
+51c3556b-92f4-4e5f-be1b-d6a94bbaa349,Key Concepts in Data Structures,Aaron Porter,data_structures,6,4573,93.04,4ad1bf3cd455d9f6b4fe8bf21fc1f7b490fad82df150bf9fd23e5a3ea5604b5a,True
+4f1de1f2-3c14-4a2e-8960-ffb1f253ac28,Mastering Electronics Fundamentals,Adam Ford,electronics,6,4429,92.96,5ad30bc9a2119f865e9a0f94502b2a371311062d8fba3422f70223304d7b9a4b,True
+a8e66c8a-046e-46bf-8b6f-ddaae09830df,Essentials of Linux,Abigail Green,linux,6,4279,92.87,4d2d74fe3d794edd7be01cab00b3befbf762e2671c9819cf3f9cb56f3043b647,True
+e5c4232c-edd7-4554-adf0-c900862e1e78,Mathematics: A Comprehensive Overview,Abigail Shelton,mathematics,6,4658,93.09,605d03437c3b7a8bfd310ca0ad973ef908ee4b8a714b918216c5fbbc1dbd96d1,True
+8098eac0-e73f-4e84-951d-6ccd4af2807a,A Guide to Mobile Development,Aaron Connolly,mobile_development,7,5219,92.91,b689dacb9f35b2238100f34d608afbf1bd33fa314a178eb57b423de39ce4ac80,True
+1efc9271-5af2-40d9-9442-c73b92ca4312,Introduction to Networking,Aaron Nichols,networking,6,4220,92.84,fb75f68b8efdd4e54daaade68a3e7224afb7c0e912f09cc3133a9675ed45333d,True
+34ca0330-2f34-4b2d-816f-8a6258f20709,The World of Physics,Adam Dean,physics,6,4599,93.06,7f07f4323f4bba268a7169cb57c725f59429764d2feba4ebde447170c9cab537,True
+ccb97ffd-f906-4893-a567-f67bc7376179,A Guide to Programming,Abigail Wheeler,programming,6,4471,92.98,82eceb491e51477d0214fb21094ce95d6acebaac584b0c10f544d671c51bf547,True
+c7851ddf-7b6e-4d72-8afb-8c6d486a5a29,Key Concepts in Science,Aaron Stone,science,8,5063,96.07,7186deedc46b9224006e14ba50cefe51e7836bbe62bdcd8a7f42ee42ad0c88db,True
+4aee638b-57df-4931-8db0-25ae615b9a64,A Guide to Swiftui,Abigail Riley,swiftui,6,4278,92.87,fbe35cd6c3f6bd4376c08f8fa9483a9a2c1e1e95eed6041cfce782fd9e6feba2,True
+133b26cc-94ed-42d7-965c-2db8814a0fdc,Foundations of Algorithms,Aaron Lewis,algorithms,6,4591,93.05,61230bc2d4f3ed52400bb86caccb9ea8349032752dd2a6d96b7bea1df3991c3d,True
+368db3b8-b320-4cac-bce6-c0640b3cf55f,Key Concepts in Biology,Abigail Brooks,biology,6,4853,93.2,1fc690b642157150bf6dfda4e4a183a0a0ef669c2179720e1649f73081d41a4a,True
+d110c974-faa6-4903-8fd7-820b566d7939,Exploring Chemistry,Abigail Griffith,chemistry,6,4363,92.92,ab85b04b99332c4e96d2a71a11ca6be221436a7b84ad8a7415f3c0828988de74,True
+1a3ca4ff-b367-49c8-94d5-5452f2a70e57,Mastering Communication Systems Fundamentals,Aaron Kim,communication_systems,6,4833,93.19,bf40b919f12c5f6704d6b4f4cd7709a84e752e670ea92c4953b07501c10843fc,True
+2d6d7e5d-c3d4-4bb4-8cc3-413eb2cda6e7,Understanding Cybersecurity,Adam Shannon,cybersecurity,7,4995,92.81,21d1e08e5228b7acc72806187a6a95000c46debcfef5f552beffcc612ccdef06,True
+78039632-9c6a-4824-bb30-c0e03c00c79a,The World of Data Structures,Abigail Hammond,data_structures,7,4724,92.68,ef8d9d4aafff29725641b7464181f1707d4debab9ad6b0bf7cb33a92041a3ab7,True
+e528eb25-9dd6-4e14-a52c-0e2670e0c3bb,The World of Electronics,Abigail Keller,electronics,7,4633,92.63,c994696db8d2c06e024d66a65baf28217efd9b4a0ff501dc9fd5af4ba3fdbdff,True
+361c7988-e4e3-4bb6-bf13-2110fdd2b11c,Exploring Linux,Aaron Griffin,linux,6,4088,92.76,c0d5a66dcfae0bc5653792bb1501ce634efc32ba64b560985c287f508ef2e258,True
+8c4c497d-ce3e-4d30-ab44-caf5e49936cf,Discovering Mathematics,Aaron Stevens,mathematics,6,4482,92.99,309d76d61702b27b8cdc4216a59689122d7837078e96f941dd88ad8ad32d5b47,True
+62075acf-6dda-4c02-a9d8-d7b5bcbfd040,The World of Mobile Development,Abigail Griffith,mobile_development,6,4668,93.1,8638c9265aefbaf4befe5f97d3bcd053115ac3b943603e0c5ae6624d109250d1,True
+1fbdcea7-589d-4866-9c57-d4e52fec3199,Key Concepts in Networking,Adam Blake,networking,7,5018,92.82,dd831aa5a26eb7357f836e41e0324a6015ab697b0c6af821d4a26f061618d10c,True
+227f4e68-229e-4a86-94df-04cdcb4021f1,Physics: A Comprehensive Overview,Abigail Lowe,physics,6,4000,92.71,2abdc08a1e225579822460c706e9cf59a30cb7119b03f091cdb6c0e5dc89a10a,True
+c87a4dc8-c882-42c9-9880-ba25b9af53b9,Programming: Core Principles,Aaron Shannon,programming,6,4295,92.88,9cfaa277f528ab07dd10b346d4cb4fd6ead54a906ec74c80055cae2fc77dfa12,True
+c2a09c00-4cf3-45ef-856e-9cd2c3b1e041,Science: Core Principles,Adam Schmidt,science,7,4883,96.33,318ea21101f47c89f0231a6c519bb0665e1d61deb8d81d86a7988b4add92f3a3,True
+22ee8c9f-5453-4394-9f8b-abcc8391b320,Exploring Swiftui,Abigail Johnson,swiftui,7,4464,92.55,d7c82ebbd334257fff4f2ec624a5459cccfddb52f63f5db38f0d970e369f9e8c,True
+b6743142-8971-488d-a46b-159fe47de046,Introduction to Algorithms,Abigail Walton,algorithms,6,4613,93.06,de1f331324a7531519e9c990310a593f83da21c67c8fd134288b6f8bf12214ed,True
+9d10f94d-3689-4104-b117-7629450197fa,Key Concepts in Biology,Aaron Stone,biology,6,4535,93.02,07df920654c1318a94025b369a8c1aac30ecf3842dd609e04941508e2fc54dce,True
+4057be1e-bfde-4742-abf8-3ae508407bcc,Understanding Chemistry,Abigail Diaz,chemistry,6,4542,93.02,6c0baa315cb0a91404d9b1840f77457efc2b261ee7a403f8cad69c6bb768d957,True
+659cd1aa-95ee-481a-9bc7-775f47441156,The World of Communication Systems,Abigail Blake,communication_systems,7,5175,92.89,2a1a1eb61a1ada75d9b253d2bd9fa1b8f43d4f594e87e704edc64fdb55bcdad1,True
+bb19d46c-31aa-42c8-9286-dc9efee83658,A Guide to Cybersecurity,Abigail McDonald,cybersecurity,7,4673,92.65,6b591a461d99a5cd2542db40d8a346d553f72b4c91cd60e618ee599c1fc15463,True
+03d9dff8-1a79-40cb-aa82-221f2cf470c5,Data Structures: Core Principles,Abigail Reed,data_structures,6,4275,92.87,9c867660ed9119405ebdc74b2e2b921b1bc0f32cfac0776660354c7e9a757e3c,True
+33f385f8-66ee-456a-a11b-b975613e1134,Introduction to Electronics,Adam Martin,electronics,6,3988,92.71,fb5bc6dfea6a63d7da3abf043a2007b7f173909c9a9a1c17c317b3ae61779bc3,True
+436777dc-052b-430b-b736-1a016fe93e81,Essentials of Linux,Adam Martinez,linux,6,4193,92.82,f12da2d40dd3475909ffa7d540764912500ab4ac299b4ece07774612e28721e5,True
+db59f854-2b95-4f1a-b10d-c1ebdab05676,Discovering Mathematics,Adam Griffith,mathematics,6,4830,93.19,c037b66dba0fc433f1089d8664a8e4190a5c3cffe24e69dbc139149c7f4e32bb,True
+752af592-ba1b-485c-8576-75ef690acbff,Key Concepts in Mobile Development,Aaron Martinez,mobile_development,7,4986,92.8,1b9f735d27519be0fa27fe7b005de782130890bd54d05766b4b4447ae282091c,True
+fe62d735-e23d-4a10-95cd-5bd4ddc66f75,Discovering Networking,Aaron Osborne,networking,6,4054,92.75,fc1351a59b0f0c8c7da912e9c1bf80b16fd653e6a67728859676fd52a52f45d2,True
+e21591c7-87e5-4226-aa08-ef5bfbf7a82c,A Guide to Physics,Adam Garcia,physics,6,4792,93.17,da5ab82adb9e88a5814cf1c5b92ac1a9542f6240774c3c6e8fe0e121625285cd,True
+2989ab70-bfc5-451c-926b-eb81abc43f08,Understanding Programming,Abigail Arnold,programming,6,4268,92.87,12f4ac964d1950dd754b8db1bc784a511297ea77217cba284c725b3f13578f05,True
+947c23b0-8008-492b-881a-a1eebd99c652,Discovering Science,Adam Elliott,science,7,5022,96.39,fdcf77f5870b536fadaad04a14183b32a05f0b67ee9175b78a8189204bd408f4,True
+2c5d1c56-0455-434f-bf75-09ff355cbb24,Mastering Swiftui Fundamentals,Abigail Noble,swiftui,6,4169,92.81,02643dc874f9a1de4866ca4922f2b0c71fb566991eacdd4c23a19a52fd3b9a6e,True
+584328e1-73b5-4b41-a655-45c57d3a0b37,The World of Algorithms,Aaron Quinn,algorithms,6,4161,92.81,8ee84869bc361936cece7d2fc2b15c81b52a62103a93effe98b17fdc670cd77c,True
+e7c385d9-475e-4369-bb07-c598511f4cac,The World of Biology,Adam Garcia,biology,6,4149,92.8,2ac322a4604329833094b450b6e291ca32d39d06a53358be481d597a0d9a9ebf,True
+16f444ae-1593-4acf-8ef0-3185ff92d18a,Foundations of Chemistry,Adam Barnes,chemistry,7,4507,92.57,467dffcc01c52bbe159631709fbd96d15eed2aab7767a7e96b5468b9371e4be2,True
+2db7e137-006d-42e5-946c-6252584398d8,A Guide to Communication Systems,Abigail McDonald,communication_systems,6,4620,93.07,f71fb6b86560391c5dfd3dd2d135b888a474cbc3f11f8e6516b38ed93a25ef6e,True
+d75272cd-e8b6-40a8-b3f9-7a89efcd4ada,Essentials of Cybersecurity,Adam Ferguson,cybersecurity,7,5263,92.93,3a942c82e66c1df52a6cd629be73cd9ee5c2bd6f815cfe53d8df2da264d0979e,True
+e3247c4c-19e2-4b4b-953c-48709f177537,Introduction to Data Structures,Aaron Roberts,data_structures,6,4510,93.01,7c096d0f56c647d462e958a29ff9fee180f00a631f1e4a407ad1375bc92ea0b8,True
+5f34e64f-4246-4dc4-a3e6-19928036a989,Discovering Electronics,Aaron Valdez,electronics,6,4161,92.81,590157d64db0984b6367935d35bc9dabdeef8aa0dde153ce16bdc572d139a2f2,True
+6e9ecf56-5e6d-4dce-8a2e-92732f423def,A Guide to Linux,Adam Kent,linux,6,4267,92.87,f74f190aba442d4e61aa14dab7ca97842b654186286ae2f69e9c3e5900a00dd1,True
+49b13249-8a27-4013-a7ff-b04a49c03528,Introduction to Mathematics,Abigail Allen,mathematics,6,4216,92.84,bd0b0ab508aadde0808327815678decba8086027dd9db2a3ec9847b80faf7a88,True
+0a6f0ac1-1e5d-45a7-b874-420b5a4488eb,Introduction to Mobile Development,Aaron Clayton,mobile_development,6,4696,93.11,05de50e3f2b119309b2b0392f332e6eb6fc8643ff33495ce250a9b9188f95872,True
+40e193e3-c7a7-4e9d-80f2-c8322d19b820,Understanding Networking,Adam Schmidt,networking,6,4537,93.02,b49e7c616e9643955592909bb13fcf9af7075cf8edf146e14856a588133cf3ca,True
+68edfeb7-59f3-49db-9ba7-91874cee3ea9,A Guide to Physics,Abigail Rodriguez,physics,6,4342,92.91,e384bc397a464cbe1b3bcdab281c8275388fe9adb0ddb0a3ae09c39ec5161c44,True
+c7272197-8059-4929-9b9b-ef2be50819c5,Key Concepts in Programming,Adam Coleman,programming,6,4408,92.95,20daf4d05d6ecc6593ce358108f852738045b1ec38ac5cda99ddb356e4393775,True
+c05f4959-2089-4ab4-a2f3-d8de6b09b0d0,Discovering Science,Adam Perry,science,8,4996,96.04,78f36d15b1d2c2e344d789662f1316bdaf3cb397d136d9adbc8b190a025399ad,True
+4a7f98be-a2de-4f46-91d8-75ee5ebb2d04,Exploring Swiftui,Adam Dennis,swiftui,6,4493,93.0,275b82c95cd5ec02dd641dc099458e76351be345a0cefbe4f126d30b52714820,True
+8f073fae-1e99-4507-b85d-78cf021735e3,Foundations of Algorithms,Aaron Mason,algorithms,6,4369,92.93,0efcfe1a0f1108c2511f57ac0b746a50188303903a425790d673cbc72c6581ab,True
+d1bf936d-d88f-42dc-bdd2-e4829b87d59d,Exploring Biology,Adam Romero,biology,7,4133,92.4,b9c8e356cba73df48b3f5f170e0a90e73771c99b2f110ec298d1bf63546e56b9,True
+ce313882-2b87-4575-8ce8-749d1aa0c6a7,Chemistry: Core Principles,Aaron Roberts,chemistry,6,4578,93.04,80263042c0080055b343d837ada4115a0f48d583006179b5713ff12e22896332,True
+fbff46d3-74c3-46c1-84af-9a07f0e85177,A Guide to Communication Systems,Abigail Wood,communication_systems,6,4563,93.04,0d974265b7935830f9d3bb46cbc9bc9a324a324d51614ccfeb9cef9b45699cd2,True
+538fca6c-4a19-4754-a98b-1b4b5e51f66a,The World of Cybersecurity,Abigail Ryan,cybersecurity,6,4800,93.17,68f4a79e8cce107c88cd059e32afdda223f1e4e8e753a1c601c81b78ca461b8f,True
+5bf5b92a-4bc8-49d9-a4d6-5ee91807163f,Discovering Data Structures,Aaron Lane,data_structures,6,4115,92.78,badb01078f3b92083e3ef3f2e3ebbe504f0a06a121a3630e91fbc093533ca723,True
+9c1c2e3a-e20f-4499-91a0-c4a347291f50,Exploring Electronics,Abigail Ellis,electronics,6,4374,92.93,04ed7e033b4cab21f22fd0dc369b726192aa291553b66b87c2ff0fbd297b0eb7,True
+1c276eae-849d-4dde-8478-2d3f17455fa6,A Guide to Linux,Aaron Williamson,linux,6,4330,92.9,749c54dd8f610ddd3615d0213d480f0cc50148a5e808ec1e7e07d1eff36039ca,True
+50159968-1b77-4cd9-905f-6078946e492a,Mastering Mathematics Fundamentals,Abigail Coleman,mathematics,6,4478,92.99,ca9f4374130c940e9fc954c824f80c093522ee020a6c1b3b25040356f56c69db,True
+386e5685-7e0f-45e5-bcd0-4b633d26c299,Mastering Mobile Development Fundamentals,Adam Davies,mobile_development,6,4900,93.23,74872a7f6397a32ba2b5d28795a56dc7159ce6066f7d22c0b799ae48c3f2a7dd,True
+2eb8ebb4-afc8-4588-9b53-cb41d381043f,Essentials of Networking,Aaron Lucas,networking,6,4534,93.02,e3402771f7d266c56109dba9ab433485653c3e92b24973c46377418e18353980,True
+1140a14f-8ef7-4766-b3a1-c7a7cc4028ca,Discovering Physics,Aaron Grimes,physics,6,4679,93.1,be128e2c555dced13dc5b00682ce0eaf716eeb35d50bbf168a01247a0be7b339,True
+61ce24b0-f330-48ec-a969-776598384b68,Exploring Programming,Aaron Clark,programming,6,4320,92.9,4e3192ae46c423a2251bd3a364005e8318dd3eac44542f80f65e0f8521a96bac,True
+ded73873-c198-40c5-a866-8a18af0af94d,Understanding Science,Abigail Thornton,science,8,5153,96.1,68e4e4599338aa75e49a2c1674afe5b608a4b949d9d8cf6fc4a41a0559f03f8e,True
+6e5af0ed-35df-4cf9-821b-421bf1fca264,Introduction to Swiftui,Abigail Davies,swiftui,7,4466,92.56,a9f95cd5dab2e3c0cee807b250123b1e3c8010dccdb4a0a6f7b1ec1c5f023aff,True
+9befa069-e401-47da-b613-9fbe0e26e1bf,Key Concepts in Algorithms,Abigail Carter,algorithms,6,4185,92.82,c690f29d0a7c7467a80bb0ff8e6ea86c0666acc1988c68c93e6e7a79fb9c4e64,True
+2a0cea59-b4e7-4f22-9af3-e2de8f4b08fb,Biology: A Comprehensive Overview,Adam Stafford,biology,6,4888,93.22,f53eeef9713764c14d5ea94f38b3a4beec2d200c3a404ae6958b52c46c3d9811,True
+bb20293f-fa05-4701-bf44-99bda594a699,Foundations of Chemistry,Abigail Butler,chemistry,6,4824,93.19,84a6d01fd7d3fa0242058eeb42d4c37d7522fb1571e5b98bb4b420218ec9cf8a,True
+461130e6-093e-4109-b971-cd0bcc8fdd55,Communication Systems: A Comprehensive Overview,Aaron Martin,communication_systems,6,4556,93.03,c0b976b002219c4a53ada7c60ca7503ba4b7347e84f93fde7f2d9cae11bfa057,True
+2852edc6-de40-4162-a937-02e395786b94,Foundations of Cybersecurity,Aaron Morales,cybersecurity,7,4863,92.74,4c92f791e1754b900d27effc93504d04997b81370d0b58a7b98278f92fba1edf,True
+ad000b66-85a4-43c4-8e98-c94234661ffe,Foundations of Data Structures,Abigail Webb,data_structures,6,4343,92.91,8e4b3b21cc673758691c2100784304035256c2880439df2a72081c4beb07120d,True
+638f7dda-d068-41e5-b620-abd669239c46,Key Concepts in Electronics,Adam Meyer,electronics,6,4342,92.91,a43a41287291d2014246e1b746f9f87c9bbb175252606cbbb385beaa7a4ff476,True
+3c7c84d1-452a-4007-be4d-de69340a45c9,Understanding Linux,Adam Page,linux,6,4315,92.89,c1574394b7f6be19a115c50d5e08f9dc89027f25d6f5eae0ebd8b032d61744b7,True
+7a58f0f3-7e1c-4fa4-bee8-a15a705d2afa,Introduction to Mathematics,Adam Robertson,mathematics,6,4228,92.84,2fd6eb463ddc31b7bd4d4b0beb20f68bc7b5735ece44a8c388576dd3e8f55073,True
+369c3d05-a112-4c17-a38f-14e0d55bfbb3,A Guide to Mobile Development,Abigail McGrath,mobile_development,7,4911,92.77,9f409bc68ad15aca76c734c2631029c27dba48f095abe8b0c1a57985636913d7,True
+d300a276-122e-4480-a992-b5e1b1f46713,Essentials of Networking,Abigail Hansen,networking,6,4241,92.85,e2e201e521e9f8df68f46a570150676c8f7e3bd4e303fd94351f57cfac7442ca,True
+4d946d54-4663-4862-80a7-210ad317d15d,Key Concepts in Physics,Aaron Murray,physics,7,4974,92.8,57de0841060e5f383fbd1caebecfa51a11f327dd47d9cd8dbdd6a49b90ae35db,True
+bdef6210-903e-4c55-b794-29fd2d573ba4,Understanding Programming,Aaron Hernandez,programming,6,4838,93.19,64ecfd1966733459f71e6da8c1ee4fb477ffdcd3165a67b5db0888dc24062614,True
+497f1750-f676-4f90-90eb-a20946a27360,Understanding Science,Adam Stafford,science,8,5216,96.13,86eb0526bc1f4aa208cf061522499077ee260361735d777663103c6065c2fb0b,True
+c24a1fb9-581f-4701-9347-4253277bb7d9,Swiftui: Core Principles,Adam Allen,swiftui,6,4306,92.89,f640dadd9d98d9240f048c24e9b27a0698eb96407b0d5f8ad75d4e015fc19d4b,True
+b63f914f-c795-404a-92ef-519ea42a3746,Algorithms: A Comprehensive Overview,Aaron Pope,algorithms,6,4209,92.83,2b31be9e97bb793aa224b47c9dbdab85b39868b3e7a429b3baa9b4a7cdd0ac4a,True
+242cfa9c-390e-4fc5-8527-c7d0334cca8e,Foundations of Biology,Aaron Gordon,biology,6,4465,92.98,99d043b8ea3d277b136a8cc31eb899a9dc0074569345d734031d1952eb321efd,True
+6ff53f62-283c-4a3f-8522-1659ac05ce8e,Essentials of Chemistry,Abigail Murphy,chemistry,6,4450,92.97,0af855322e83659873b964d2306e7462d4e7ae365e7b2c8f54fe6b351f8f16ba,True
+9880dbe5-9750-4820-aa62-26a44bbbd359,Foundations of Communication Systems,Adam Carpenter,communication_systems,6,4776,93.16,ba4879fc57c91a80c865991a869ce591f231c142f131f42688db0b7b2bc40972,True
+b067811c-526d-4e7f-8b1a-b9a320462d39,Exploring Cybersecurity,Abigail Barrett,cybersecurity,7,5186,92.9,3d777db5592a1b015f867bf1dc3acea56a3cc5e56e508821f311fab80766d4c4,True
+2a972be5-e6ec-4c9a-9724-2e4938100d45,Data Structures: A Comprehensive Overview,Aaron Randall,data_structures,6,4282,92.88,19ddf01eb31fd3db5eecd6a6765fa5e148f3b060b1ca8489ac483b3a6a0570fe,True
+5e2f0f16-2944-481f-91da-987d58b8a9c0,Foundations of Electronics,Abigail Sutton,electronics,7,4696,92.66,b870fca0a4879b51e63051a6cbdc8f96ecbed77f7bca1f8caa7aa21ec7990cc9,True
+6d63d1bc-f800-41d9-b1d5-ae607c1ea9b0,Mastering Linux Fundamentals,Abigail Watson,linux,6,4107,92.78,29e0545476078c84406870e213528d07a173d27f7835d86cda90be48a790874d,True
+ad48d8cb-30b3-4bf5-87ce-22fc216dca57,Introduction to Mathematics,Adam Jimenez,mathematics,6,4561,93.03,41cddb0a507aa421eac3705b9dfc9d7d33427de23bd0adc3a7dc877988bdfaa5,True
+6a541fa1-11f7-41ab-b6db-7913518cbf80,Mobile Development: A Comprehensive Overview,Adam Ellis,mobile_development,6,5048,93.31,3b43cc1db088ae15233d84dd122f914e075e8986b196f69c89cd9534f497c476,True
+557ed653-8c2b-4286-9673-129bfab000e4,Introduction to Networking,Adam Ray,networking,6,3851,92.63,493158073f9833792de07f40051d56a3338c9de4245525314b3c7895af900147,True
+0d0f0129-6cc7-4198-b609-480ea3e64153,The World of Physics,Abigail Bell,physics,6,4475,92.99,ff99f013014fc66340d3e52cde10e2de9bbdec12b0c74a802723b58a2df9f5e2,True
+dca1c368-9419-4993-b485-df8af1c298ce,Introduction to Programming,Aaron Fox,programming,6,4637,93.08,b0f47a8a0210f648401b81655de80ca10a44dfbd857a6be3eb94337ac4295228,True
+b6eed60f-7b62-4602-8bfe-5883eda17e5a,Key Concepts in Science,Adam Sullivan,science,8,5336,96.18,21ea2fbc52aa2fdc4c52653d70169648610d0de18203264e3b4d95a66c2aa725,True
+d75bc39b-4d88-475a-aad9-ac853c911fdc,Swiftui: Core Principles,Adam Lawrence,swiftui,6,4469,92.98,f5699052b4299567f20c07aad0b0b6cd12d20f8f9445676ad1263dc4c914938c,True
+518cdbf6-c644-471b-b7ec-33e185f0b7d9,Algorithms: A Comprehensive Overview,Aaron Cole,algorithms,6,4574,93.04,3c5809f5fa73d687a4e0fdfc3218b15b3032ae7562c5aad0f1874c10edb8e22e,True
+1e126887-e111-4bf8-80d7-3f2770818b0f,Introduction to Biology,Adam Stafford,biology,6,4383,92.93,5c944fa29eca334ea176e5dc99bd247a8638f8d180273360aebdf9b348d0f439,True
+a005fc4e-c6dd-4e1c-9e87-55e1f00e341c,Chemistry: Core Principles,Aaron Thompson,chemistry,6,4839,93.19,dcd5b5269b101d3d731edb05af3f2e421086f44bd792f39823aa4ca36c65d3b4,True
+4096234a-482c-40ed-90ae-eb2d8867bb7a,Communication Systems: Core Principles,Aaron Hutchinson,communication_systems,6,4932,93.25,bad37aa2715a90daa5bfe0100cae517c64fb8619c2f01e7524396278701a9274,True
+ffcd77ff-e5d0-4f92-8e09-4805f5f47ca9,The World of Cybersecurity,Aaron Hunt,cybersecurity,6,4382,92.93,29362b36de1defd337fa3ee8d053e24f525039f43408c4712ddac6e6f1539d18,True
+0993fd05-77f2-48b8-ad17-d88cb90a1618,Data Structures: Core Principles,Adam Kumar,data_structures,6,4002,92.72,952fa5cebdd6dcc2379e1ca8e5eba4e5ef5d5410bdae352a6eea509f87f6a5d2,True
+96f8f7b1-2f90-4b6e-a285-a4be91015bc9,Introduction to Electronics,Adam Miller,electronics,6,4413,92.95,878aeb1e96d7ff854ab2bd95b31c6aaf1fe9eef8fde9c437578c38bf8a5ef5d7,True
+cf1eb307-2c89-4155-a34d-48cf1fe17efc,Mastering Linux Fundamentals,Adam Reid,linux,7,4753,92.69,12a8e3cd4d5d0bd8335faaea3d2ee9ad1da1d09b55baaaeb3be4108a92934e34,True
+53bab467-a00b-4216-a3d0-a69b253b6786,Exploring Mathematics,Adam Stafford,mathematics,6,4517,93.01,e744a4bd7895e493b95fe3bcb42af57b9b664b0bd3164b2c92d675ef981c0877,True
+982d671b-bc7f-491a-b86e-642b5fb3ee4b,Essentials of Mobile Development,Adam Stewart,mobile_development,6,4589,93.05,bcec963359063b9df500537a301284f1da59c55fda9663d3ddd4a0b522e930a2,True
+db1d871a-a833-439c-bd48-632f08d32b4e,Essentials of Networking,Abigail Harper,networking,6,4306,92.89,a46be52cbc3b0a282f1c84e5fdea865c6e8926b2aae6941642112c9e691445f1,True
+4740dfb3-746c-4025-8f6b-9bcafdd67fdd,Physics: Core Principles,Abigail Stevens,physics,6,4539,93.02,cdd62c2e9b68e9b7fe00d9eba1bfd50171ec119463e5c24c945bbe47c39de16b,True
+91a2a902-269a-438a-8d3f-f77d4281b27a,Programming: A Comprehensive Overview,Aaron Sanchez,programming,6,4480,92.99,fad4ec79beae22b97d7c709ac14ac0ac6001aebf5aa30591db69582f1cd3b894,True
+b9abe45b-8153-4252-a851-cd267974767d,Introduction to Science,Aaron Davis,science,8,5266,96.15,7eaa81a1f331c6f641792d1d133ceb585c9e6daa611d9adb7e6d51b8227acc92,True
+1aeb79f4-78ad-4778-8312-d681a926feb1,Mastering Swiftui Fundamentals,Aaron Stanley,swiftui,6,4432,92.96,ad5ba01660403787dab030f1e87765454aa93e2749381654871e0a6b4d9f46cb,True
+c299591a-4f0a-4d37-85a4-e6df7f084969,Introduction to Algorithms,Aaron Nash,algorithms,7,4731,92.68,2b1e0bec06d0d9c252092e53cc470a8b0d6b5d9f9ce3c93d366b3a1f0aa0baef,True
+1abbb767-e070-467b-88d0-f41fa21f37ef,Biology: Core Principles,Adam Reed,biology,6,4366,92.92,61840643990768f637dadc17edccd7a50daea9677dc1c1bf25188a1cbdb1ee1d,True
+be505001-55e2-4f0b-bea3-a016f0f46364,Chemistry: A Comprehensive Overview,Aaron Morales,chemistry,6,4361,92.92,11321f78f62e586e0c83a9ef1b65c8291465385341fec5f719e2d8ee52522959,True
+148a17fe-63ad-4990-8564-e18e60b947ba,Understanding Communication Systems,Adam Rice,communication_systems,7,5034,92.83,3f6ff01f509c6091aca762523bfe3b83eb1d404d5c64cd9ef4a03d51ea6d819c,True
+4896c9df-5cd9-4e43-aa4d-f7581cdb13ad,Cybersecurity: A Comprehensive Overview,Aaron Scott,cybersecurity,6,4892,93.22,915c1ddcb10f259591ce82a79cf58e4151e82aea7b5c034f3b295a8901c7ff97,True
+559434b0-bda0-4baf-8c49-88a74b04212e,Understanding Data Structures,Aaron Kennedy,data_structures,6,4263,92.86,8ba99572a2e09edc860325630e9b05b9ecee1e62d69736a2f461b714cc182f62,True
+54bda817-f414-4312-bcdd-7c97a45e765e,Electronics: Core Principles,Aaron Kent,electronics,6,4449,92.97,a51406af828507354b44ef770f7557d6edad6f7424bf6475196a31893d7803ad,True
+9125f835-60af-4acf-9241-918c5c5ea75d,A Guide to Linux,Adam Medina,linux,6,4428,92.96,232d2c5e9adf3a545a311d7273ba308abf2a05900cd68303852754e9673c82da,True
+76c82792-abd0-4683-9cf5-1d2acbe77c27,Foundations of Mathematics,Abigail Cole,mathematics,6,4492,93.0,6e9296abf74ca799b81ed86372ab5e958f5a2cf1bad427c57a5c6cb9531400de,True
+7bf55774-cf25-4ff4-a5c5-e0fec3ed8850,Key Concepts in Mobile Development,Abigail Webb,mobile_development,6,4789,93.17,c3d463d21e4ba909aa6798fa77da4573a8cecc064f81aa5c54610a0682aa4938,True
+ca3764e2-eeb7-49d9-ab32-26a7f0141dc1,Networking: Core Principles,Aaron Cox,networking,6,4325,92.9,61fd70e2ba7c9907a154ce3ace2b28476ce93d9c87ed5ee0e473f2bef6ab8207,True
+8570076e-97a1-4961-84e2-34e3fc5ef0d2,Physics: Core Principles,Aaron Dennis,physics,6,4552,93.03,78136dabdeca4ad6bf692257f9c626581ccdad6d333c12a62b1ff1d4c3ca1857,True
+c0408a68-3cd6-4eab-b6ca-8c673b2dd437,A Guide to Programming,Aaron Blake,programming,6,4199,92.83,e1decde905dd1f49b5c1619770130396db8c44c32c4aa476466bbdee74bb3bfd,True
+c8fafabe-19f1-4936-acb0-062bb61ec0ea,Introduction to Science,Abigail Ruiz,science,7,4837,96.3,c0e547029e90ddedf93bbbe48d02cd0e98d5e046936ca19006ad384b4af6fbfe,True
+4fa1b644-05c6-4d00-9564-2e727b6cfc24,Swiftui: A Comprehensive Overview,Aaron Mendoza,swiftui,6,4396,92.94,d914f45a62e86388bad37392dc8c0b35c3239d56c5c377c15983d1cd416035e9,True
+e52b039b-3fb9-4ce6-a010-7136042690f4,Exploring Algorithms,Aaron Jackson,algorithms,7,4921,92.77,feff0525b8fa4fd4b9a4f6dc057adb40fb610be087df36b6041c3d01b7a15a14,True
+6a6d46ef-affe-4c25-8df4-588bdb6ea53b,Understanding Biology,Abigail Silva,biology,6,4529,93.02,32916905d211afc03c433f34247a9e22914cc0cdfbefb4f80667280331d7570e,True
+4e2439d2-91f5-4361-9315-e0d8c6221d7b,Introduction to Chemistry,Abigail Hudson,chemistry,6,4192,92.82,74de69d0f61b0c260ba58daa39c033ee22cfbeaed4fb8d1b331cb74f1c284036,True
+bb06bd54-f40a-45e8-8486-1c4f8cc6725c,Key Concepts in Communication Systems,Aaron Graham,communication_systems,6,4375,92.93,c0336fa9211dac1928c75ed896b885f141a173c3a097caeffcdc96a0b274bdf7,True
+8be23752-01a7-4f14-951d-5b79a7150950,Discovering Cybersecurity,Abigail McDonald,cybersecurity,7,4923,92.77,19273059774cc0be25da0f2588a420d860df0541545bec554884795ca34ac13c,True
+440d2a52-7160-497b-b62f-ea62f8ab878f,Discovering Data Structures,Abigail Hoffman,data_structures,6,4215,92.84,9583c0a0bd47ca3ccf31ede8abcbbc1a4e390c3b09981b6c667a0882783b19e1,True
+dc184ee9-0195-4243-8ac1-e1624e0b7fbe,Electronics: A Comprehensive Overview,Abigail Thomas,electronics,6,4593,93.05,24698ada8e756bbed07b8f10ec693c16d4d06335286b30f76f73c68acd47b07a,True
+fa195502-5545-4d81-8bd5-924983ab2029,Key Concepts in Linux,Aaron Crawford,linux,6,4213,92.84,4510699739b0d37db59917ea222cd9f3c4bd4ee2265396577508f51462e9c8f0,True
+cd18ce35-23fa-4655-8e3e-915f4ecf4347,A Guide to Mathematics,Adam Hammond,mathematics,7,4830,92.73,65178a64b843773fffd64aae1b3c173a41b94a20ecf74cb38e686debe7d82829,True
+9413aec2-a580-4701-8d39-118b35717807,A Guide to Mobile Development,Adam Lynch,mobile_development,6,4657,93.09,7152054d4cb2e9c668f199940c60ea6419375b99172dd64278b6d13e44fc64cb,True
+6798bacb-f5ea-462c-a811-3f8bfdae4f1d,The World of Networking,Aaron Roberts,networking,6,4176,92.81,fca54e57be1ea69bf8e2ff18c9201e3588dc594465e6eb8d6bc7ed3b0a6f74cf,True
+35862646-f2a6-4b1b-91ed-843a436ba214,Mastering Physics Fundamentals,Adam Henderson,physics,7,4868,92.75,c125a9fa5d0dd61c84426d9f58a5d4125d845c3babf60b3a421db9e37ac5a4e2,True
+78fdb640-daff-41c0-ad25-65b69760fd65,Essentials of Programming,Aaron Manning,programming,6,4547,93.03,1ec729938e015c30768b9cb34abbbf5b52aad0dab5a1c90bb1035bc53717dccb,True
+ca3833b0-f99f-4fbd-b7a5-0a148a44b77b,Introduction to Science,Aaron Burns,science,8,5167,96.11,d5992164cc5dd727a5210d3ed333825cb4a990a9a45adefb0377e3cb669148e4,True
+44f5bfba-ee4e-42b7-8f13-e681fd3658a0,A Guide to Swiftui,Adam Cox,swiftui,6,4184,92.82,bd71808400ba20b9068bfdfc1e0b61572fdb66d2ad47ee8d6043089f7d2690ce,True
+b630848d-6f64-4fa8-9af1-0cef88210775,Algorithms: Core Principles,Aaron Powers,algorithms,6,4410,92.95,81038e5899fc24c482c56ab0dfff97f65d008a4598a96cad5296f2ccea29dd18,True
+6f92b9a8-ea07-41e3-b8c2-68ea0c8fea02,Exploring Biology,Aaron Turner,biology,6,4040,92.74,a07e362ba8989ed0f5cda04b842209cdc48aca7eaeff27ecf01a74e977493a04,True
+00c04be3-0e08-4a01-876e-c4bb31cb3092,Exploring Chemistry,Adam Allen,chemistry,6,4280,92.87,0c75a13171f01142b58ad2360b4b071cac1dee96d695e6b04d643cfcaeb59e7e,True
+444f9921-63e3-4567-bfe7-53bc1a032100,Key Concepts in Communication Systems,Abigail Curtis,communication_systems,6,5018,93.3,f11fc28e741ade2f0cb2226362a51f97dd6c086f5b973a6bd33b0a9a53d326d5,True
+947683e2-caf1-4aa8-b2a6-ee5e3e20f2bb,Essentials of Cybersecurity,Adam Gardner,cybersecurity,6,4429,92.96,7067af2266d078a4e46f679aa84d26f68e0bf6882b43735b59557c21fddb4874,True
+85678ec4-be23-4200-9270-049b0a3ca429,Understanding Data Structures,Abigail Bell,data_structures,6,4874,93.21,d3d6afed781861b7c8540edc9e6db533cd1a0e1a012a452d275869bece52e227,True
+01ef2239-757f-4dac-a019-f4ba1286b80f,Electronics: Core Principles,Aaron Morris,electronics,6,4295,92.88,f42d82cc185a839e674501da634410909c4192a12ca2f4022f0e570b046e0c94,True
+d14a2f66-2603-4ff1-b9c8-de4a42cca95d,Essentials of Linux,Abigail Wright,linux,6,4332,92.9,8177990ffb8e2cbccf0fd663b1e34be0c7d6a5ddf969549c386f9448786a0494,True
+663382af-1092-488b-b904-d0d5dfad49bd,A Guide to Mathematics,Aaron Hammond,mathematics,6,4566,93.04,3b7b8e14d1bd08376bbeb475c55b16b34a4eab1282f08553ac8c0791797021f5,True
+62498c40-4dfc-482c-a10c-f9ca31cd77d4,Mastering Mobile Development Fundamentals,Abigail Stewart,mobile_development,6,5001,93.29,5d2fe67d616ed0410947ef065e3c1d7d58e9c9574229f0396f441be918be6c3b,True
+d6376446-d17d-4f43-a8e8-61c6a258c3e7,Understanding Networking,Adam Parker,networking,6,4565,93.04,ad9426f9bee7d1b3a14fa43b6ae05adf7dc1a3d9d34223b9211a389ba2b1a904,True
+8ec1022e-3e2c-4079-89d7-34314bd3f6f7,Key Concepts in Physics,Aaron Underwood,physics,6,4850,93.2,4d140e03f23b2ddc597def0600946e4c7b2442ac70f9957707a9a6042d48db4b,True
+f70f6851-9b9a-4cb6-a9ab-bfc92c49657e,Essentials of Programming,Adam Rose,programming,6,4729,93.13,cbc7636c0219245393ec5821cbfa25d027bb7da081f7cfc2d30a209d8af10ef6,True
+1d262021-03cc-41f5-9453-7923fa773d4f,Essentials of Science,Abigail Harvey,science,8,5027,96.05,b3a8bef8e1a02d86ea6dc4304cfa30d3cd38034f4469fc45a7ab2064cacc81e2,True
+a72f047e-5092-4443-814b-795f0cabbfe8,Understanding Swiftui,Abigail Franklin,swiftui,6,3845,92.63,16e942235078fc97a706edf27fb984bb239964f2fe73981d3432b3f2fb0cf310,True
+1b14866c-bae7-49ce-8b49-c261cfee8262,Discovering Algorithms,Abigail Grant,algorithms,6,4249,92.86,81267fe8b6914d4c32a70c0648c1a093134bed74b179d1e511ed894bf933c57e,True
+b7e1a51e-0035-4744-bed5-33f8a74fd28f,Introduction to Biology,Abigail Lowe,biology,6,4366,92.92,8cb8801214d9353f3b3c980421258c27f7094debb8301192008bd2369183c8d2,True
+ac09172b-6611-4344-986b-5f88fa4f3494,Essentials of Chemistry,Adam Murray,chemistry,6,4777,93.16,3591dce610e05d1842f200977f5edaa649c6ef5b659f570ab181bfce88a8dc45,True
+8794f75f-7af6-4b1a-af72-148105e89f7e,The World of Communication Systems,Abigail Wagner,communication_systems,6,4349,92.91,17609f560704c97cbe83d29b0a6e08b8d24254f0bea3ef9211314cb3e8b6c4d2,True
+cd3eb7a1-2fca-48d3-bc84-388507e536cb,A Guide to Cybersecurity,Aaron Simmons,cybersecurity,6,4709,93.12,b8877a3e5e32e9a51f999102992def9f6e429703ee9441ff047ccbbb52922c01,True
+2efa4243-0234-4a9b-a554-75c09fa91139,Introduction to Data Structures,Abigail Dennis,data_structures,6,4463,92.98,d2ff3b56c9b689cfbd9e3cb83ca820d442d221a5bfbc1b743fb8aca12253beea,True
+a0de30c3-2912-4e56-9d28-b168444cba8e,Electronics: A Comprehensive Overview,Aaron Duncan,electronics,6,4512,93.01,114bc202507d857eaa445b28468e9b5ae845dfe2283101c10c3929fa9ccf8032,True
+a7bd21ad-6734-40e1-9cbf-22aacdb4cdb5,Exploring Linux,Adam Romero,linux,6,4526,93.01,061dc9a679630df3c2ae7f36530ec2bc810264e704f44a3ddcaede7b871892ce,True
+3c5037a9-facc-4b19-89cb-61561db3b348,Discovering Mathematics,Abigail Singh,mathematics,6,4342,92.91,5e30c2af317e58220261fb114f87e6c401f9da989cf303e440e028b07f7ef8a6,True
+a73f3fd0-a60a-404e-9bcf-1e64ca5d6c71,Exploring Mobile Development,Abigail Zhang,mobile_development,6,4665,93.09,03d2480ba2dcb66624e18c4fdfe4a570004c65265f49fcbfde606e8710a3452a,True
+7c1d38af-7ce8-4e0c-a08e-ce45273add94,Introduction to Networking,Aaron Morales,networking,6,4638,93.08,7de869eaec4c7ebf52269eb0a4c1917f5f99643514eb74e82f5b0be08b4fafe3,True
+d6a244d3-74fe-410b-b5b1-e68b271ef8dd,Essentials of Physics,Abigail Webb,physics,7,5152,92.88,1a124518bc60f42a0f62c38688d5c7882f1686c4e4c9beea9ec115604509515e,True
+d72cd964-0389-43b9-beb1-3c06b7d5b5cd,Exploring Programming,Adam Anderson,programming,6,4426,92.96,b534e455dfed0473fd1c094669a47ffe5b94ffbd81aa4d25259f9fe0026d09d7,True
+e24d8653-d76f-4330-ac82-99efdccd06a0,Discovering Science,Aaron Strickland,science,8,4970,96.03,cb7a708527ede3fbc1df4fec642eb133f26817b63c3192edcbd6a7cc8de98b9e,True
+66910f14-08c2-4c6e-a924-15ad460e7344,Mastering Swiftui Fundamentals,Adam Newman,swiftui,6,4212,92.84,3d898ace5d07ae7d003a23e803af429c3df1a938b40a81fbfd7e98dd188abbc1,True
+cb1e62b9-7f8b-4d6b-973d-bc8dd719853f,Key Concepts in Algorithms,Abigail Carroll,algorithms,7,4438,92.54,826d55be410983dce068446a3cc5f8d5173488a761730ba1f54a5dec240cae48,True
+d6f3fc48-13c0-4802-b0f1-d8d69eb0571b,Discovering Biology,Aaron Vargas,biology,6,4007,92.72,2888f36fdd06f2c50e2281eb892ae8ea518b82eed1d628e69133a9ae060af4c2,True
+f9215f76-4ab0-4409-887b-5ae2efda419c,Discovering Chemistry,Adam Sanders,chemistry,7,4945,92.78,5070bced93c5826d2616248293d0e15ccf4db766375c9145d6351285dc3d7053,True
+8adb13e2-d43e-4e36-94b2-646ce1697201,Foundations of Communication Systems,Abigail Hopkins,communication_systems,6,4599,93.06,d8ad91ef35ded0c13f624c122f390021b11a718e6d284312142349ce116dc2db,True
+2eef3756-42da-4202-90b0-b87301d7dd36,Foundations of Cybersecurity,Abigail Cunningham,cybersecurity,6,4496,93.0,3b85687687ded7ee89d05a6a9bdef5e138758c99de7900d1d1180bc7188027fb,True
+25373c1a-b9a1-46d8-8c67-312ea9e54cd8,Essentials of Data Structures,Aaron Carson,data_structures,6,4099,92.77,346d63f0e2dfbf408193aac1c067631239fc730e344ac87a2938fa1b5c9c6327,True
+a92f6485-76a6-44eb-9b2a-236766f05393,Electronics: Core Principles,Abigail Hayes,electronics,6,4528,93.02,c6ef56f0b566374de48db594e0603cea5174c12684553b245e9e21516df195e8,True
+abce8141-0c06-4351-918d-3d235f831bc9,Discovering Linux,Aaron Obrien,linux,6,4413,92.95,0efdcb6772ab13a22a5bf847f0751bfcb264fbac726f698c8588945f58941146,True
+dee4be61-1f5c-447d-8d25-c5cb8cc4f342,Mathematics: A Comprehensive Overview,Aaron Reyes,mathematics,7,4849,92.74,814f203f23d156582d0d80a3c313049105b8d56d272c9de59f4dfe7d3d1a3236,True
+a31a8a12-29f1-44c5-8415-cd459313087a,Key Concepts in Mobile Development,Adam Bradley,mobile_development,6,4531,93.02,c560efec9e28497126422ca9dcf47bc104ebef129a34fd10d47f7408f8059253,True

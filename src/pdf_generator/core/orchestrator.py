@@ -173,9 +173,18 @@ class GenerationOrchestrator:
         # Step 8: Save to filesystem
         filename = generate_filename(outline.title)
         output_dir = Path(output_dir)
-        output_dir.mkdir(parents=True, exist_ok=True)
+        try:
+            output_dir.mkdir(parents=True, exist_ok=True)
+        except OSError as e:
+            raise RenderingError(f"Cannot create output directory '{output_dir}': {e}") from e
+
         file_path = output_dir / filename
-        file_path.write_bytes(pdf_bytes)
+        try:
+            file_path.write_bytes(pdf_bytes)
+        except OSError as e:
+            raise RenderingError(
+                f"Failed to write PDF to '{file_path}': {e}"
+            ) from e
         file_size = len(pdf_bytes)
 
         # Step 9: Record in database
@@ -203,7 +212,14 @@ class GenerationOrchestrator:
             created_at=created_at,
             metadata_json=json.dumps(metadata_dict),
         )
-        self._tracker.record(record)
+        try:
+            self._tracker.record(record)
+        except Exception as e:
+            logger.error(
+                "Database record failed for document %s: %s. "
+                "PDF was written to '%s' but is not tracked.",
+                doc_id, e, file_path,
+            )
 
         result = GenerationResult(
             document_id=doc_id,
