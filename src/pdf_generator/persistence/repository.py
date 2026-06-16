@@ -124,11 +124,14 @@ class DuplicateTracker:
             event: Event type string.
             detail: Optional detail message.
         """
-        self._db.execute(
-            "INSERT INTO generation_log (document_id, event, detail) VALUES (?, ?, ?)",
-            (document_id, event, detail),
-        )
-        self._db.commit()
+        try:
+            self._db.execute(
+                "INSERT INTO generation_log (document_id, event, detail) VALUES (?, ?, ?)",
+                (document_id, event, detail),
+            )
+            self._db.commit()
+        except Exception as e:
+            logger.warning("Failed to log event '%s' for document %s: %s", event, document_id, e)
 
     def get_document(self, document_id: str) -> DocumentRecord | None:
         """Retrieve a single document by ID.

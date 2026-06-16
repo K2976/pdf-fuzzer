@@ -203,7 +203,11 @@ class ContentPool:
     # ------------------------------------------------------------------
 
     def _parse_dataset(self, name: str, raw: dict[str, Any]) -> Dataset:
-        """Parse a raw JSON dict into a Dataset, with basic validation."""
+        """Parse a raw JSON dict into a Dataset, with basic validation.
+
+        Malformed individual items are skipped with a warning rather than
+        crashing the entire dataset load.
+        """
         errors: list[str] = []
 
         if "subject" not in raw:
@@ -214,60 +218,80 @@ class ContentPool:
         if errors:
             raise DatasetValidationError(name, errors)
 
+        def _safe_parse(items: list, parser, item_type: str) -> list:
+            """Parse a list of raw dicts, skipping malformed entries."""
+            parsed = []
+            for i, item in enumerate(items):
+                try:
+                    parsed.append(parser(item))
+                except (KeyError, TypeError, ValueError) as e:
+                    logger.warning(
+                        "Skipping malformed %s item #%d in dataset '%s': %s",
+                        item_type, i, name, e,
+                    )
+            return parsed
+
         return Dataset(
             name=raw.get("subject", name),
             version=raw.get("version", "0.0.0"),
-            sections=[
-                Section(
+            sections=_safe_parse(
+                raw.get("sections", []),
+                lambda s: Section(
                     id=s["id"],
                     title=s["title"],
                     body=s["body"],
                     difficulty=s.get("difficulty", "beginner"),
-                )
-                for s in raw.get("sections", [])
-            ],
-            facts=[
-                Fact(id=f["id"], text=f["text"], source=f.get("source", ""))
-                for f in raw.get("facts", [])
-            ],
-            examples=[
-                Example(
+                ),
+                "section",
+            ),
+            facts=_safe_parse(
+                raw.get("facts", []),
+                lambda f: Fact(id=f["id"], text=f["text"], source=f.get("source", "")),
+                "fact",
+            ),
+            examples=_safe_parse(
+                raw.get("examples", []),
+                lambda e: Example(
                     id=e["id"],
                     title=e["title"],
                     content=e["content"],
                     explanation=e.get("explanation", ""),
-                )
-                for e in raw.get("examples", [])
-            ],
-            tables=[
-                TableData(
+                ),
+                "example",
+            ),
+            tables=_safe_parse(
+                raw.get("tables", []),
+                lambda t: TableData(
                     id=t["id"],
                     title=t["title"],
                     headers=t.get("headers", []),
                     rows=t.get("rows", []),
-                )
-                for t in raw.get("tables", [])
-            ],
-            questions=[
-                ReviewQuestion(
+                ),
+                "table",
+            ),
+            questions=_safe_parse(
+                raw.get("questions", []),
+                lambda q: ReviewQuestion(
                     id=q["id"],
                     question=q["question"],
                     choices=q.get("choices", []),
                     answer=q.get("answer", ""),
-                )
-                for q in raw.get("questions", [])
-            ],
-            callouts=[
-                Callout(id=c["id"], type=c["type"], text=c["text"])
-                for c in raw.get("callouts", [])
-            ],
-            diagrams=[
-                DiagramSpec(
+                ),
+                "question",
+            ),
+            callouts=_safe_parse(
+                raw.get("callouts", []),
+                lambda c: Callout(id=c["id"], type=c["type"], text=c["text"]),
+                "callout",
+            ),
+            diagrams=_safe_parse(
+                raw.get("diagrams", []),
+                lambda d: DiagramSpec(
                     id=d["id"],
                     title=d["title"],
                     svg_template=d["svg_template"],
                     parameters=d.get("parameters", {}),
-                )
-                for d in raw.get("diagrams", [])
-            ],
+                ),
+                "diagram",
+            ),
         )

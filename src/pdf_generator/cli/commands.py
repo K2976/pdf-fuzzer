@@ -86,13 +86,14 @@ def generate(
         )
     )
 
+    orchestrator = GenerationOrchestrator(config)
     try:
-        orchestrator = GenerationOrchestrator(config)
         result = orchestrator.generate(request)
-        orchestrator.close()
     except Exception as e:
         console.print(f"[bold red]Error:[/bold red] {e}")
         sys.exit(1)
+    finally:
+        orchestrator.close()
 
     # Success output
     console.print()
