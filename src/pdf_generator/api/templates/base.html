@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{% block title %}Dashboard{% endblock %} — PDF Generator</title>
+  <meta name="description" content="Privacy-Safe Educational PDF Generator — Generate unique educational documents offline.">
+  <link rel="stylesheet" href="/static/css/style.css">
+  <script src="https://unpkg.com/htmx.org@1.9.12" defer></script>
+  <script src="https://unpkg.com/alpinejs@3.14.1" defer></script>
+</head>
+<body>
+  <div class="app-layout">
+    <!-- Mobile toggle -->
+    <button class="mobile-toggle" onclick="document.querySelector('.sidebar').classList.toggle('open')">☰</button>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="sidebar-brand">
+        <h1>PDF Generator</h1>
+        <div class="brand-sub">Privacy-Safe · Offline</div>
+      </div>
+
+      <nav class="sidebar-nav">
+        <div class="nav-section-label">Main</div>
+        <a href="/" class="nav-link {% if active_page == 'dashboard' %}active{% endif %}">
+          <span class="nav-icon">📊</span> Dashboard
+        </a>
+        <a href="/generate" class="nav-link {% if active_page == 'generate' %}active{% endif %}">
+          <span class="nav-icon">📄</span> Generate PDF
+        </a>
+        <a href="/history" class="nav-link {% if active_page == 'history' %}active{% endif %}">
+          <span class="nav-icon">📚</span> History
+        </a>
+
+        <div class="nav-section-label">Insights</div>
+        <a href="/analytics" class="nav-link {% if active_page == 'analytics' %}active{% endif %}">
+          <span class="nav-icon">📈</span> Analytics
+        </a>
+        <a href="/datasets" class="nav-link {% if active_page == 'datasets' %}active{% endif %}">
+          <span class="nav-icon">🗃️</span> Datasets
+        </a>
+
+        <div class="nav-section-label">System</div>
+        <a href="/settings" class="nav-link {% if active_page == 'settings' %}active{% endif %}">
+          <span class="nav-icon">⚙️</span> Settings
+        </a>
+      </nav>
+
+      <div class="sidebar-footer">
+        v{{ version }} · Offline Mode
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      {% block content %}{% endblock %}
+    </main>
+  </div>
+
+  <!-- Toast Container -->
+  <div id="toast-container" class="toast-container"></div>
+
+  <script src="/static/js/app.js"></script>
+</body>
+</html>

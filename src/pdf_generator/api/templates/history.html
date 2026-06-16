@@ -1,0 +1,134 @@
+{% extends "base.html" %}
+{% block title %}History{% endblock %}
+
+{% block content %}
+<div class="page-header">
+  <h2>Generation History</h2>
+  <p>Browse and download your generated documents</p>
+</div>
+
+<div class="page-body" x-data="historyPage()">
+  <!-- Filters -->
+  <div class="card" style="margin-bottom:var(--space-xl)">
+    <div class="card-body" style="display:flex;gap:var(--space-md);align-items:end;flex-wrap:wrap">
+      <div class="form-group" style="margin-bottom:0;flex:1;min-width:180px">
+        <label class="form-label">Filter by Subject</label>
+        <select class="form-select" x-model="filterSubject" @change="loadDocs()">
+          <option value="">All Subjects</option>
+          {% for s in subjects %}
+          <option value="{{ s }}">{{ s|capitalize }}</option>
+          {% endfor %}
+        </select>
+      </div>
+      <div class="form-group" style="margin-bottom:0;width:120px">
+        <label class="form-label">Limit</label>
+        <select class="form-select" x-model.number="limit" @change="loadDocs()">
+          <option value="10">10</option>
+          <option value="25" selected>25</option>
+          <option value="50">50</option>
+          <option value="100">100</option>
+        </select>
+      </div>
+      <button class="btn btn-secondary btn-sm" @click="loadDocs()">
+        🔄 Refresh
+      </button>
+    </div>
+  </div>
+
+  <!-- Documents Table -->
+  <div class="card">
+    <div class="card-header">
+      <h3>Documents <span style="color:var(--text-muted);font-weight:400" x-text="'(' + docs.length + ')'"></span></h3>
+    </div>
+    <div class="card-body" style="overflow-x:auto">
+      <template x-if="loading">
+        <div class="empty-state">
+          <div class="loading-spinner" style="margin:0 auto"></div>
+          <p style="margin-top:var(--space-md)">Loading documents…</p>
+        </div>
+      </template>
+      <template x-if="!loading && docs.length === 0">
+        <div class="empty-state">
+          <div class="empty-icon">📄</div>
+          <p>No documents found. <a href="/generate">Generate one!</a></p>
+        </div>
+      </template>
+      <template x-if="!loading && docs.length > 0">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Title</th>
+              <th>Subject</th>
+              <th>Author</th>
+              <th>Pages</th>
+              <th>Score</th>
+              <th>Size</th>
+              <th>Created</th>
+              <th></th>
+            </tr>
+          </thead>
+          <tbody>
+            <template x-for="doc in docs" :key="doc.id">
+              <tr>
+                <td style="font-weight:500;max-width:260px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap" x-text="doc.title"></td>
+                <td><span class="badge badge-blue" x-text="doc.subject"></span></td>
+                <td style="color:var(--text-secondary);font-size:0.82rem" x-text="doc.author"></td>
+                <td x-text="doc.page_count"></td>
+                <td>
+                  <span class="quality-score" :class="scoreClass(doc.quality_score)"
+                        x-text="doc.quality_score.toFixed(1)"></span>
+                </td>
+                <td style="font-family:var(--font-mono);font-size:0.8rem" x-text="formatBytes(doc.file_size_bytes)"></td>
+                <td style="color:var(--text-muted);font-size:0.78rem" x-text="formatDate(doc.created_at)"></td>
+                <td>
+                  <a class="btn btn-ghost btn-sm" :href="'/api/v1/documents/' + doc.id + '/download'" target="_blank" title="Download">
+                    ⬇
+                  </a>
+                </td>
+              </tr>
+            </template>
+          </tbody>
+        </table>
+      </template>
+    </div>
+  </div>
+</div>
+
+<script>
+function historyPage() {
+  return {
+    docs: [],
+    loading: true,
+    filterSubject: '',
+    limit: 25,
+
+    init() { this.loadDocs(); },
+
+    scoreClass(s) {
+      if (s >= 90) return 'excellent';
+      if (s >= 75) return 'good';
+      if (s >= 50) return 'fair';
+      return 'poor';
+    },
+
+    formatBytes(b) { return window.formatBytes(b); },
+
+    formatDate(d) {
+      if (!d) return '';
+      return d.substring(0, 19).replace('T', ' ');
+    },
+
+    async loadDocs() {
+      this.loading = true;
+      let url = `/api/v1/documents?limit=${this.limit}`;
+      if (this.filterSubject) url += `&subject=${this.filterSubject}`;
+      try {
+        const res = await fetch(url);
+        this.docs = await res.json();
+      } catch (e) { showToast('Failed to load history', 'error'); }
+      this.loading = false;
+    }
+  }
+}
+</script>
+{% endblock %}

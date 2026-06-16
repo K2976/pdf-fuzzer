@@ -1,0 +1,79 @@
+{% extends "base.html" %}
+{% block title %}Datasets{% endblock %}
+
+{% block content %}
+<div class="page-header">
+  <h2>Dataset Explorer</h2>
+  <p>Browse available educational content datasets</p>
+</div>
+
+<div class="page-body" x-data="datasetPage()">
+  <div class="stats-grid" style="margin-bottom:var(--space-xl)">
+    <div class="stat-card blue">
+      <div class="stat-label">Total Subjects</div>
+      <div class="stat-value gradient" x-text="datasets.length"></div>
+    </div>
+    <div class="stat-card teal">
+      <div class="stat-label">Total Items</div>
+      <div class="stat-value" x-text="totalItems.toLocaleString()"></div>
+    </div>
+  </div>
+
+  <div class="dataset-grid">
+    <template x-for="ds in datasets" :key="ds.name">
+      <div class="dataset-card">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:var(--space-md)">
+          <h4 x-text="ds.name"></h4>
+          <span class="badge badge-green" x-text="ds.total.toLocaleString() + ' items'"></span>
+        </div>
+        <div class="dataset-stat-row"><span class="label">Sections</span><span class="value" x-text="ds.sections"></span></div>
+        <div class="dataset-stat-row"><span class="label">Facts</span><span class="value" x-text="ds.facts"></span></div>
+        <div class="dataset-stat-row"><span class="label">Examples</span><span class="value" x-text="ds.examples"></span></div>
+        <div class="dataset-stat-row"><span class="label">Tables</span><span class="value" x-text="ds.tables"></span></div>
+        <div class="dataset-stat-row"><span class="label">Questions</span><span class="value" x-text="ds.questions"></span></div>
+        <div class="dataset-stat-row"><span class="label">Callouts</span><span class="value" x-text="ds.callouts"></span></div>
+        <div class="dataset-stat-row"><span class="label">Diagrams</span><span class="value" x-text="ds.diagrams"></span></div>
+        <div style="margin-top:var(--space-md)">
+          <div class="progress-bar">
+            <div class="progress-fill" :style="'width:' + (ds.total / maxItems * 100) + '%'"></div>
+          </div>
+        </div>
+      </div>
+    </template>
+  </div>
+
+  <template x-if="datasets.length === 0 && !loading">
+    <div class="empty-state" style="margin-top:var(--space-2xl)">
+      <div class="empty-icon">🗃️</div>
+      <p>No datasets found. Add JSON datasets to the data/datasets/ directory.</p>
+    </div>
+  </template>
+</div>
+
+<script>
+function datasetPage() {
+  return {
+    datasets: [],
+    loading: true,
+
+    get totalItems() {
+      return this.datasets.reduce((sum, ds) => sum + ds.total, 0);
+    },
+
+    get maxItems() {
+      return Math.max(...this.datasets.map(ds => ds.total), 1);
+    },
+
+    async init() {
+      try {
+        const res = await fetch('/web/api/datasets');
+        this.datasets = await res.json();
+      } catch(e) {
+        showToast('Failed to load datasets', 'error');
+      }
+      this.loading = false;
+    }
+  }
+}
+</script>
+{% endblock %}

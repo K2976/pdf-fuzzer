@@ -1,0 +1,101 @@
+{% extends "base.html" %}
+{% block title %}Settings{% endblock %}
+
+{% block content %}
+<div class="page-header">
+  <h2>Settings</h2>
+  <p>Configure generation defaults and preferences</p>
+</div>
+
+<div class="page-body" x-data="settingsPage()">
+  <div style="max-width:640px">
+    <!-- Generation Defaults -->
+    <div class="card" style="margin-bottom:var(--space-xl)">
+      <div class="card-header">
+        <h3>Generation Defaults</h3>
+      </div>
+      <div class="card-body">
+        <div class="settings-section">
+          <div class="form-group">
+            <label class="form-label">Default Subject</label>
+            <select class="form-select" x-model="defaults.subject">
+              {% for s in subjects %}
+              <option value="{{ s }}">{{ s|capitalize }}</option>
+              {% endfor %}
+            </select>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label">Default Page Count</label>
+              <input type="number" class="form-input" x-model.number="defaults.pages" min="1" max="50">
+            </div>
+            <div class="form-group">
+              <label class="form-label">Default Author Mode</label>
+              <select class="form-select" x-model="defaults.authorMode">
+                <option value="anonymous">Anonymous</option>
+                <option value="random">Random</option>
+                <option value="custom">Custom</option>
+              </select>
+            </div>
+          </div>
+        </div>
+        <button class="btn btn-primary btn-sm" @click="saveDefaults()">Save Defaults</button>
+        <span class="form-hint" style="margin-left:var(--space-sm)">Stored locally in your browser</span>
+      </div>
+    </div>
+
+    <!-- Theme -->
+    <div class="card" style="margin-bottom:var(--space-xl)">
+      <div class="card-header">
+        <h3>Appearance</h3>
+      </div>
+      <div class="card-body">
+        <div class="settings-section">
+          <div class="form-group">
+            <label class="form-label">Theme</label>
+            <select class="form-select" x-model="theme">
+              <option value="dark">Dark Mode (Default)</option>
+            </select>
+            <div class="form-hint">Additional themes coming soon</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- System Info -->
+    <div class="card">
+      <div class="card-header">
+        <h3>System Information</h3>
+      </div>
+      <div class="card-body">
+        <div class="dataset-stat-row"><span class="label">Version</span><span class="value">{{ version }}</span></div>
+        <div class="dataset-stat-row"><span class="label">Engine</span><span class="value">Combinatorial (No AI)</span></div>
+        <div class="dataset-stat-row"><span class="label">Runtime</span><span class="value">Offline</span></div>
+        <div class="dataset-stat-row"><span class="label">Database</span><span class="value">SQLite + SHA-256</span></div>
+        <div class="dataset-stat-row"><span class="label">Renderer</span><span class="value">ReportLab</span></div>
+        <div class="dataset-stat-row"><span class="label">Privacy Mode</span><span class="value" style="color:var(--accent-green)">Enforced</span></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+function settingsPage() {
+  return {
+    defaults: {
+      subject: localStorage.getItem('pdfgen_default_subject') || 'mathematics',
+      pages: parseInt(localStorage.getItem('pdfgen_default_pages') || '5'),
+      authorMode: localStorage.getItem('pdfgen_default_author_mode') || 'anonymous',
+    },
+    theme: 'dark',
+
+    saveDefaults() {
+      localStorage.setItem('pdfgen_default_subject', this.defaults.subject);
+      localStorage.setItem('pdfgen_default_pages', this.defaults.pages.toString());
+      localStorage.setItem('pdfgen_default_author_mode', this.defaults.authorMode);
+      showToast('Settings saved!', 'success');
+    }
+  }
+}
+</script>
+{% endblock %}

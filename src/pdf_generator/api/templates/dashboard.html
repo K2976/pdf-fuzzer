@@ -1,0 +1,183 @@
+{% extends "base.html" %}
+{% block title %}Dashboard{% endblock %}
+
+{% block content %}
+<div class="page-header">
+  <h2>Dashboard</h2>
+  <p>Overview of your PDF generation activity</p>
+</div>
+
+<div class="page-body">
+  <!-- Stat Cards -->
+  <div class="stats-grid">
+    <div id="stats-cards">
+      <!-- HTMX will fill these from the partial -->
+      <div class="stat-card blue">
+        <div class="stat-label">Total PDFs</div>
+        <div class="stat-value gradient skeleton" style="height:2rem;width:60%">&nbsp;</div>
+      </div>
+      <div class="stat-card teal">
+        <div class="stat-label">Avg Quality</div>
+        <div class="stat-value skeleton" style="height:2rem;width:50%">&nbsp;</div>
+      </div>
+      <div class="stat-card coral">
+        <div class="stat-label">Total Size</div>
+        <div class="stat-value skeleton" style="height:2rem;width:55%">&nbsp;</div>
+      </div>
+      <div class="stat-card purple">
+        <div class="stat-label">Duplicate Blocks</div>
+        <div class="stat-value skeleton" style="height:2rem;width:40%">&nbsp;</div>
+      </div>
+    </div>
+  </div>
+
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:var(--space-xl)">
+    <!-- Subject Distribution -->
+    <div class="card">
+      <div class="card-header">
+        <h3>Subject Distribution</h3>
+      </div>
+      <div class="card-body" id="subject-chart">
+        <div class="empty-state">
+          <div class="loading-spinner" style="margin:0 auto"></div>
+          <p style="margin-top:var(--space-md)">Loading chart data…</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Recent Activity -->
+    <div class="card">
+      <div class="card-header">
+        <h3>Recent Documents</h3>
+        <a href="/history" class="btn btn-ghost btn-sm">View All →</a>
+      </div>
+      <div class="card-body" id="recent-docs">
+        <div class="empty-state">
+          <div class="loading-spinner" style="margin:0 auto"></div>
+          <p style="margin-top:var(--space-md)">Loading…</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Quick Generate -->
+  <div class="card" style="margin-top:var(--space-xl)">
+    <div class="card-header">
+      <h3>Quick Generate</h3>
+    </div>
+    <div class="card-body" style="display:flex;gap:var(--space-md);align-items:end;flex-wrap:wrap">
+      <div class="form-group" style="margin-bottom:0;flex:1;min-width:180px">
+        <label class="form-label">Subject</label>
+        <select id="quick-subject" class="form-select">
+          {% for s in subjects %}
+          <option value="{{ s }}">{{ s|capitalize }}</option>
+          {% endfor %}
+        </select>
+      </div>
+      <div class="form-group" style="margin-bottom:0;width:120px">
+        <label class="form-label">Pages</label>
+        <input type="number" id="quick-pages" class="form-input" value="5" min="1" max="50">
+      </div>
+      <button class="btn btn-primary" onclick="quickGenerate()">
+        <span class="spinner"></span>
+        <span class="btn-text">Generate PDF</span>
+      </button>
+    </div>
+  </div>
+</div>
+
+<script>
+document.addEventListener('DOMContentLoaded', () => { loadDashboard(); });
+
+async function loadDashboard() {
+  try {
+    const [statsRes, docsRes] = await Promise.all([
+      fetch('/api/v1/stats'),
+      fetch('/api/v1/documents?limit=5')
+    ]);
+    const stats = await statsRes.json();
+    const docs = await docsRes.json();
+
+    // Render stat cards
+    document.getElementById('stats-cards').innerHTML = `
+      <div class="stat-card blue">
+        <div class="stat-label">Total PDFs</div>
+        <div class="stat-value gradient">${stats.total_documents.toLocaleString()}</div>
+        <div class="stat-detail">${Object.keys(stats.documents_by_subject).length} subjects covered</div>
+      </div>
+      <div class="stat-card teal">
+        <div class="stat-label">Avg Quality Score</div>
+        <div class="stat-value">${stats.avg_quality_score.toFixed(1)}<span style="font-size:0.9rem;color:var(--text-muted)">/100</span></div>
+        <div class="stat-detail">${stats.avg_page_count.toFixed(1)} avg pages</div>
+      </div>
+      <div class="stat-card coral">
+        <div class="stat-label">Total Output Size</div>
+        <div class="stat-value">${formatBytes(stats.total_size_bytes)}</div>
+        <div class="stat-detail">${(stats.total_size_bytes / Math.max(stats.total_documents,1)).toFixed(0)} bytes avg</div>
+      </div>
+      <div class="stat-card purple">
+        <div class="stat-label">Duplicate Blocks</div>
+        <div class="stat-value">${stats.duplicate_rejections}</div>
+        <div class="stat-detail">rejected by SHA-256 tracking</div>
+      </div>
+    `;
+
+    // Render subject chart
+    const subjects = stats.documents_by_subject;
+    const maxCount = Math.max(...Object.values(subjects), 1);
+    const colors = ['blue','teal','coral','purple'];
+    let chartHTML = '<div class="chart-bar-group">';
+    Object.entries(subjects).sort((a,b) => b[1]-a[1]).forEach(([name, count], i) => {
+      const pct = (count / maxCount * 100).toFixed(0);
+      chartHTML += `
+        <div class="chart-bar-item">
+          <span class="chart-bar-label">${name}</span>
+          <div class="chart-bar-track">
+            <div class="chart-bar-fill ${colors[i % colors.length]}" style="width:${pct}%">${count}</div>
+          </div>
+        </div>`;
+    });
+    chartHTML += '</div>';
+    document.getElementById('subject-chart').innerHTML = chartHTML;
+
+    // Render recent docs
+    if (docs.length === 0) {
+      document.getElementById('recent-docs').innerHTML = '<div class="empty-state"><div class="empty-icon">📄</div><p>No documents generated yet.</p></div>';
+    } else {
+      let html = '<table class="data-table"><thead><tr><th>Title</th><th>Score</th><th>Pages</th></tr></thead><tbody>';
+      docs.forEach(d => {
+        html += `<tr><td>${d.title}</td><td><span class="quality-score ${scoreClass(d.quality_score)}">${d.quality_score.toFixed(1)}</span></td><td>${d.page_count}</td></tr>`;
+      });
+      html += '</tbody></table>';
+      document.getElementById('recent-docs').innerHTML = html;
+    }
+  } catch(e) {
+    console.error('Dashboard load failed:', e);
+  }
+}
+
+async function quickGenerate() {
+  const btn = event.target.closest('.btn');
+  btn.classList.add('loading');
+  const subject = document.getElementById('quick-subject').value;
+  const pages = parseInt(document.getElementById('quick-pages').value) || 5;
+  try {
+    const res = await fetch('/api/v1/generate', {
+      method: 'POST',
+      headers: {'Content-Type': 'application/json'},
+      body: JSON.stringify({subject, num_pages: pages, author_mode: 'anonymous'})
+    });
+    const data = await res.json();
+    if (res.ok) {
+      showToast(`Generated "${data.title}" — Score: ${data.quality_score.toFixed(1)}`, 'success');
+      loadDashboard();
+    } else {
+      showToast(data.detail || 'Generation failed', 'error');
+    }
+  } catch(e) {
+    showToast('Network error', 'error');
+  }
+  btn.classList.remove('loading');
+}
+</script>
+{% endblock %}

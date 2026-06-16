@@ -1,0 +1,140 @@
+{% extends "base.html" %}
+{% block title %}Analytics{% endblock %}
+
+{% block content %}
+<div class="page-header">
+  <h2>Analytics</h2>
+  <p>Generation metrics and quality trends</p>
+</div>
+
+<div class="page-body" x-data="analyticsPage()">
+  <!-- Top Stats -->
+  <div class="stats-grid">
+    <div class="stat-card blue">
+      <div class="stat-label">Total Documents</div>
+      <div class="stat-value gradient" x-text="stats.total_documents?.toLocaleString() || '—'"></div>
+    </div>
+    <div class="stat-card teal">
+      <div class="stat-label">Avg Quality</div>
+      <div class="stat-value" x-text="(stats.avg_quality_score || 0).toFixed(1) + '/100'"></div>
+    </div>
+    <div class="stat-card coral">
+      <div class="stat-label">Avg Pages</div>
+      <div class="stat-value" x-text="(stats.avg_page_count || 0).toFixed(1)"></div>
+    </div>
+    <div class="stat-card purple">
+      <div class="stat-label">Subjects Active</div>
+      <div class="stat-value" x-text="Object.keys(stats.documents_by_subject || {}).length"></div>
+    </div>
+  </div>
+
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:var(--space-xl)">
+    <!-- Subject Breakdown -->
+    <div class="card">
+      <div class="card-header">
+        <h3>Documents by Subject</h3>
+      </div>
+      <div class="card-body">
+        <template x-if="Object.keys(stats.documents_by_subject || {}).length === 0">
+          <div class="empty-state"><p>No data yet</p></div>
+        </template>
+        <div class="chart-bar-group">
+          <template x-for="([name, count], i) in sortedSubjects" :key="name">
+            <div class="chart-bar-item">
+              <span class="chart-bar-label" x-text="name"></span>
+              <div class="chart-bar-track">
+                <div class="chart-bar-fill"
+                     :class="['blue','teal','coral','purple'][i % 4]"
+                     :style="'width:' + (count / maxSubjectCount * 100) + '%'"
+                     x-text="count"></div>
+              </div>
+            </div>
+          </template>
+        </div>
+      </div>
+    </div>
+
+    <!-- Storage Breakdown -->
+    <div class="card">
+      <div class="card-header">
+        <h3>System Overview</h3>
+      </div>
+      <div class="card-body">
+        <div style="display:grid;gap:var(--space-lg)">
+          <div>
+            <div class="stat-label">Total Storage</div>
+            <div style="font-size:1.5rem;font-weight:700;margin-top:4px" x-text="formatBytes(stats.total_size_bytes || 0)"></div>
+          </div>
+          <div>
+            <div class="stat-label">Avg Document Size</div>
+            <div style="font-size:1.2rem;font-weight:600;margin-top:4px"
+                 x-text="formatBytes(stats.total_documents ? Math.round(stats.total_size_bytes / stats.total_documents) : 0)"></div>
+          </div>
+          <div>
+            <div class="stat-label">Duplicate Rejections</div>
+            <div style="font-size:1.2rem;font-weight:600;margin-top:4px;color:var(--accent-green)"
+                 x-text="stats.duplicate_rejections || 0"></div>
+            <div class="form-hint">Content hashes blocked by SHA-256 tracker</div>
+          </div>
+          <div>
+            <div class="stat-label">Generation Engine</div>
+            <div style="font-size:0.9rem;font-weight:500;margin-top:4px;color:var(--text-secondary)">
+              Combinatorial · No AI · Offline
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Quality Distribution (from recent docs) -->
+  <div class="card" style="margin-top:var(--space-xl)">
+    <div class="card-header">
+      <h3>Recent Quality Scores</h3>
+    </div>
+    <div class="card-body">
+      <div style="display:flex;gap:3px;align-items:end;height:120px">
+        <template x-for="doc in recentDocs" :key="doc.id">
+          <div style="flex:1;border-radius:3px 3px 0 0;transition:all 0.3s"
+               :style="'height:' + (doc.quality_score) + '%;background:' + (doc.quality_score >= 90 ? 'var(--accent-green)' : doc.quality_score >= 75 ? 'var(--accent-blue)' : 'var(--accent-amber)')"
+               :title="doc.title + ': ' + doc.quality_score.toFixed(1)">
+          </div>
+        </template>
+      </div>
+      <div style="display:flex;justify-content:space-between;margin-top:var(--space-sm);font-size:0.7rem;color:var(--text-muted)">
+        <span>Oldest</span>
+        <span>Most Recent</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+function analyticsPage() {
+  return {
+    stats: {},
+    recentDocs: [],
+
+    get sortedSubjects() {
+      return Object.entries(this.stats.documents_by_subject || {}).sort((a,b) => b[1]-a[1]);
+    },
+
+    get maxSubjectCount() {
+      const vals = Object.values(this.stats.documents_by_subject || {});
+      return Math.max(...vals, 1);
+    },
+
+    formatBytes(b) { return window.formatBytes(b); },
+
+    async init() {
+      const [statsRes, docsRes] = await Promise.all([
+        fetch('/api/v1/stats'),
+        fetch('/api/v1/documents?limit=50')
+      ]);
+      this.stats = await statsRes.json();
+      this.recentDocs = (await docsRes.json()).reverse();
+    }
+  }
+}
+</script>
+{% endblock %}

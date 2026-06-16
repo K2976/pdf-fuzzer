@@ -2,10 +2,16 @@
 
 from __future__ import annotations
 
+from pathlib import Path
+
 from fastapi import FastAPI
+from fastapi.staticfiles import StaticFiles
 
 from pdf_generator import __version__
 from pdf_generator.api.routes import router
+from pdf_generator.api.web_routes import web_router
+
+_STATIC_DIR = Path(__file__).parent / "static"
 
 
 def create_app() -> FastAPI:
@@ -25,14 +31,13 @@ def create_app() -> FastAPI:
         redoc_url="/redoc",
     )
 
+    # Mount static files (CSS, JS)
+    app.mount("/static", StaticFiles(directory=str(_STATIC_DIR)), name="static")
+
+    # JSON API routes
     app.include_router(router)
 
-    @app.get("/", include_in_schema=False)
-    async def root():
-        return {
-            "name": "Privacy-Safe Educational PDF Generator",
-            "version": __version__,
-            "docs": "/docs",
-        }
+    # HTML web routes (must come after API to avoid path conflicts)
+    app.include_router(web_router)
 
     return app

@@ -1,0 +1,206 @@
+{% extends "base.html" %}
+{% block title %}Generate PDF{% endblock %}
+
+{% block content %}
+<div class="page-header">
+  <h2>Generate PDF</h2>
+  <p>Create a new educational PDF document</p>
+</div>
+
+<div class="page-body" x-data="generateForm()">
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:var(--space-xl)">
+    <!-- Form Panel -->
+    <div class="card">
+      <div class="card-header">
+        <h3>Generation Settings</h3>
+      </div>
+      <div class="card-body">
+        <div class="form-group">
+          <label class="form-label">Subject</label>
+          <select class="form-select" x-model="subject">
+            {% for s in subjects %}
+            <option value="{{ s }}">{{ s|capitalize }}</option>
+            {% endfor %}
+          </select>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label">Target Pages</label>
+            <input type="number" class="form-input" x-model.number="pages" min="1" max="50">
+            <div class="form-hint">Between 1 and 50 pages</div>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Style Preset</label>
+            <select class="form-select" x-model="style">
+              <option value="default">Default</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label">Author Mode</label>
+          <select class="form-select" x-model="authorMode">
+            <option value="anonymous">Anonymous Organization</option>
+            <option value="random">Random Professional Name</option>
+            <option value="custom">Custom Author</option>
+          </select>
+          <div class="form-hint">Controls how the document author is generated</div>
+        </div>
+
+        <div class="form-group" x-show="authorMode === 'custom'" x-transition>
+          <label class="form-label">Custom Author Name</label>
+          <input type="text" class="form-input" x-model="customAuthor" placeholder="Enter author name…">
+        </div>
+
+        <div class="form-group">
+          <label class="form-label">Keywords</label>
+          <input type="text" class="form-input" x-model="keywords" placeholder="Comma-separated keywords (optional)">
+        </div>
+
+        <button class="btn btn-primary" style="width:100%;margin-top:var(--space-sm)"
+                @click="generate()" :disabled="generating">
+          <span class="spinner" :style="generating ? 'display:block' : ''"></span>
+          <span class="btn-text" x-text="generating ? 'Generating…' : '📄 Generate PDF'"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Preview / Presets Panel -->
+    <div>
+      <!-- Presets -->
+      <div class="card" style="margin-bottom:var(--space-xl)">
+        <div class="card-header">
+          <h3>Quick Presets</h3>
+        </div>
+        <div class="card-body" style="display:flex;flex-wrap:wrap;gap:var(--space-sm)">
+          <button class="btn btn-secondary btn-sm" @click="applyPreset('mathematics', 5)">📐 Math — 5pg</button>
+          <button class="btn btn-secondary btn-sm" @click="applyPreset('physics', 8)">⚛️ Physics — 8pg</button>
+          <button class="btn btn-secondary btn-sm" @click="applyPreset('cybersecurity', 10)">🔒 Cyber — 10pg</button>
+          <button class="btn btn-secondary btn-sm" @click="applyPreset('programming', 5)">💻 Code — 5pg</button>
+          <button class="btn btn-secondary btn-sm" @click="applyPreset('networking', 8)">🌐 Net — 8pg</button>
+          <button class="btn btn-secondary btn-sm" @click="applyPreset('biology', 5)">🧬 Bio — 5pg</button>
+        </div>
+      </div>
+
+      <!-- Result Panel (shown after generation) -->
+      <template x-if="result">
+        <div class="result-panel">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:var(--space-lg)">
+            <h3 style="font-size:1.1rem;font-weight:700">✅ Generated Successfully</h3>
+            <span class="quality-score" :class="scoreClass(result.quality_score)"
+                  x-text="result.quality_score.toFixed(1) + '/100'"></span>
+          </div>
+
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:var(--space-md);margin-bottom:var(--space-lg)">
+            <div>
+              <div class="stat-label">Title</div>
+              <div style="font-weight:600" x-text="result.title"></div>
+            </div>
+            <div>
+              <div class="stat-label">Author</div>
+              <div style="font-weight:500" x-text="result.author"></div>
+            </div>
+            <div>
+              <div class="stat-label">Pages</div>
+              <div style="font-weight:500" x-text="result.page_count"></div>
+            </div>
+            <div>
+              <div class="stat-label">Size</div>
+              <div style="font-weight:500" x-text="formatBytes(result.file_size_bytes)"></div>
+            </div>
+            <div>
+              <div class="stat-label">Characters</div>
+              <div style="font-weight:500;font-family:var(--font-mono)" x-text="result.char_count.toLocaleString()"></div>
+            </div>
+            <div>
+              <div class="stat-label">Content Hash</div>
+              <div style="font-weight:500;font-family:var(--font-mono);font-size:0.78rem" x-text="result.content_hash.substring(0,16) + '…'"></div>
+            </div>
+          </div>
+
+          <div>
+            <div class="stat-label" style="margin-bottom:var(--space-sm)">Validation</div>
+            <div style="display:flex;align-items:center;gap:var(--space-sm)">
+              <span class="validation-icon" :class="result.validation_passed ? 'pass' : 'fail'"
+                    x-text="result.validation_passed ? '✓' : '✗'"></span>
+              <span x-text="result.validation_passed ? 'All checks passed' : 'Some checks failed'"
+                    style="font-size:0.85rem"></span>
+            </div>
+          </div>
+
+          <div style="margin-top:var(--space-lg);display:flex;gap:var(--space-sm)">
+            <a class="btn btn-primary btn-sm" :href="'/api/v1/documents/' + result.document_id + '/download'" target="_blank">
+              ⬇ Download PDF
+            </a>
+            <button class="btn btn-secondary btn-sm" @click="result = null">
+              Generate Another
+            </button>
+          </div>
+        </div>
+      </template>
+    </div>
+  </div>
+</div>
+
+<script>
+function generateForm() {
+  return {
+    subject: '{{ subjects[0] if subjects else "mathematics" }}',
+    pages: 5,
+    style: 'default',
+    authorMode: 'anonymous',
+    customAuthor: '',
+    keywords: '',
+    generating: false,
+    result: null,
+
+    applyPreset(subject, pages) {
+      this.subject = subject;
+      this.pages = pages;
+    },
+
+    scoreClass(score) {
+      if (score >= 90) return 'excellent';
+      if (score >= 75) return 'good';
+      if (score >= 50) return 'fair';
+      return 'poor';
+    },
+
+    formatBytes(b) { return window.formatBytes(b); },
+
+    async generate() {
+      this.generating = true;
+      this.result = null;
+      try {
+        const body = {
+          subject: this.subject,
+          num_pages: this.pages,
+          author_mode: this.authorMode,
+          style_preset: this.style,
+          keywords: this.keywords
+        };
+        if (this.authorMode === 'custom' && this.customAuthor) {
+          body.custom_author = this.customAuthor;
+        }
+        const res = await fetch('/api/v1/generate', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(body)
+        });
+        const data = await res.json();
+        if (res.ok) {
+          this.result = data;
+          showToast(`"${data.title}" generated successfully!`, 'success');
+        } else {
+          showToast(data.detail || 'Generation failed', 'error');
+        }
+      } catch (e) {
+        showToast('Network error: ' + e.message, 'error');
+      }
+      this.generating = false;
+    }
+  }
+}
+</script>
+{% endblock %}
