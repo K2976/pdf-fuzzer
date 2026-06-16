@@ -12,6 +12,7 @@ Designed with a strict **Privacy-First** philosophy, this application operates 1
 - **Zero Generative AI:** Content variation is achieved through a massive Combinatorial Knowledge Extraction architecture rather than unpredictable LLMs.
 - **Rich Educational Formats:** Automatically generates documents featuring structured sections, isolated facts, real-world examples, tabular data, callout boxes, SVG diagrams, and review quizzes.
 - **Guaranteed Uniqueness:** Employs SHA-256 fingerprinting and an internal SQLite repository to mathematically ensure duplicate documents are never generated.
+- **Local Web Application:** Includes a built-in, modern, offline-first web dashboard to generate PDFs, view history, and explore analytics directly in your browser.
 - **Strict Validation & Quality Scoring:** Every generated PDF is structurally evaluated, scored (0–100), and scanned by a privacy validator to ensure no OS-level metadata leaks into the final file.
 
 ---
@@ -51,6 +52,15 @@ pdf-generator stats
 # Validate an existing generated PDF
 pdf-generator validate output/my_document.pdf
 ```
+
+### Local Web Application
+The generator includes a premium, local web interface! You can generate documents, browse history, explore datasets, and view analytics directly from your browser without needing an internet connection.
+
+```bash
+# Start the web server
+pdf-generator serve --port 8000
+```
+Then simply open `http://localhost:8000` in your web browser. The frontend requires no separate Node.js build process and is served directly by FastAPI.
 
 ### REST API
 The generator also ships with a fully typed FastAPI server for programmatic generation.
