@@ -8,15 +8,26 @@ from pydantic import Field
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
 
-def _default_data_dir() -> Path:
-    """Return the default data directory (relative to project root)."""
-    # Walk up from this file to find the project root (contains pyproject.toml)
+def _find_project_root() -> Path | None:
+    """Walk up from this file to find the project root (contains pyproject.toml)."""
     current = Path(__file__).resolve().parent
     for _ in range(5):
         if (current / "pyproject.toml").exists():
-            return current / "data"
+            return current
         current = current.parent
-    return Path("data")
+    return None
+
+
+def _default_data_dir() -> Path:
+    """Return the default data directory (relative to project root)."""
+    root = _find_project_root()
+    return (root / "data") if root else Path("data")
+
+
+def _default_migrations_dir() -> Path:
+    """Return the default migrations directory (relative to project root)."""
+    root = _find_project_root()
+    return (root / "migrations") if root else Path("migrations")
 
 
 def _default_db_path() -> Path:
@@ -45,7 +56,7 @@ class AppConfig(BaseSettings):
     data_dir: Path = Field(default_factory=_default_data_dir)
     output_dir: Path = Field(default=Path("output"))
     db_path: Path = Field(default_factory=_default_db_path)
-    migrations_dir: Path = Field(default=Path("migrations"))
+    migrations_dir: Path = Field(default_factory=_default_migrations_dir)
 
     # --- Generation ---
     default_subject: str = "mathematics"
