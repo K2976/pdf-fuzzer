@@ -40,14 +40,10 @@ For standard users who only intend to use the Command Line Interface (CLI).
 
 ## Server Installation (CLI + REST API)
 
-If you intend to host the generator as a microservice, you will need the optional API dependencies (FastAPI, Uvicorn).
+The API dependencies (FastAPI, Uvicorn) are installed by default with the Standard Installation — no extra step needed.
 
 1. **Follow Steps 1 & 2 from the Standard Installation.**
-2. **Install with API dependencies**
-   ```bash
-   pip install -e ".[api]"
-   ```
-3. **Verify API server**
+2. **Verify API server**
    ```bash
    pdf-generator serve --port 8000
    ```
@@ -61,7 +57,7 @@ For developers intending to modify the source code, run tests, or build new data
 1. **Follow Steps 1 & 2 from the Standard Installation.**
 2. **Install with all development tools**
    ```bash
-   pip install -e ".[dev,api]"
+   pip install -e ".[dev]"
    ```
    *(Alternatively, run `make install-dev` if you have `make` installed).*
 
